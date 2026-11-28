@@ -452,7 +452,7 @@ export default function RealEstatePage() {
                   <MapPin style={{ width: '16px', height: '16px', color: '#B84500', flexShrink: 0 }} />
                   <span style={{ fontSize: '14px', color: '#A8A29E' }}>Algarve · Vila Nova de Cacela · Todo o território nacional</span>
                 </div>
-                <a href="https://sites.google.com/view/eduardocatarino-exp" target="_blank" rel="noopener noreferrer"
+                <a href="https://eduardocatarino.expportugal.com/" target="_blank" rel="noopener noreferrer"
                   style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '13px', fontWeight: 600, color: '#F0A020', textDecoration: 'none', marginTop: '8px' }}>
                   <ExternalLink style={{ width: '13px', height: '13px' }} />
                   Ver perfil EXP Portugal completo
