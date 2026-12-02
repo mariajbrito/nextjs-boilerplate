@@ -11,8 +11,10 @@
  */
 import MaisUmBlogueEEsteFaziaMesmoFalta from './mais-um-blogue-e-este-fazia-mesmo-falta.jsx';
 import OClienteERei from './o-cliente-e-rei-ou-sera-que-nao.jsx';
+import PisoRadianteEletricoPrecoConsumoInstalacao from './piso-radiante-eletrico-preco-consumo-instalacao.jsx';
 
 export const BODIES = {
   'mais-um-blogue-e-este-fazia-mesmo-falta': MaisUmBlogueEEsteFaziaMesmoFalta,
   'o-cliente-e-rei-ou-sera-que-nao': OClienteERei,
+  'piso-radiante-eletrico-preco-consumo-instalacao': PisoRadianteEletricoPrecoConsumoInstalacao,
 };

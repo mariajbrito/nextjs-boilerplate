@@ -63,6 +63,7 @@ export const VIDEOS = [
     links: [
       { text: 'Ver o piso radiante elétrico', url: '/products/piso-radiante' },
       { text: 'Pedir orçamento gratuito', url: '/contact' },
+      { text: 'Ler o guia completo', url: '/blogue/piso-radiante-eletrico-preco-consumo-instalacao' },
     ],
   },
   {

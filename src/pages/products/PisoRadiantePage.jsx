@@ -265,10 +265,23 @@ export default function PisoRadiantePage() {
                 </ul>
               </div>
 
-              <ConviteVideo
-                slug="piso-radiante-eletrico-como-funciona-consumo-preco"
-                texto="Vai instalar piso radiante elétrico? Veja o que o Eduardo Catarino explica"
-              />
+              {/* O convite ao vídeo e, por baixo, o artigo que desenvolve por
+                  escrito o que ele explica. A ligação é deliberadamente
+                  discreta: quem está nesta página veio pelo produto. */}
+              <div>
+                <ConviteVideo
+                  slug="piso-radiante-eletrico-como-funciona-consumo-preco"
+                  texto="Vai instalar piso radiante elétrico? Veja o que o Eduardo Catarino explica"
+                />
+                <p className="mt-3 text-sm text-gray-500">
+                  <Link
+                    to="/blogue/piso-radiante-eletrico-preco-consumo-instalacao"
+                    className="hover:text-orange-700 hover:underline underline-offset-2"
+                  >
+                    Leia também: Piso radiante elétrico, preço, consumo e instalação
+                  </Link>
+                </p>
+              </div>
 
             </div>
 

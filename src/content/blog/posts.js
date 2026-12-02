@@ -56,6 +56,25 @@ export const BLOG_BASE = '/blogue';
 
 export const POSTS = [
   {
+    slug: 'piso-radiante-eletrico-preco-consumo-instalacao',
+    title: 'Piso radiante elétrico: preço, consumo e instalação',
+    description:
+      'Quanto custa o piso radiante elétrico, quanto consome e como se instala numa casa nova ou numa remodelação. Um guia do Eduardo Catarino.',
+    excerpt:
+      'Quanto custa o piso radiante elétrico, quanto consome e como se instala numa casa nova ou numa remodelação. As respostas às perguntas que mais ouço.',
+    date: '2026-12-02',
+    author: 'Eduardo Catarino',
+    authorImage: '/eduardocatarino.jpg',
+    image: '/capa-video-piso-radiante.webp',
+    imageAlt:
+      'Mulher descalça deitada sobre um tapete creme a escrever num papel, com uma caneca ao lado e o logótipo AHT, e por baixo do pavimento a malha de aquecimento do piso radiante elétrico',
+    imageW: 1280,
+    imageH: 720,
+    imageRatio: '16 / 9',
+    tags: ['Aquecimento', 'Piso radiante', 'Aconselhamento técnico'],
+    readingMin: 4,
+  },
+  {
     slug: 'o-cliente-e-rei-ou-sera-que-nao',
     title: 'O cliente é rei… ou será que não?',
     seoTitle: 'O cliente é rei, ou será que não?',
