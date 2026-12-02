@@ -4,6 +4,7 @@ import { CheckCircle2, MessageCircle, Thermometer, Zap, Shield, Droplets } from 
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
+import ConviteVideo from '@/components/videos/ConviteVideo';
 import { WA_URL as WA, COMPANY } from '@/config/company';
 import { generateProductSchema, generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
 
@@ -263,6 +264,11 @@ export default function PisoRadiantePage() {
                   ))}
                 </ul>
               </div>
+
+              <ConviteVideo
+                slug="piso-radiante-eletrico-como-funciona-consumo-preco"
+                texto="Vai instalar piso radiante elétrico? Veja o que o Eduardo Catarino explica"
+              />
 
             </div>
 

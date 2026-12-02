@@ -46,6 +46,26 @@ export const VIDEOS_BASE = '/videos';
 
 export const VIDEOS = [
   {
+    youtubeId: 'Fw10JPVtZiQ',
+    slug: 'piso-radiante-eletrico-como-funciona-consumo-preco',
+    title: 'Piso radiante elétrico: como funciona, consumo e preço',
+    description:
+      'Como funciona o piso radiante elétrico, quanto consome um quarto de 14 m² e porque não é possível dar um preço por metro quadrado.',
+    excerpt:
+      'Como funciona o piso radiante elétrico, quanto consome (o exemplo de um quarto de 14 m²) e porque não é possível dar um preço por metro quadrado. O Eduardo Catarino explica.',
+    date: '2026-12-02',
+    format: 'horizontal',
+    image: '/capa-video-piso-radiante.webp',
+    imageAlt:
+      'Mulher deitada num tapete claro a escrever, com o logótipo AHT, e por baixo do pavimento a malha do piso radiante elétrico',
+    imageW: 1280,
+    imageH: 720,
+    links: [
+      { text: 'Ver o piso radiante elétrico', url: '/products/piso-radiante' },
+      { text: 'Pedir orçamento gratuito', url: '/contact' },
+    ],
+  },
+  {
     youtubeId: 'jBz9XapVwkQ',
     slug: 'esta-a-comparar-o-que-exatamente',
     title: 'Está a comparar o quê exatamente?',

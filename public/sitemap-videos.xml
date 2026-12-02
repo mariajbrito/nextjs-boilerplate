@@ -3,8 +3,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://www.evolucom.pt/videos/piso-radiante-eletrico-como-funciona-consumo-preco</loc>
+    <lastmod>2026-12-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.evolucom.pt/capa-video-piso-radiante.webp</video:thumbnail_loc>
+      <video:title>Piso radiante elétrico: como funciona, consumo e preço</video:title>
+      <video:description>Como funciona o piso radiante elétrico, quanto consome um quarto de 14 m² e porque não é possível dar um preço por metro quadrado.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Fw10JPVtZiQ</video:player_loc>
+      <video:publication_date>2026-12-02T12:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+      <video:platform relationship="allow">web mobile tv</video:platform>
+    </video:video>
+  </url>
+  <url>
     <loc>https://www.evolucom.pt/videos/esta-a-comparar-o-que-exatamente</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <video:video>
       <video:thumbnail_loc>https://www.evolucom.pt/capa-videos-evoluimos.webp</video:thumbnail_loc>
       <video:title>Está a comparar o quê exatamente?</video:title>

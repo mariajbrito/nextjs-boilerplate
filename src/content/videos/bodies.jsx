@@ -10,7 +10,9 @@
  * videos.js. Nada mais precisa de ser tocado.
  */
 import EstaAComparaOQueExatamente from './esta-a-comparar-o-que-exatamente.jsx';
+import PisoRadianteEletricoComoFuncionaConsumoPreco from './piso-radiante-eletrico-como-funciona-consumo-preco.jsx';
 
 export const BODIES = {
   'esta-a-comparar-o-que-exatamente': EstaAComparaOQueExatamente,
+  'piso-radiante-eletrico-como-funciona-consumo-preco': PisoRadianteEletricoComoFuncionaConsumoPreco,
 };
