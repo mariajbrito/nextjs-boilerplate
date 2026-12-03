@@ -214,17 +214,32 @@ export default function Header() {
             </Link>
           </div>
 
-          <button
-            onClick={() => setMobileOpen(!mobileOpen)}
-            className="min-[1152px]:hidden"
-            aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-menu"
-            style={{ padding: '8px', background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.09)', borderRadius: '8px', cursor: 'pointer', flexShrink: 0 }}>
-            {mobileOpen
-              ? <X style={{ width: '18px', height: '18px', color: '#F0EBE3' }} aria-hidden="true" />
-              : <Menu style={{ width: '18px', height: '18px', color: '#A09890' }} aria-hidden="true" />}
-          </button>
+          {/*
+            Abaixo de 1152 px o bloco de botoes do computador esta escondido e o
+            pedido de orcamento so existia dentro da gaveta, ou seja atras de um
+            toque. Este atalho fica sempre a vista ao lado do hamburguer, e como
+            o cabecalho e fixo acompanha a pagina ao deslizar.
+
+            Quem se esconde a partir de 1152 px e o conjunto, nao cada filho:
+            uma caixa visivel com filhos invisiveis continuaria a contar o gap
+            de 16 px da barra e comia a folga de 25,6 px do menu do computador.
+          */}
+          <div className="flex items-center gap-2 min-[1152px]:hidden" style={{ flexShrink: 0 }}>
+            <Link to="/contact"
+              style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 14px', background: '#B84500', color: '#fff', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none', whiteSpace: 'nowrap' }}>
+              Orçamento
+            </Link>
+            <button
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
+              style={{ padding: '8px', background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.09)', borderRadius: '8px', cursor: 'pointer', flexShrink: 0 }}>
+              {mobileOpen
+                ? <X style={{ width: '18px', height: '18px', color: '#F0EBE3' }} aria-hidden="true" />
+                : <Menu style={{ width: '18px', height: '18px', color: '#A09890' }} aria-hidden="true" />}
+            </button>
+          </div>
         </div>
       </header>
 
