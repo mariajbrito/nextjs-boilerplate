@@ -108,7 +108,7 @@ const DesktopDrop = ({ item }) => {
         aria-expanded={open}
         aria-haspopup="true"
         onClick={() => item.path && navigate(item.path)}
-        style={{ display: 'flex', alignItems: 'center', gap: '4px', padding: '8px 12px', borderRadius: '8px', border: 'none', background: 'transparent', cursor: 'pointer', fontSize: '14px', fontWeight: 500, color: active ? '#F0A020' : '#A09890', transition: 'color 0.15s', fontFamily: "'Plus Jakarta Sans', sans-serif" }}
+        style={{ display: 'flex', alignItems: 'center', gap: '4px', padding: '8px 10px', borderRadius: '8px', border: 'none', background: 'transparent', cursor: 'pointer', fontSize: '14px', fontWeight: 500, color: active ? '#F0A020' : '#A09890', transition: 'color 0.15s', fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         onMouseEnter={e => { if (!active) e.currentTarget.style.color = '#F0EBE3'; }}
         onMouseLeave={e => { if (!active) e.currentTarget.style.color = '#A09890'; }}>
         {item.label}
@@ -153,12 +153,29 @@ export default function Header() {
             <img src="/logobranco.png" alt="Evoluimos Comércio" style={{ height: '40px', width: 'auto', display: 'block' }} />
           </Link>
 
-          <nav aria-label="Navegação principal" className="hidden lg:flex items-center gap-0.5 flex-1 justify-center">
+          {/*
+            O menu em barra tem tres patamares, medidos em largura de viewport,
+            que e a janela menos a barra de deslocamento (cerca de 15 px):
+
+              abaixo de 1152 px: hamburguer. Nem com os atalhos todos encolhidos
+                os nove itens cabem, que a 1024 px pediriam 1045 px numa caixa de 976 px.
+              1152 a 1279 px: menu completo, sem Facebook e Instagram (ficam no
+                rodape) e com o WhatsApp so a mostrar o icone. Pede 1045 px.
+              1280 px e acima: tudo visivel. Pede 1206 px e a caixa util ai e
+                de 1232 px, porque o max-w-7xl trava a coluna nos 1280 px.
+
+            O espaco entre itens e zero e o enchimento lateral de cada um e de
+            10 px por causa deste ultimo patamar: com os 12 px e os 2 px de antes
+            o cabecalho pedia 1258 px e transbordava a coluna em 26 px em todas
+            as larguras, o que cortava o "Pedir Orcamento" abaixo de 1300 px de
+            janela e desalinhava os botoes do resto da pagina acima disso.
+          */}
+          <nav aria-label="Navegação principal" className="hidden min-[1152px]:flex items-center gap-0 flex-1 justify-center">
             {NAV.map((item, i) => item.children
               ? <DesktopDrop key={i} item={item} />
               : (
                 <Link key={i} to={item.path}
-                  style={{ padding: '8px 12px', borderRadius: '8px', fontSize: '14px', fontWeight: 500, color: isNavActive(item, location.pathname) ? '#F0A020' : '#A09890', textDecoration: 'none', whiteSpace: 'nowrap', transition: 'color 0.15s' }}
+                  style={{ padding: '8px 10px', borderRadius: '8px', fontSize: '14px', fontWeight: 500, color: isNavActive(item, location.pathname) ? '#F0A020' : '#A09890', textDecoration: 'none', whiteSpace: 'nowrap', transition: 'color 0.15s' }}
                   onMouseEnter={e => { if (!isNavActive(item, location.pathname)) e.currentTarget.style.color = '#F0EBE3'; }}
                   onMouseLeave={e => { if (!isNavActive(item, location.pathname)) e.currentTarget.style.color = '#A09890'; }}>
                   {item.label}
@@ -167,17 +184,17 @@ export default function Header() {
             )}
           </nav>
 
-          <div className="hidden lg:flex items-center gap-2 flex-shrink-0">
-            <a href="https://www.facebook.com/evoluimoscomercio/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
-              style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '34px', height: '34px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.09)', background: 'rgba(255,255,255,0.04)', color: '#8A8490', textDecoration: 'none', transition: 'all 0.15s' }}
+          <div className="hidden min-[1152px]:flex items-center gap-2 flex-shrink-0">
+            <a href="https://www.facebook.com/evoluimoscomercio/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="hidden xl:flex"
+              style={{ alignItems: 'center', justifyContent: 'center', width: '34px', height: '34px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.09)', background: 'rgba(255,255,255,0.04)', color: '#8A8490', textDecoration: 'none', transition: 'all 0.15s' }}
               onMouseEnter={e => { e.currentTarget.style.color = '#F0EBE3'; e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; }}
               onMouseLeave={e => { e.currentTarget.style.color = '#8A8490'; e.currentTarget.style.background = 'rgba(255,255,255,0.04)'; }}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
               </svg>
             </a>
-            <a href="https://www.instagram.com/evoluimos_edu?igsh=MW10ZmltZ3FrNXAwaA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-              style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '34px', height: '34px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.09)', background: 'rgba(255,255,255,0.04)', color: '#8A8490', textDecoration: 'none', transition: 'all 0.15s' }}
+            <a href="https://www.instagram.com/evoluimos_edu?igsh=MW10ZmltZ3FrNXAwaA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="hidden xl:flex"
+              style={{ alignItems: 'center', justifyContent: 'center', width: '34px', height: '34px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.09)', background: 'rgba(255,255,255,0.04)', color: '#8A8490', textDecoration: 'none', transition: 'all 0.15s' }}
               onMouseEnter={e => { e.currentTarget.style.color = '#F0EBE3'; e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; }}
               onMouseLeave={e => { e.currentTarget.style.color = '#8A8490'; e.currentTarget.style.background = 'rgba(255,255,255,0.04)'; }}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -189,7 +206,7 @@ export default function Header() {
             <a href={WA} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
               style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '9px 15px', background: '#16A34A', color: '#fff', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>
               <MessageCircle style={{ width: '16px', height: '16px' }} aria-hidden="true" />
-              WhatsApp
+              <span className="hidden xl:inline">WhatsApp</span>
             </a>
             <Link to="/contact"
               style={{ padding: '9px 15px', background: '#B84500', color: '#fff', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none', whiteSpace: 'nowrap' }}>
@@ -199,7 +216,7 @@ export default function Header() {
 
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden"
+            className="min-[1152px]:hidden"
             aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
@@ -215,14 +232,14 @@ export default function Header() {
         {mobileOpen && (
           <>
             <motion.div initial={{ opacity:0 }} animate={{ opacity:1 }} exit={{ opacity:0 }}
-              className="fixed inset-0 lg:hidden" style={{ background: 'rgba(0,0,0,0.65)', zIndex: 40, backdropFilter: 'blur(4px)' }}
+              className="fixed inset-0 min-[1152px]:hidden" style={{ background: 'rgba(0,0,0,0.65)', zIndex: 40, backdropFilter: 'blur(4px)' }}
               onClick={() => setMobileOpen(false)}
               aria-hidden="true" />
             <motion.nav
               id="mobile-menu"
               aria-label="Menu mobile"
               initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} transition={{ type: 'tween', duration: 0.25 }}
-              className="fixed top-0 right-0 bottom-0 lg:hidden"
+              className="fixed top-0 right-0 bottom-0 min-[1152px]:hidden"
               style={{ width: '85vw', maxWidth: '360px', background: '#111114', zIndex: 50, display: 'flex', flexDirection: 'column', boxShadow: '-8px 0 48px rgba(0,0,0,0.6)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 18px', height: '64px', borderBottom: '1px solid rgba(255,255,255,0.07)' }}>
                 <span style={{ fontWeight: 800, color: '#B84500', fontSize: '16px' }}>Menu</span>
