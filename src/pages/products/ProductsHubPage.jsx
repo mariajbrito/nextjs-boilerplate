@@ -81,8 +81,8 @@ const ALL_PRODUCTS = [
     img: '/biolareiras/biolareira.jpg',
   },
   {
-    name: 'Piso Radiante Eléctrico',
-    tag: 'PROTEÇÃO E CONFORTO',
+    name: 'Piso Radiante Elétrico',
+    tag: 'AQUECIMENTO PELO CHÃO',
     desc: 'Aquecimento de pavimento por resistência eléctrica. Conforto uniforme desde o chão, sem correntes de ar. Ideal para casas de banho, cozinhas e divisões interiores.',
     path: '/products/piso-radiante',
     img: '/Piso radiante/Pisoradianteahtcasadebanho.jpg',
