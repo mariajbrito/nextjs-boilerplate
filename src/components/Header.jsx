@@ -3,28 +3,13 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, MessageCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { WA_URL as WA } from '@/config/company';
+import { PRODUCT_MENU } from '@/config/productMenu';
 
 const NAV = [
   {
     label: 'Produtos',
     path: '/products',
-    children: [
-      { label: 'Todos os Produtos', path: '/products' },
-      { group: 'Infravermelhos Exterior' },
-      { label: 'Solamagic', path: '/products/solamagic', badge: 'Premium' },
-      { label: 'ComfortSun', path: '/products/comfortsun', badge: 'Polivalente' },
-      { label: 'SRP eWave', path: '/products/srp-ewave', badge: 'Novidade' },
-      { group: 'Aquecimento Interior' },
-      { label: 'Duotherm Radiante', path: '/products/duotherm' },
-      { group: 'Proteção e Conforto' },
-      { label: 'ClimateCoating', path: '/products/climatecoating' },
-      { label: 'Drymat Anti-Humidade', path: '/products/drymat' },
-      { label: 'Bioclimatizadores', path: '/products/bioclimatizadores' },
-      { label: 'Biolareiras Herkell', path: '/products/eco-fireplaces' },
-      { label: 'Piso radiante eléctrico', path: '/products/piso-radiante' },
-      { group: 'Água Quente' },
-      { label: 'Esquentadores Clage', path: '/products/esquentadores' },
-    ]
+    children: PRODUCT_MENU,
   },
   {
     label: 'Soluções',
@@ -115,9 +100,25 @@ const DesktopDrop = ({ item }) => {
         <ChevronDown style={{ width: '14px', height: '14px', transition: 'transform 0.2s', transform: open ? 'rotate(180deg)' : 'none' }} />
       </button>
       <AnimatePresence>
+        {/*
+          Os treze produtos, em cinco grupos, pedem cerca de 720 px. Numa
+          janela de 768 px isso nao cabe, e sem travao as ultimas entradas
+          caiam fora do ecra, sem maneira de la chegar. Com ele a lista
+          encurta ao que cabe e desliza por dentro; nas janelas altas nada
+          muda, porque o travao fica acima da altura pedida.
+
+          Os 96 px sao o pior caso do topo da lista mais uma folga em baixo.
+          A lista pende do botao e nao do cabecalho, por isso o topo fica nos
+          58 px e nao nos 72 px que os 64 px do cabecalho mais os 8 px de
+          margem dariam; o travao conta pelos 72 px, que e o limite, e os 24
+          px restantes afastam-na da aresta de baixo.
+
+          overscroll-behavior impede que o fim da lista passe o deslocamento
+          a pagina atras dela.
+        */}
         {open && (
           <motion.div initial={{ opacity:0, y:8 }} animate={{ opacity:1, y:0 }} exit={{ opacity:0, y:8 }} transition={{ duration: 0.15 }}
-            style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)' }}>
+            style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>
             {item.children.map((c, i) => <DropItem key={i} item={c} onClose={() => setOpen(false)} />)}
           </motion.div>
         )}

@@ -2,15 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
 import { WA_URL as WA, COMPANY } from '@/config/company';
-
-const PRODUCTS = [
-  { label: 'Solamagic Premium', path: '/products/solamagic' },
-  { label: 'ComfortSun Polivalente', path: '/products/comfortsun' },
-  { label: 'Duotherm Radiante', path: '/products/duotherm' },
-  { label: 'ClimateCoating', path: '/products/climatecoating' },
-  { label: 'Drymat Anti-Humidade', path: '/products/drymat' },
-  { label: 'Bioclimatizadores', path: '/products/bioclimatizadores' },
-];
+import { PRODUCT_GROUPS } from '@/config/productMenu';
 
 const SOLUTIONS = [
   { label: 'Humidade nas Paredes', path: '/humidade-nas-paredes' },
@@ -111,20 +103,32 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Produtos */}
+          {/*
+            Produtos, pelos mesmos grupos da lista do cabecalho, que vem do
+            mesmo ficheiro. A etiqueta junta-se ao nome, ComfortSun mais
+            Polivalente, porque aqui nao ha espaco para a mostrar a parte.
+
+            A chave e o indice e nao o endereco: o ComfortSun e o
+            ClimateCoating estao em dois grupos e o endereco repetia-se.
+          */}
           <div>
             <p style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#B84500', marginBottom: '20px' }}>Produtos</p>
-            <ul style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-              {PRODUCTS.map(l => (
-                <li key={l.path}>
-                  <Link to={l.path} style={{ color: '#7A7470', textDecoration: 'none', fontSize: '14px', transition: 'color 0.2s', lineHeight: 1.5 }}
-                    onMouseEnter={e => e.target.style.color = '#F0EBE3'}
-                    onMouseLeave={e => e.target.style.color = '#7A7470'}>
-                    {l.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            {PRODUCT_GROUPS.map((g, gi) => (
+              <div key={gi} style={{ marginBottom: '20px' }}>
+                <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#6A6460', marginBottom: '10px' }}>{g.group}</p>
+                <ul style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                  {g.items.map((l, i) => (
+                    <li key={i}>
+                      <Link to={l.path} style={{ color: '#7A7470', textDecoration: 'none', fontSize: '14px', transition: 'color 0.2s', lineHeight: 1.5 }}
+                        onMouseEnter={e => e.target.style.color = '#F0EBE3'}
+                        onMouseLeave={e => e.target.style.color = '#7A7470'}>
+                        {l.badge ? `${l.label} ${l.badge}` : l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
 
           {/* Soluções */}
