@@ -20,7 +20,7 @@ export const PRODUCT_GROUPS = [
     group: 'Aquecimento Exterior',
     items: [
       { label: 'Solamagic', path: '/products/solamagic', badge: 'Premium' },
-      { label: 'ComfortSun', path: '/products/comfortsun', badge: 'Polivalente' },
+      { label: 'ComfortSun', path: '/products/comfortsun' },
       { label: 'SRP eWave', path: '/products/srp-ewave', badge: 'Novidade' },
     ],
   },
@@ -28,7 +28,7 @@ export const PRODUCT_GROUPS = [
     group: 'Aquecimento Interior',
     items: [
       { label: 'Duotherm Radiante', path: '/products/duotherm' },
-      { label: 'ComfortSun', path: '/products/comfortsun', badge: 'Polivalente' },
+      { label: 'ComfortSun', path: '/products/comfortsun' },
       { label: 'Piso radiante elétrico', path: '/products/piso-radiante' },
       { label: 'Biolareiras Herkell', path: '/products/eco-fireplaces' },
     ],

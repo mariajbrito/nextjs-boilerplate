@@ -117,8 +117,8 @@ export default function Footer() {
 
           {/*
             Produtos, pelos mesmos grupos da lista do cabecalho, que vem do
-            mesmo ficheiro. A etiqueta junta-se ao nome, ComfortSun mais
-            Polivalente, porque aqui nao ha espaco para a mostrar a parte.
+            mesmo ficheiro. A etiqueta junta-se ao nome, Solamagic mais
+            Premium, porque aqui nao ha espaco para a mostrar a parte.
 
             A chave e o indice e nao o endereco: o ComfortSun e o
             ClimateCoating estao em dois grupos e o endereco repetia-se.
