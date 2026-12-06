@@ -108,13 +108,13 @@ export default function PisoRadiantePage() {
                 items={[
                   { label: 'Início', path: '/' },
                   { label: 'Produtos', path: '/products' },
-                  { label: 'Piso Radiante Eléctrico', path: '/products/piso-radiante' },
+                  { label: 'Piso Radiante Elétrico', path: '/products/piso-radiante' },
                 ]}
                 dark
               />
             </div>
             <div className="flex-1 flex flex-col items-center justify-center text-center px-4 pb-8">
-              <span className="inline-block bg-orange-600 text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Proteção e Conforto</span>
+              <span className="inline-block bg-orange-600 text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Aquecimento Interior</span>
               <h1 className="text-4xl sm:text-6xl font-extrabold text-white mt-4 tracking-tight drop-shadow-lg">Piso Radiante Elétrico</h1>
               <p className="text-orange-400 font-semibold mt-2 text-lg drop-shadow">Chão e Pavimento Radiante · 1 mm de Espessura · Sem Obras</p>
             </div>
@@ -302,8 +302,8 @@ export default function PisoRadiantePage() {
               </div>
 
               <div className="bg-orange-50 border border-orange-200 rounded-2xl p-5">
-                <p className="text-xs font-bold uppercase tracking-widest text-orange-600 mb-2">Proteção e Conforto</p>
-                <p className="text-sm text-gray-700 mb-3">Conheça outras soluções da gama Proteção e Conforto da Evoluimos Comércio.</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-orange-600 mb-2">Humidade e conforto térmico</p>
+                <p className="text-sm text-gray-700 mb-3">Conheça outras soluções para humidade e conforto térmico.</p>
                 <Link to="/products/climatecoating" className="block text-xs text-orange-600 font-bold hover:text-orange-700 mb-1">
                   ClimateCoating →
                 </Link>
