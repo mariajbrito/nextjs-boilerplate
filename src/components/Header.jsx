@@ -55,10 +55,20 @@ const NAV = [
 const isNavActive = (item, pathname) =>
   item.matchPrefix ? pathname === item.path || pathname.startsWith(item.path + '/') : pathname === item.path;
 
-const DropItem = ({ item, onClose }) => {
+/**
+ * Uma entrada da lista de produtos, partilhada pela lista do computador e
+ * pela gaveta do telemovel.
+ *
+ * compact e a variante da gaveta. Ali os titulos de grupo estavam no mesmo
+ * laranja forte e no mesmo tamanho do computador, e, empilhados numa coluna
+ * estreita por cima do bloco de botoes, liam-se como as colunas do rodape em
+ * vez de como divisoes de um submenu. Na gaveta ficam mais pequenos e cinzentos:
+ * quem separa os grupos ali e o painel que os envolve, nao a cor do texto.
+ */
+const DropItem = ({ item, onClose, compact = false }) => {
   const location = useLocation();
   if (item.group) return (
-    <div style={{ padding: '10px 14px 4px', fontSize: '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#B84500', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ padding: compact ? '12px 12px 6px' : '10px 14px 4px', fontSize: compact ? '10px' : '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: compact ? '#6A6460' : '#B84500', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       {item.group}
     </div>
   );
@@ -267,19 +277,39 @@ export default function Header() {
                 </button>
               </div>
 
-              <div style={{ flex: 1, overflowY: 'auto', padding: '10px' }}>
+              {/*
+                Sem enchimento em cima de proposito. O que transborda e cortado
+                pela caixa de enchimento, mas o que fica colado ao topo prende-se
+                a caixa de conteudo, 10 px abaixo: sobrava uma frincha por onde
+                se via passar o risco laranja do painel por tras do titulo.
+              */}
+              <div style={{ flex: 1, overflowY: 'auto', padding: '0 10px 10px' }}>
                 {NAV.map((item, i) => item.children ? (
                   <div key={i}>
                     <button onClick={() => setExpanded(expanded === i ? null : i)}
                       aria-expanded={expanded === i}
-                      style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%', padding: '13px 12px', borderRadius: '10px', background: 'transparent', border: 'none', cursor: 'pointer', color: '#D5D0C8', fontWeight: 600, fontSize: '15px', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+                      /*
+                        Com o submenu aberto a lista fica com mais de mil pixeis e o
+                        titulo saia do ecra ao primeiro deslize, deixando a pessoa no
+                        meio de treze produtos sem saber de que menu eram. Colado ao
+                        topo, fica sempre a dizer onde se esta. O fundo opaco e preciso
+                        para o que desliza nao transparecer por tras.
+                      */
+                      style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%', padding: '13px 12px', borderRadius: '10px', background: expanded === i ? '#111114' : 'transparent', border: 'none', cursor: 'pointer', color: '#D5D0C8', fontWeight: 600, fontSize: '15px', fontFamily: "'Plus Jakarta Sans', sans-serif", position: expanded === i ? 'sticky' : 'static', top: 0, zIndex: 2 }}>
                       {item.label}
                       <ChevronDown style={{ width: '16px', height: '16px', transition: 'transform 0.2s', transform: expanded === i ? 'rotate(180deg)' : 'none' }} aria-hidden="true" />
                     </button>
                     <AnimatePresence>
                       {expanded === i && (
-                        <motion.div initial={{ height:0, opacity:0 }} animate={{ height:'auto', opacity:1 }} exit={{ height:0, opacity:0 }} style={{ overflow: 'hidden', paddingLeft: '8px' }}>
-                          {item.children.map((c, j) => <DropItem key={j} item={c} onClose={() => setMobileOpen(false)} />)}
+                        <motion.div initial={{ height:0, opacity:0 }} animate={{ height:'auto', opacity:1 }} exit={{ height:0, opacity:0 }} style={{ overflow: 'hidden' }}>
+                          {/*
+                            Painel com fundo proprio, risco laranja a esquerda e margem
+                            em baixo. Sem ele os treze produtos encostavam ao resto do
+                            menu e nao se via onde acabavam e comecava "Solucoes".
+                          */}
+                          <div style={{ background: 'rgba(255,255,255,0.04)', borderLeft: '2px solid #B84500', borderRadius: '10px', margin: '2px 0 14px', padding: '2px 0 6px' }}>
+                            {item.children.map((c, j) => <DropItem key={j} item={c} onClose={() => setMobileOpen(false)} compact />)}
+                          </div>
                         </motion.div>
                       )}
                     </AnimatePresence>
@@ -290,10 +320,13 @@ export default function Header() {
                     {item.label}
                   </Link>
                 ))}
-              </div>
 
-              <div style={{ padding: '14px', borderTop: '1px solid rgba(255,255,255,0.07)', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', paddingBottom: '4px' }}>
+                {/*
+                  O Facebook e o Instagram vinham no bloco fixo de baixo, onde
+                  custavam 54 px de altura a toda a gente. Aqui, no fim da lista
+                  a seguir a Contacto, so ocupam espaco a quem desliza ate eles.
+                */}
+                <div style={{ display: 'flex', gap: '10px', padding: '14px 12px 4px' }}>
                   <a href="https://www.facebook.com/evoluimoscomercio/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
                     style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '40px', height: '40px', borderRadius: '10px', border: '1px solid rgba(255,255,255,0.09)', background: 'rgba(255,255,255,0.04)', color: '#8A8490', textDecoration: 'none' }}>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -309,14 +342,27 @@ export default function Header() {
                     </svg>
                   </a>
                 </div>
+              </div>
+
+              {/*
+                Dois botoes lado a lado, de 44 px, que e o alvo de toque minimo.
+                Empilhados, e com as redes sociais por cima, este bloco ocupava
+                190 px fixos: num ecra de 640 px era quase um terco da gaveta,
+                tirado a lista. Assim fica por volta de 77 px.
+
+                O segundo botao diz so "Orcamento". "Pedir Orcamento" nao cabe
+                em meia gaveta a 360 px de ecra, e um texto que mudasse com a
+                largura era pior do que um que e sempre o mesmo.
+              */}
+              <div style={{ padding: '16px 14px', borderTop: '1px solid rgba(255,255,255,0.07)', display: 'flex', gap: '8px' }}>
                 <a href={WA} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
-                  style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '14px', background: '#16A34A', color: '#fff', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none' }}>
+                  style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', height: '44px', background: '#16A34A', color: '#fff', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none' }}>
                   <MessageCircle style={{ width: '18px', height: '18px' }} aria-hidden="true" />
-                  Contactar via WhatsApp
+                  WhatsApp
                 </a>
                 <Link to="/contact"
-                  style={{ display: 'block', padding: '14px', background: '#B84500', color: '#fff', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textAlign: 'center', textDecoration: 'none' }}>
-                  Pedir Orçamento
+                  style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', height: '44px', background: '#B84500', color: '#fff', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none' }}>
+                  Orçamento
                 </Link>
               </div>
             </motion.nav>
