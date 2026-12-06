@@ -46,7 +46,19 @@ export default function Footer() {
 
       {/* Links grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6" style={{ padding: '52px 24px' }}>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-10">
+        {/*
+          Quatro colunas, mas a dos produtos leva o dobro da largura a partir
+          dos 1280 px, onde se divide em duas por dentro. Em partes iguais a
+          coluna tinha 278 px, que repartidos davam 130 px a cada metade e
+          partiam em duas linhas oito das doze ligacoes e quatro dos cinco
+          titulos. Com 2fr as metades ficam com cerca de 210 px e nada parte,
+          que o nome mais longo, Esquentadores eletricos Clage, pede 206 px.
+
+          Abaixo dos 1280 px fica tudo como estava: as outras colunas ainda
+          precisam da largura que o 2fr lhes tirava, e a mais apertada delas,
+          Reduzir Custos de Aquecimento, pede 205 px.
+        */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 xl:grid-cols-[1fr_2fr_1fr_1fr] gap-10">
 
           {/* Contactos */}
           <div className="col-span-2 lg:col-span-1">
@@ -113,22 +125,33 @@ export default function Footer() {
           */}
           <div>
             <p style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#B84500', marginBottom: '20px' }}>Produtos</p>
-            {PRODUCT_GROUPS.map((g, gi) => (
-              <div key={gi} style={{ marginBottom: '20px' }}>
-                <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#6A6460', marginBottom: '10px' }}>{g.group}</p>
-                <ul style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                  {g.items.map((l, i) => (
-                    <li key={i}>
-                      <Link to={l.path} style={{ color: '#7A7470', textDecoration: 'none', fontSize: '14px', transition: 'color 0.2s', lineHeight: 1.5 }}
-                        onMouseEnter={e => e.target.style.color = '#F0EBE3'}
-                        onMouseLeave={e => e.target.style.color = '#7A7470'}>
-                        {l.badge ? `${l.label} ${l.badge}` : l.label}
-                      </Link>
-                    </li>
+            {/*
+              Aquecimento de um lado, os outros tres grupos do outro. No
+              telemovel o grid tem uma coluna so e as duas metades empilham,
+              o que devolve a ordem seguida dos cinco grupos.
+            */}
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-8">
+              {[PRODUCT_GROUPS.slice(0, 2), PRODUCT_GROUPS.slice(2)].map((half, hi) => (
+                <div key={hi}>
+                  {half.map((g, gi) => (
+                    <div key={gi} style={{ marginBottom: '20px' }}>
+                      <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#6A6460', marginBottom: '10px' }}>{g.group}</p>
+                      <ul style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+                        {g.items.map((l, i) => (
+                          <li key={i}>
+                            <Link to={l.path} style={{ color: '#7A7470', textDecoration: 'none', fontSize: '14px', transition: 'color 0.2s', lineHeight: 1.5 }}
+                              onMouseEnter={e => e.target.style.color = '#F0EBE3'}
+                              onMouseLeave={e => e.target.style.color = '#7A7470'}>
+                              {l.badge ? `${l.label} ${l.badge}` : l.label}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   ))}
-                </ul>
-              </div>
-            ))}
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Soluções */}
