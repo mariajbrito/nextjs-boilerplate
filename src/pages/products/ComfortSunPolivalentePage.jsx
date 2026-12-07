@@ -37,7 +37,7 @@ export default function ComfortSunPolivalentePage() {
     <>
       <SEOHead
         title="Torres de Aquecimento para Esplanadas e Eventos | ComfortSun"
-        description="Torres de aquecimento por infravermelhos 2000W para exterior (IP65, Bluetooth). Portáteis, ideais para esplanadas, terraços e eventos. A partir de 399€ + IVA."
+        description="Torres de aquecimento por infravermelhos 2000W para exterior (IP65, Bluetooth). Portáteis para esplanadas, terraços e eventos. Peça orçamento personalizado."
         canonical="/products/comfortsun/polivalente"
         schemas={[
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'ComfortSun', path: '/products/comfortsun' }, { name: 'Polivalente', path: '/products/comfortsun/polivalente' }]),

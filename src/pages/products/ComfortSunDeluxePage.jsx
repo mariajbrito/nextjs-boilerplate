@@ -60,7 +60,7 @@ export default function ComfortSunDeluxePage() {
     <>
       <SEOHead
         title="Aquecedor Infravermelhos com App | ComfortSun Deluxe"
-        description="Aquecedores ComfortSun Deluxe 2000W e 2800W com Bluetooth, app e telecomando. Calor imediato para esplanadas e uso portátil. A partir de 412€ + IVA."
+        description="Aquecedores ComfortSun Deluxe 2000W e 2800W com Bluetooth, app e telecomando. Calor imediato para esplanadas e uso portátil. Peça orçamento personalizado."
         canonical="/products/comfortsun/deluxe"
         schemas={[
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'ComfortSun', path: '/products/comfortsun' }, { name: 'Deluxe', path: '/products/comfortsun/deluxe' }]),
