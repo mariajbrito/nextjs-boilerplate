@@ -73,26 +73,6 @@ export const generateOrganizationSchema = () => {
   };
 };
 
-export const generateProductSchema = (product) => {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    'name': product.name,
-    'description': product.description,
-    'image': product.image,
-    'brand': {
-      '@type': 'Brand',
-      'name': product.brand || COMPANY.name,
-    },
-    'offers': {
-      '@type': 'Offer',
-      'availability': 'https://schema.org/InStock',
-      'priceCurrency': 'EUR',
-      'url': product.url,
-    },
-  };
-};
-
 export const generateFAQSchema = (faqs) => {
   return {
     '@context': 'https://schema.org',

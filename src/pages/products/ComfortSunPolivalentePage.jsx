@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ComfortSunLineNav from '@/components/ComfortSunLineNav';
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 const MODELS = [
   {
@@ -40,7 +40,6 @@ export default function ComfortSunPolivalentePage() {
         description="Torres de aquecimento por infravermelhos 2000W para exterior (IP65, Bluetooth). Portáteis, ideais para esplanadas, terraços e eventos. A partir de 399€ + IVA."
         canonical="/products/comfortsun/polivalente"
         schemas={[
-          generateProductSchema({ name: 'ComfortSun Polivalente', description: 'Torres de 2000W para exterior (IP65, Bluetooth). Portáteis, ideais para esplanadas, terraços e eventos ao ar livre.', image: `${COMPANY.baseUrl}/aquecimentopolivalente.webp`, brand: 'ComfortSun', url: `${COMPANY.baseUrl}/products/comfortsun/polivalente` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'ComfortSun', path: '/products/comfortsun' }, { name: 'Polivalente', path: '/products/comfortsun/polivalente' }]),
         ]}
       />

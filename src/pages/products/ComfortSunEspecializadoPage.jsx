@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ComfortSunLineNav from '@/components/ComfortSunLineNav';
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 const MODELS = [
   {
@@ -61,7 +61,6 @@ export default function ComfortSunEspecializadoPage() {
         description="Aquecedores infravermelhos ComfortSun para casa de banho (IP24, TÜV) e fraldário de bebé. Aquecimento instantâneo seguro em ambientes húmidos."
         canonical="/products/comfortsun/especializado"
         schemas={[
-          generateProductSchema({ name: 'ComfortSun Especializado', description: 'Aquecedores para casa de banho (IP24, TÜV) e fraldário para bebés. Segurança e conforto em ambientes húmidos.', image: `${COMPANY.baseUrl}/ComfortSun/aquecedorwc.jpg`, brand: 'ComfortSun', url: `${COMPANY.baseUrl}/products/comfortsun/especializado` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'ComfortSun', path: '/products/comfortsun' }, { name: 'Especializado', path: '/products/comfortsun/especializado' }]),
         ]}
       />

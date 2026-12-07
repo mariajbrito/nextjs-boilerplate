@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle, Flame } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 export default function EcoFireplacesPage() {
   return (
@@ -16,7 +16,6 @@ export default function EcoFireplacesPage() {
         canonical="/products/eco-fireplaces"
         image="/biolareiras/biolareira.jpg"
         schemas={[
-          generateProductSchema({ name: 'Biolareiras Herkell', description: 'Biolareiras a bio-etanol e grelhadores a pellets. Sem chaminé, sem gás, 100% ecológico.', image: `${COMPANY.baseUrl}/biolareiras/biolareira.jpg`, brand: 'Herkell', url: `${COMPANY.baseUrl}/products/eco-fireplaces` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'Biolareiras', path: '/products/eco-fireplaces' }]),
         ]}
       />

@@ -8,7 +8,7 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 /* Dados confirmados na documentacao do fabricante (Superior Radiant Products,
    brochura dos modelos eWAVE de onda media). As medidas originais estao
@@ -95,14 +95,6 @@ export default function SrpEwavePage() {
         canonical="/products/srp-ewave"
         image="/srp-eWave2.webp"
         schemas={[
-          generateProductSchema({
-            name: 'SRP eWave',
-            description:
-              'Aquecedores elétricos de infravermelhos de onda média, sem emissão de luz visível. Emissor em alumínio anodizado negro, IP55, certificados para interior e exterior. Indicados para espaços exteriores cobertos ou protegidos.',
-            image: `${COMPANY.baseUrl}/srp-eWave2.webp`,
-            brand: 'SRP',
-            url: `${COMPANY.baseUrl}/products/srp-ewave`,
-          }),
           generatePtBreadcrumb([
             { name: 'Produtos', path: '/products' },
             { name: 'SRP eWave', path: '/products/srp-ewave' },

@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle, Wind } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 const MODELS = [
   { name: 'Elite 8', area: 'até 15 m²', desc: 'Compacto e silencioso. Ideal para escritórios, quartos e pequenas salas.' },
@@ -22,7 +22,6 @@ export default function BioclimatizadoresPage() {
         canonical="/products/bioclimatizadores"
         image="/Bioclimatizadores/bioclimatizadorquarto.png"
         schemas={[
-          generateProductSchema({ name: 'Bioclimatizadores', description: 'Arrefecimento natural sem compressor, baixo consumo, sem gases. Alternativa saudável ao ar condicionado.', image: `${COMPANY.baseUrl}/Bioclimatizadores/bioclimatizadorquarto.png`, brand: 'Evoluimos Comércio', url: `${COMPANY.baseUrl}/products/bioclimatizadores` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'Bioclimatizadores', path: '/products/bioclimatizadores' }]),
         ]}
       />

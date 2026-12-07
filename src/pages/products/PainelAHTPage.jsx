@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 const FEATURES = [
   'Ecrã LED touchscreen integrado no painel',
@@ -27,7 +27,6 @@ export default function PainelAHTPage() {
         canonical="/products/painel-aht"
         image="/ComfortSun/painelaht.jpg"
         schemas={[
-          generateProductSchema({ name: 'Painel AHT ComfortSun', description: 'Painel de aquecimento interior por infravermelhos. Touchscreen, Wi-Fi, timer programável e duplo termostato.', image: `${COMPANY.baseUrl}/ComfortSun/painelaht.jpg`, brand: 'ComfortSun', url: `${COMPANY.baseUrl}/products/painel-aht` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'Painel AHT', path: '/products/painel-aht' }]),
         ]}
       />

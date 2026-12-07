@@ -85,7 +85,7 @@ const ALL_PRODUCTS = [
     tag: 'AQUECIMENTO PELO CHÃO',
     desc: 'Aquecimento de pavimento por resistência eléctrica. Conforto uniforme desde o chão, sem correntes de ar. Ideal para casas de banho, cozinhas e divisões interiores.',
     path: '/products/piso-radiante',
-    img: '/Piso radiante/Pisoradianteahtcasadebanho.jpg',
+    img: '/Piso%20radiante/Pisoradianteahtcasadebanho.jpg',
   },
 ];
 

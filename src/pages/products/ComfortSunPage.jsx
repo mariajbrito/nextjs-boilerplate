@@ -4,8 +4,8 @@ import { CheckCircle2, ArrowRight, MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 const LINES = [
   {
@@ -95,7 +95,6 @@ export default function ComfortSunPage() {
         canonical="/products/comfortsun"
         image="/ComfortSun/esplanada.png"
         schemas={[
-          generateProductSchema({ name: 'ComfortSun', description: 'Gama de aquecedores infravermelhos para esplanadas, hotéis, jardins e interior. Tecnologia alemã TÜV.', image: `${COMPANY.baseUrl}/ComfortSun/esplanada.png`, brand: 'ComfortSun', url: `${COMPANY.baseUrl}/products/comfortsun` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'ComfortSun', path: '/products/comfortsun' }]),
         ]}
       />

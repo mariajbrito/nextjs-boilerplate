@@ -5,8 +5,8 @@ import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
 
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 
 export default function DuothermPage() {
   const benefits = [
@@ -29,7 +29,6 @@ export default function DuothermPage() {
         canonical="/products/duotherm"
         image="/Duotherm/saladeestar.png"
         schemas={[
-          generateProductSchema({ name: 'Duotherm', description: 'Radiadores em pedra natural com aquecimento por infravermelhos. Produzido em Portugal, tecnologia alemã. Sem CO2, sem manutenção.', image: `${COMPANY.baseUrl}/Duotherm/saladeestar.png`, brand: 'Duotherm', url: `${COMPANY.baseUrl}/products/duotherm` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'Duotherm', path: '/products/duotherm' }]),
         ]}
       />

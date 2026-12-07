@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle, Droplets, Zap, FileText, ExternalLink, Shi
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
 
 const FEATURES = [
   'Aquecimento instantâneo sem depósito',
@@ -56,7 +56,6 @@ export default function EsquentadoresPage() {
         description="Esquentador elétrico instantâneo sem gás e sem depósito: água quente imediata, sem botija e sem exaustão. Modelos monofásicos e trifásicos Clage, alternativa ao termoacumulador."
         canonical="/products/esquentadores"
         schemas={[
-          generateProductSchema({ name: 'Esquentadores Clage', description: 'Esquentadores elétricos instantâneos sem depósito. Água quente imediata, alta eficiência energética. Tecnologia alemã.', image: `${COMPANY.baseUrl}/Esquentadores/produto1.png`, brand: 'Clage', url: `${COMPANY.baseUrl}/products/esquentadores` }),
           generateFAQSchema(FAQS),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'Esquentador Elétrico Sem Gás', path: '/products/esquentadores' }]),
         ]}

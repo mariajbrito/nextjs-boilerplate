@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
 
 const FEATURES = [
   'Aquecimento uniforme por toda a superfície do piso',
@@ -84,9 +84,8 @@ export default function PisoRadiantePage() {
         title="Piso Radiante Elétrico: Preço, Consumo e Instalação | AHT"
         description="Piso radiante elétrico ultrafino de 1 mm, aplicado sem obras sob cerâmica, pedra ou vinyl. Saiba o preço, o consumo real e onde instalar chão ou pavimento radiante elétrico."
         canonical="/products/piso-radiante"
-        image="/Piso radiante/Pisoradianteahtcasadebanho.jpg"
+        image="/Piso%20radiante/Pisoradianteahtcasadebanho.jpg"
         schemas={[
-          generateProductSchema({ name: 'Piso Radiante Elétrico AHT', description: 'Piso radiante elétrico ultrafino de 1 mm em metal amorfo, para aquecimento de pavimento sob cerâmica, pedra ou vinyl. Termostato programável, instalação sem obras.', image: `${COMPANY.baseUrl}/Piso radiante/Pisoradianteahtcasadebanho.jpg`, brand: 'AHT', url: `${COMPANY.baseUrl}/products/piso-radiante` }),
           generateFAQSchema(FAQS),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'Piso Radiante Elétrico', path: '/products/piso-radiante' }]),
         ]}
@@ -96,7 +95,7 @@ export default function PisoRadiantePage() {
         {/* Hero */}
         <div className="relative h-80 md:h-[520px] overflow-hidden">
           <img
-            src="/Piso radiante/Pisoradianteahtcasadebanho.jpg"
+            src="/Piso%20radiante/Pisoradianteahtcasadebanho.jpg"
             alt="Piso radiante eléctrico AHT em casa de banho"
             className="w-full h-full object-cover object-center"
             loading="eager"
@@ -148,7 +147,7 @@ export default function PisoRadiantePage() {
               {/* Photo in text */}
               <div className="rounded-2xl overflow-hidden shadow-md">
                 <img
-                  src="/Piso radiante/pisoradianteaht.jpg"
+                  src="/Piso%20radiante/pisoradianteaht.jpg"
                   alt="Sistema de piso radiante eléctrico AHT instalado"
                   className="w-full object-cover"
                   style={{ maxHeight: '340px', objectPosition: 'center' }}

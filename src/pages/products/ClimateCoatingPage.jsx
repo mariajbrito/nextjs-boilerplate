@@ -5,8 +5,8 @@ import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
 
-import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateProductSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { WA_URL as WA } from '@/config/company';
+import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import { SIMULADOR_CONFIG } from '@/config/simulador';
 import { calcularZona, formatarEuros, formatarNumero, formatarPercentagem } from '@/lib/simulador';
 
@@ -37,7 +37,6 @@ export default function ClimateCoatingPage() {
         canonical="/products/climatecoating"
         image="/ClimateCoating/bannermarketing.png"
         schemas={[
-          generateProductSchema({ name: 'ClimateCoating', description: 'Membrana cerâmica de nanotecnologia alemã. Isola termicamente, regula humidade, aplica-se como tinta. Economias de 30-40% em climatização.', image: `${COMPANY.baseUrl}/ClimateCoating/bannermarketing.png`, brand: 'ClimateCoating', url: `${COMPANY.baseUrl}/products/climatecoating` }),
           generatePtBreadcrumb([{ name: 'Produtos', path: '/products' }, { name: 'ClimateCoating', path: '/products/climatecoating' }]),
         ]}
       />
