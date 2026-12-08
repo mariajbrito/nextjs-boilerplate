@@ -113,6 +113,11 @@ const FAQS = [
   },
   {
     cat: 'moisture',
+    q: 'A Climate Coating é isolamento térmico?',
+    a: 'Não. A Climate Coating é um revestimento de melhoramento térmico: contribui para o conforto térmico e para a melhoria do ambiente interior, mas não é um material de isolamento nem substitui o isolamento do edifício.',
+  },
+  {
+    cat: 'moisture',
     q: 'Posso usar ClimateCoating no exterior do edifício?',
     a: 'Sim. A versão ThermoProtect é uma membrana impermeável que protege contra chuva e humidade, ao mesmo tempo que reflete o calor solar no verão. A versão ThermoActive é específica para coberturas planas e inclinadas, reduzindo drasticamente o ganho de calor no verão.',
   },
