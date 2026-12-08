@@ -6,7 +6,7 @@ import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ShareButtons from '@/components/blog/ShareButtons';
 import { WA_URL as WA, COMPANY } from '@/config/company';
-import { generateBlogPostingSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { generateBlogPostingSchema, generateFAQSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import {
   BLOG_BASE, findPost, formatDate, postPath, postSeoTitle, postsByDate,
 } from '@/content/blog/posts';
@@ -57,6 +57,11 @@ export default function BlogPostPage() {
         type="article"
         schemas={[
           generateBlogPostingSchema(post, urlAbsoluto),
+          /* So os artigos que tenham uma seccao de perguntas declaram FAQPage.
+             As perguntas vem de post.faqs, que e tambem o que o corpo do artigo
+             desenha, por isso o texto marcado esta sempre visivel na pagina,
+             como o Google exige. */
+          ...(post.faqs?.length ? [generateFAQSchema(post.faqs)] : []),
           generatePtBreadcrumb([
             { name: 'Blogue', path: BLOG_BASE },
             { name: post.title, path: canonical },
@@ -161,8 +166,10 @@ export default function BlogPostPage() {
           <ShareButtons url={canonical} title={post.title} className="pb-8 border-b border-gray-200" />
 
           {/* O texto do artigo. A formatação vem de .artigo-corpo, em index.css */}
+          {/* O artigo recebe a sua propria ficha, para poder desenhar a partir
+              dela o que tambem vai para os dados estruturados, como as faqs. */}
           <div className="artigo-corpo mt-10">
-            <Corpo />
+            <Corpo post={post} />
           </div>
 
           <div className="mt-12 pt-8 border-t border-gray-200">

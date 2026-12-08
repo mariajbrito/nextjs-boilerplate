@@ -50,11 +50,69 @@
  *                cartao usa image em todos os tamanhos, como sempre usou.
  *   tags         etiquetas curtas mostradas no cartao e no artigo
  *   readingMin   tempo de leitura estimado, em minutos
+ *   faqs         perguntas e respostas do artigo, opcional. Texto simples, sem
+ *                marcacao, porque e daqui que sai ao mesmo tempo a seccao
+ *                visivel do artigo e o FAQPage dos dados estruturados. O Google
+ *                exige que a resposta marcada esteja visivel na pagina, e ter
+ *                uma unica origem e o que garante que as duas nunca divergem.
  */
 
 export const BLOG_BASE = '/blogue';
 
 export const POSTS = [
+  {
+    slug: 'aquecimento-esplanadas-infravermelhos-ou-gas',
+    title: 'Aquecimento para esplanadas: o que funciona mesmo no inverno',
+    seoTitle: 'Aquecimento para esplanadas: o que funciona no inverno',
+    description:
+      'Infravermelhos ou gás na esplanada? O que muda na instalação, na manutenção e no uso, e como escolher entre torres portáteis e aparelhos fixos.',
+    excerpt:
+      'Ao ar livre, aquecer o ar é dinheiro deitado fora: o calor sobe e vai-se embora. Como funcionam os infravermelhos, o que muda mesmo em relação ao gás e o que perguntar antes de equipar uma esplanada.',
+    date: '2026-12-08',
+    author: 'Eduardo Catarino',
+    authorImage: '/eduardocatarino.jpg',
+    image: '/aquecimento-esplanadas-capa.webp',
+    imageAlt:
+      'Quatro pessoas sentadas a uma mesa de madeira numa esplanada envidraçada, a conversar e a beber vinho tinto, com um aquecedor de infravermelhos aceso suspenso por cima da mesa',
+    imageW: 1600,
+    imageH: 900,
+    imageRatio: '16 / 9',
+    cardImage: '/aquecimento-esplanadas-card.webp',
+    tags: ['Aquecimento exterior', 'Esplanadas', 'Aconselhamento técnico'],
+    readingMin: 6,
+    faqs: [
+      {
+        question: 'A esplanada é coberta ou está exposta à chuva?',
+        answer:
+          'É a primeira pergunta, porque muda o aparelho. Numa esplanada coberta, numa pérgola ou num alpendre cabem modelos fixos de parede ou de teto, como os SRP eWave, com classificação IP55 e certificação para interior e exterior. Num espaço aberto, sem nada por cima, o que faz sentido são as torres ComfortSun com IP 65, que resistem à humidade e à intempérie. O ComfortSun Deluxe de parede tem IP 25, por isso pede um lugar resguardado.',
+      },
+      {
+        question: 'Que área é preciso aquecer, e com quantos aparelhos?',
+        answer:
+          'O calor dos infravermelhos é direcional: aquece quem está à frente dele, não a esplanada toda. As torres ComfortSun de 2000 W e os modelos CS 2000BT e CS 2800BT cobrem até 14 m² cada um. Contar as mesas que quer servir dá logo uma ideia do número de aparelhos, e é esse número, e não a potência de um só, que resolve um espaço inteiro.',
+      },
+      {
+        question: 'O aquecedor fica fixo ou muda de sítio?',
+        answer:
+          'As torres ComfortSun são de uso móvel, sem instalação permanente, e vão para onde a esplanada estiver nesse dia. Os modelos fixos montam-se em parede ou teto, e os SRP eWave têm inclinação regulável e caixa de ligação estanque já integrada no corpo do aparelho. Há ainda suportes móveis telescópicos até 210 cm de altura e braçadeiras para fixar ao tubo de um chapéu de sol, em secções até 40 mm.',
+      },
+      {
+        question: 'A luz do aquecedor incomoda ao jantar?',
+        answer:
+          'Depende da tecnologia. Os infravermelhos de onda curta, como os Solamagic, dão luz, e é por isso que existe a opção Low Glare. Nos ComfortSun Deluxe a lâmpada Low Glare vem incluída e há opção Dark Glare. Se o ambiente noturno não pode mudar nada, os SRP eWave são de onda média e não emitem luz visível.',
+      },
+      {
+        question: 'Que ligação elétrica existe no local?',
+        answer:
+          'Convém saber antes de escolher, não depois. Os ComfortSun da linha profissional têm opções de ficha simples, interruptor ou cabo integrado. Os SRP eWave vão de 1500 W a 4500 W e existem em versão monofásica ou trifásica. É a instalação elétrica do sítio que limita o que lá pode ser ligado, e não o contrário.',
+      },
+      {
+        question: 'Quanta manutenção vou ter pela frente?',
+        answer:
+          'Nos aquecedores elétricos de infravermelhos não há peças móveis nem manutenção regular. Não há botijas para trocar nem queimador para inspecionar. Os SRP eWave têm anodização espessa e resistente à corrosão, com garantia de substituição completa do aparelho.',
+      },
+    ],
+  },
   {
     slug: 'piso-radiante-eletrico-preco-consumo-instalacao',
     title: 'Piso radiante elétrico: preço, consumo e instalação',
