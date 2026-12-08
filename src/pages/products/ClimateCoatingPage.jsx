@@ -70,11 +70,6 @@ export default function ClimateCoatingPage() {
                 <p className="text-gray-700 leading-relaxed mb-5">
                   Climate Coating é aplicado como se fosse uma tinta, mas tecnicamente trata-se de um revestimento líquido altamente respirável, que forma uma membrana flexível e resistente com propriedades endotérmicas. Com base em resultados globais, verifica-se uma poupança energética entre 15% e 40%, dependendo de vários fatores.
                 </p>
-                <blockquote className="border-l-4 border-blue-600 bg-blue-50 rounded-r-2xl px-5 py-4">
-                  <p className="text-gray-800 font-bold text-base leading-snug">
-                    "Não é uma tinta normal e não é um sistema de isolamento. Mas substitui ambos!"
-                  </p>
-                </blockquote>
               </div>
 
               {/* Convite ao simulador. Números vindos de src/config/simulador.js */}

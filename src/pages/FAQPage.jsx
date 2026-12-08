@@ -108,8 +108,8 @@ const FAQS = [
   },
   {
     cat: 'moisture',
-    q: 'O ClimateCoating substitui o isolamento tradicional?',
-    a: 'Em muitos casos, sim. Funciona como mais do que uma tinta, substitui tanto a pintura como sistemas de isolamento convencional. A membrana cerâmica cria um efeito endotérmico que regula a temperatura e humidade, com resultados validados por estudos internacionais.',
+    q: 'O ClimateCoating substitui um cápoto?',
+    a: 'Não. É um revestimento cerâmico que melhora o conforto térmico e regula a humidade, sem as obras de um cápoto. Em fachadas que não podem receber ETICS, é uma alternativa para melhorar o ambiente interior.',
   },
   {
     cat: 'moisture',
