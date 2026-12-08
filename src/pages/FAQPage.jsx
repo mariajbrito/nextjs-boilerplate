@@ -234,23 +234,34 @@ function FAQItem({ item, globalIndex, isOpen, onToggle }) {
           />
         </button>
       </h3>
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            id={panelId}
-            role="region"
-            aria-labelledby={buttonId}
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-          >
-            <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100 pt-4">
-              {item.a}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* A resposta existe sempre no DOM e e escondida so visualmente, com
+          altura zero e overflow oculto.
+
+          Antes estava dentro de {isOpen && ...}, o que a deixava fora do HTML
+          servido: a pagina pre-renderizada trazia as 36 perguntas mas nenhuma
+          resposta, enquanto o FAQPage dos dados estruturados as marcava na
+          mesma. O Google exige que a resposta marcada esteja na pagina, e
+          marcar texto que a pagina nao contem arrisca o resultado enriquecido
+          de /faqs inteiro.
+
+          O aspeto e a animacao sao os mesmos de antes, os mesmos 0,2 segundos
+          entre altura zero e altura automatica. O aria-hidden evita que um
+          leitor de ecra leia as respostas fechadas, que continuam presentes
+          para quem le o codigo da pagina. */}
+      <motion.div
+        id={panelId}
+        role="region"
+        aria-labelledby={buttonId}
+        aria-hidden={!isOpen}
+        initial={false}
+        animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+        transition={{ duration: 0.2 }}
+        style={{ overflow: 'hidden' }}
+      >
+        <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100 pt-4">
+          {item.a}
+        </div>
+      </motion.div>
     </div>
   );
 }
