@@ -82,8 +82,8 @@ export default function LisboaPage() {
   return (
     <>
       <SEOHead
-        title="Isolamento Térmico e Humidade em Lisboa | Sem Obras"
-        description="Soluções de aquecimento, eliminação de humidade ascendente e isolamento térmico em Lisboa, Cascais, Sintra, Almada e Setúbal. Análise gratuita ao imóvel."
+        title="Melhoramento Térmico e Humidade em Lisboa | Sem Obras"
+        description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico em Lisboa, Cascais, Sintra, Almada e Setúbal. Análise gratuita ao imóvel."
         canonical="/lisboa"
         image="/ClimateCoating/bannermarketing.png"
         schemas={[
@@ -91,7 +91,7 @@ export default function LisboaPage() {
           generateFAQSchema(FAQS),
           generateServiceSchema({
             name: 'Soluções de Conforto Térmico em Lisboa',
-            description: 'Aquecimento, anti-humidade e isolamento térmico em Lisboa e área metropolitana.',
+            description: 'Aquecimento, anti-humidade e melhoramento térmico em Lisboa e área metropolitana.',
             url: `${COMPANY.baseUrl}/lisboa`,
             serviceType: 'Conforto térmico residencial e empresarial',
             areaServed: [
@@ -119,7 +119,7 @@ export default function LisboaPage() {
                   Lisboa
                 </div>
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
-                  Aquecimento, Anti-Humidade e Isolamento Térmico <span className="text-orange-600">em Lisboa</span>
+                  Aquecimento, Anti-Humidade e Melhoramento Térmico <span className="text-orange-600">em Lisboa</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
                   Servimos toda a área metropolitana de Lisboa, do litoral atlântico à península de Setúbal. Trabalhamos com habitação privada, prédios antigos do centro histórico, condomínios e estabelecimentos comerciais.

@@ -55,12 +55,12 @@ const ReduceHeatingCostsPage = () => {
   const tips = isPt ? [
     { title: 'Aquecimento por zonas', desc: 'Aqueça apenas as divisões em uso. Os radiadores Duotherm permitem controlo independente por divisão.' },
     { title: 'Temperatura de conforto mais baixa', desc: 'A sensação de calor dos infravermelhos é igual à de ar aquecido 2-3°C mais alto o que significa menos consumo.' },
-    { title: 'Isolamento das paredes', desc: 'O ClimateCoating retém até 30% do calor que normalmente se perde pelas paredes e tetos.' },
+    { title: 'Melhoramento térmico das paredes', desc: 'O ClimateCoating retém até 30% do calor que normalmente se perde pelas paredes e tetos.' },
     { title: 'Programação inteligente', desc: 'Vários modelos Duotherm incluem termostato e temporizador, evitando gastos desnecessários.' },
   ] : [
     { title: 'Zone heating', desc: 'Heat only rooms in use. Duotherm radiators allow independent control per room.' },
     { title: 'Lower comfort temperature', desc: 'The warmth of infrared feels the same as air heated 2-3°C higher which means less consumption.' },
-    { title: 'Wall insulation', desc: 'ClimateCoating retains up to 30% of the heat normally lost through walls and ceilings.' },
+    { title: 'Wall thermal improvement', desc: 'ClimateCoating retains up to 30% of the heat normally lost through walls and ceilings.' },
     { title: 'Smart scheduling', desc: 'Several Duotherm models include a thermostat and timer, avoiding unnecessary spending.' },
   ];
 
@@ -221,12 +221,12 @@ const ReduceHeatingCostsPage = () => {
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-1">
-                        {isPt ? 'Isolamento com ClimateCoating' : 'Insulation with ClimateCoating'}
+                        {isPt ? 'Melhoramento térmico com ClimateCoating' : 'Thermal improvement with ClimateCoating'}
                       </h3>
                       <p className="text-sm text-gray-600">
                         {isPt
-                          ? 'Aplicar membrana cerâmica em paredes e tetos reduz perdas de 30%. Melhora o isolamento existente e impede pontes térmicas. ROI em 4-6 anos.'
-                          : 'Applying ceramic membrane to walls and ceilings reduces losses by 30%. Improves existing insulation and prevents thermal bridges. ROI in 4-6 years.'}
+                          ? 'Aplicar membrana cerâmica em paredes e tetos reduz perdas de 30%. Complementa o isolamento existente. ROI em 4-6 anos.'
+                          : 'Applying ceramic membrane to walls and ceilings reduces losses by 30%. Complements existing insulation. ROI in 4-6 years.'}
                       </p>
                     </div>
                   </div>
@@ -240,8 +240,8 @@ const ReduceHeatingCostsPage = () => {
                       </h3>
                       <p className="text-sm text-gray-600">
                         {isPt
-                          ? 'Duotherm + ClimateCoating juntos potenciam eficiência a até 60%. Aquecimento eficiente com melhor isolamento. Poupança máxima em 3-4 anos.'
-                          : 'Duotherm + ClimateCoating together maximize efficiency up to 60%. Efficient heating with better insulation. Maximum savings in 3-4 years.'}
+                          ? 'Duotherm + ClimateCoating juntos potenciam eficiência a até 60%. Aquecimento eficiente com melhor comportamento térmico. Poupança máxima em 3-4 anos.'
+                          : 'Duotherm + ClimateCoating together maximize efficiency up to 60%. Efficient heating with better thermal performance. Maximum savings in 3-4 years.'}
                       </p>
                     </div>
                   </div>

@@ -10,7 +10,7 @@ const SOLUTIONS = [
   { label: 'Casa Quente no Verão', path: '/casa-quente-no-verao' },
   { label: 'Reduzir Custos de Aquecimento', path: '/reduzir-custos-aquecimento' },
   { label: 'Aquecimento Exterior', path: '/aquecimento-exterior' },
-  { label: 'Isolamento Térmico', path: '/isolamento-termico' },
+  { label: 'Melhoramento Térmico', path: '/isolamento-termico' },
 ];
 
 const REGIONS = [

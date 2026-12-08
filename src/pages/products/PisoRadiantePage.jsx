@@ -230,7 +230,7 @@ export default function PisoRadiantePage() {
                     Simular custos
                   </Link>
                   <Link to="/isolamento-termico" className="inline-flex items-center px-5 py-3 bg-gray-100 hover:bg-gray-200 text-gray-900 rounded-xl font-bold text-sm transition-colors">
-                    Ver isolamento térmico
+                    Ver melhoramento térmico
                   </Link>
                 </div>
               </div>

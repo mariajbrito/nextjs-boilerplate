@@ -14,7 +14,7 @@ import { WA_URL as WA } from '@/config/company';
 const CATEGORIES = [
   { id: 'all',          label: 'Todas',                    icon: HelpCircle },
   { id: 'infrared',     label: 'Aquecimento Infravermelho', icon: Sun },
-  { id: 'moisture',     label: 'Humidade e Isolamento',     icon: Droplets },
+  { id: 'moisture',     label: 'Humidade e Conforto Térmico', icon: Droplets },
   { id: 'interior',     label: 'Aquecimento Interior',      icon: Home },
   { id: 'comfort',      label: 'Climatização e Conforto',   icon: Flame },
   { id: 'safety',       label: 'Segurança e Saúde',         icon: ShieldCheck },
@@ -85,7 +85,7 @@ const FAQS = [
     a: 'Podem ser instalados no teto, na parede ou em suportes móveis (como as torres Polivalente), dependendo do modelo e das necessidades do espaço. Os modelos de teto são os mais eficientes pois distribuem o calor de cima para baixo. A nossa equipa aconselha a solução mais adequada a cada caso.',
   },
 
-  // ── Humidade e Isolamento ──
+  // ── Humidade e Conforto Térmico ──
   {
     cat: 'moisture',
     q: 'O que é o sistema Drymat e como funciona?',
@@ -293,7 +293,7 @@ export default function FAQPage() {
     <>
       <SEOHead
         title="Perguntas Frequentes sobre Aquecimento e Humidade | FAQ"
-        description="Respostas sobre aquecedores infravermelhos, eliminação de humidade ascendente, isolamento térmico, esquentadores elétricos, bioclimatizadores e biolareiras."
+        description="Respostas sobre aquecedores infravermelhos, eliminação de humidade ascendente, melhoramento térmico, esquentadores elétricos, bioclimatizadores e biolareiras."
         canonical="/faqs"
         schemas={[faqSchema]}
       />

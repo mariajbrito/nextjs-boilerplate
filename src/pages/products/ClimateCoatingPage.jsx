@@ -32,8 +32,8 @@ export default function ClimateCoatingPage() {
   return (
     <>
       <SEOHead
-        title="Tinta Isolante Térmica e Anti-Humidade | ClimateCoating"
-        description="Membrana cerâmica ClimateCoating: isola termicamente fachadas, regula humidade interior, aplica-se como tinta. 30 a 40% menos custos de climatização, garantia 15 anos."
+        title="Tinta de Melhoramento Térmico e Anti-Humidade | ClimateCoating"
+        description="Membrana cerâmica ClimateCoating: melhora o conforto térmico das fachadas, regula humidade interior, aplica-se como tinta. 30 a 40% menos custos de climatização, garantia 15 anos."
         canonical="/products/climatecoating"
         image="/ClimateCoating/bannermarketing.png"
         schemas={[

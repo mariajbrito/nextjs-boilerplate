@@ -22,7 +22,7 @@ const NAV = [
       { label: 'Casa Quente no Verão', path: '/casa-quente-no-verao' },
       { label: 'Reduzir Custos de Aquecimento', path: '/reduzir-custos-aquecimento' },
       { label: 'Aquecimento Exterior', path: '/aquecimento-exterior' },
-      { label: 'Isolamento Térmico', path: '/isolamento-termico' },
+      { label: 'Melhoramento Térmico', path: '/isolamento-termico' },
       { group: 'Por Categoria' },
       { label: 'Aquecer Esplanadas e Terraços', path: '/solutions/outdoor-comfort' },
       { label: 'Eliminar Humidade nas Paredes', path: '/solutions/eliminate-moisture' },

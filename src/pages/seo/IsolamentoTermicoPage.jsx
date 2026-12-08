@@ -5,18 +5,18 @@ export default function IsolamentoTermicoPage() {
   return (
     <ProblemPage
       slug="isolamento-termico"
-      pageTitle="Isolamento Térmico Sem Obras: ClimateCoating Para Paredes e Fachadas"
-      metaTitle="Isolamento Térmico Sem Obras Para Casa | Evoluimos Comércio"
-      metaDescription="Isolamento térmico aplicado como tinta. ClimateCoating reduz perdas de calor no inverno, calor no verão e humidade do ar. Sem ETICS, sem cápotos, sem obras."
+      pageTitle="Melhoramento Térmico Sem Obras: ClimateCoating Para Paredes e Fachadas"
+      metaTitle="Melhoramento Térmico Sem Obras Para Casa | Evoluimos Comércio"
+      metaDescription="Melhoramento térmico aplicado como tinta. ClimateCoating reduz perdas de calor no inverno, calor no verão e humidade do ar. Sem ETICS, sem cápotos, sem obras."
       heroImage="/ClimateCoating/baldestinta.webp"
-      heroImageAlt="Aplicação de ClimateCoating como tinta de isolamento térmico"
+      heroImageAlt="Aplicação de ClimateCoating como tinta de melhoramento térmico"
       introParagraph="O isolamento térmico tradicional, ETICS ou cápoto, exige andaimes, semanas de obras e custos elevados. Existe agora uma alternativa: o ClimateCoating é um revestimento cerâmico aplicado como tinta, em qualquer parede ou fachada."
       searchKeywords={[
-        'isolamento térmico',
-        'como isolar casa',
-        'isolamento sem obras',
+        'conforto térmico',
+        'como melhorar o conforto da casa',
+        'melhoramento térmico sem obras',
         'ClimateCoating',
-        'tinta isolante térmica',
+        'tinta de melhoramento térmico',
       ]}
       problem="As casas portuguesas perdem em média 30 a 50% da energia de aquecimento e refrigeração pela envolvente exterior, paredes, coberturas, janelas. O isolamento térmico tradicional (sistema ETICS ou cápoto) resolve o problema, mas tem custos elevados, exige andaimes, demora semanas e altera significativamente o aspecto da fachada. Para muitos proprietários, especialmente em edifícios com valor patrimonial ou em apartamentos, este caminho é inviável."
       causes={[
@@ -79,8 +79,8 @@ export default function IsolamentoTermicoPage() {
         { label: 'Humidade nas paredes', path: '/humidade-nas-paredes' },
         { label: 'Casa quente no verão', path: '/casa-quente-no-verao' },
       ]}
-      serviceName="Isolamento térmico ClimateCoating"
-      serviceType="Isolamento térmico cerâmico aplicado como tinta"
+      serviceName="Melhoramento térmico ClimateCoating"
+      serviceType="Melhoramento térmico cerâmico aplicado como tinta"
     />
   );
 }

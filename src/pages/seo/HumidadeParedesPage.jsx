@@ -45,7 +45,7 @@ export default function HumidadeParedesPage() {
         'Desvalorização do imóvel à venda ou para arrendamento',
         'Em casos avançados, comprometimento estrutural e necessidade de obras profundas',
       ]}
-      solution="A solução começa por identificar corretamente o tipo de humidade. Para humidade ascendente trabalhamos com o sistema austríaco Drymat, que inverte o movimento capilar da água através de frequência eletromagnética. Não exige demolições, injecções químicas ou perfurações na parede. Para condensação e regulação do ar interior aplicamos o revestimento cerâmico ClimateCoating, que isola termicamente e mantém a humidade do ar próxima dos 55%. Para infiltrações exteriores aplicamos o ClimateCoating ThermoProtect na fachada, criando uma membrana impermeável e respirável."
+      solution="A solução começa por identificar corretamente o tipo de humidade. Para humidade ascendente trabalhamos com o sistema austríaco Drymat, que inverte o movimento capilar da água através de frequência eletromagnética. Não exige demolições, injecções químicas ou perfurações na parede. Para condensação e regulação do ar interior aplicamos o revestimento cerâmico ClimateCoating, que melhora o conforto térmico e mantém a humidade do ar próxima dos 55%. Para infiltrações exteriores aplicamos o ClimateCoating ThermoProtect na fachada, criando uma membrana impermeável e respirável."
       benefits={[
         '80 a 100% de redução da humidade nas paredes em 2 a 6 meses',
         'Instalação em poucas horas, sem obras pesadas',
@@ -58,7 +58,7 @@ export default function HumidadeParedesPage() {
         { title: 'Diagnóstico gratuito', text: 'Visita técnica ao imóvel com medição de humidade nas paredes. Identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso.' },
         { title: 'Instalação do Drymat', text: 'O equipamento é fixado a uma parede interior e ligado à corrente. Não há fios espalhados pelas divisões nem perfurações estruturais. Demora poucas horas.' },
         { title: 'Secagem progressiva', text: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade. A água deixa de subir e a parede vai secando. Acompanhamos com medições periódicas.' },
-        { title: 'Aplicação de ClimateCoating', text: 'Com a parede seca, aplicamos o revestimento cerâmico como uma tinta interior. Regula a humidade do ar e reforça o isolamento térmico.' },
+        { title: 'Aplicação de ClimateCoating', text: 'Com a parede seca, aplicamos o revestimento cerâmico como uma tinta interior. Regula a humidade do ar e reforça o conforto térmico.' },
         { title: 'Acompanhamento e garantia', text: 'Drymat com garantia de 10 anos e ClimateCoating com garantia superior a 15 anos. Se o problema voltar, voltamos.' },
       ]}
       faqs={[
@@ -77,7 +77,7 @@ export default function HumidadeParedesPage() {
       ]}
       relatedSolutions={[
         { label: 'Eliminar humidade nas paredes', path: '/solutions/eliminate-moisture' },
-        { label: 'Isolamento térmico', path: '/isolamento-termico' },
+        { label: 'Melhoramento térmico', path: '/isolamento-termico' },
         { label: 'Reduzir custos de aquecimento', path: '/reduzir-custos-aquecimento' },
       ]}
       serviceName="Tratamento de humidade nas paredes sem obras"

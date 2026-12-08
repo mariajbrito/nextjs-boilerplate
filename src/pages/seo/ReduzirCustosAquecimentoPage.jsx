@@ -7,7 +7,7 @@ export default function ReduzirCustosAquecimentoPage() {
       slug="reduzir-custos-aquecimento"
       pageTitle="Reduzir Custos de Aquecimento: Aquecimento Económico Para a Sua Casa"
       metaTitle="Aquecimento Económico: Reduzir a Fatura Até 60% em Casa"
-      metaDescription="Como ter aquecimento económico em casa: infravermelhos de baixo consumo, isolamento térmico ClimateCoating e integração com painéis solares. Até 60% menos na fatura."
+      metaDescription="Como ter aquecimento económico em casa: infravermelhos de baixo consumo, melhoramento térmico ClimateCoating e integração com painéis solares. Até 60% menos na fatura."
       heroImage="/reduzircustos.png"
       heroImageAlt="Familia confortável com aquecimento eficiente e baixo consumo"
       introParagraph="Aquecer a casa não tem de ser sinónimo de contas de eletricidade dolorosas. Combinando equipamentos eficientes, isolamento adequado e bons hábitos, é possível baixar a fatura de aquecimento em 40 a 60% sem perder conforto."
@@ -45,7 +45,7 @@ export default function ReduzirCustosAquecimentoPage() {
         'Aumento de problemas respiratórios devido a casas frias e húmidas',
         'Desvalorização do imóvel face a casas com melhor classificação energética',
       ]}
-      solution="A solução é integrada. Primeiro, melhoramos o desempenho da envolvente do edifício com revestimento cerâmico ClimateCoating, que reduz pontes térmicas e regula a humidade do ar. Se houver humidade ascendente, instalamos o Drymat antes do isolamento. Depois, substituímos equipamentos ineficientes por aquecimento por infravermelhos (ComfortSun ou Duotherm) com controlo zonal por termóstato. Por fim, alinhamos com painéis fotovoltaicos para alimentar todo o sistema a energia solar. O resultado típico é uma redução de custos entre 40 e 60%, com mais conforto."
+      solution="A solução é integrada. Primeiro, melhoramos o desempenho da envolvente do edifício com revestimento cerâmico ClimateCoating, que reduz pontes térmicas e regula a humidade do ar. Se houver humidade ascendente, instalamos o Drymat antes do melhoramento térmico. Depois, substituímos equipamentos ineficientes por aquecimento por infravermelhos (ComfortSun ou Duotherm) com controlo zonal por termóstato. Por fim, alinhamos com painéis fotovoltaicos para alimentar todo o sistema a energia solar. O resultado típico é uma redução de custos entre 40 e 60%, com mais conforto."
       benefits={[
         'Redução de custos de aquecimento entre 40 e 60% em casos típicos',
         'Mais conforto térmico, com temperaturas mais constantes',
@@ -66,8 +66,8 @@ export default function ReduzirCustosAquecimentoPage() {
         { question: 'Vale a pena substituir o esquentador a gás?', answer: 'Em muitos casos sim. Os esquentadores eléctricos Clage instantâneos eliminam o consumo de gás, são mais compactos e funcionam só quando há procura de água quente. Quando combinados com painéis fotovoltaicos, o custo operativo da água quente baixa drasticamente.' },
         { question: 'Quanto tempo demora o retorno do investimento?', answer: 'Tipicamente entre 4 e 8 anos, dependendo do ponto de partida. Casas com humidade severa ou com aquecimento a óleo recuperam o investimento mais depressa, porque a poupança é maior. Em todos os casos, o conforto melhora a partir do primeiro inverno.' },
         { question: 'Existem apoios para eficiência energética?', answer: 'Sim, regularmente existem programas como o Fundo Ambiental, vales de eficiência, IFRRU ou apoios da Comissão Europeia (NextGenerationEU). Mantemos atenção aos programas activos no momento da intervenção e informamos os clientes.' },
-        { question: 'É possível fazer tudo de uma vez ou só faseado?', answer: 'Recomendamos faseado quando o orçamento o exige, porque cada etapa gera poupança imediata. A sequência ideal é: tratar humidade, depois isolar (ClimateCoating), depois substituir equipamento de aquecimento, e por fim integrar painéis solares.' },
-        { question: 'Compatível com bombas de calor?', answer: 'Sim. As soluções complementam-se. A bomba de calor é eficiente em casas bem isoladas. O ClimateCoating melhora o isolamento, o Drymat elimina humidade e o aquecimento por infravermelhos pode reforçar divisões mais frias.' },
+        { question: 'É possível fazer tudo de uma vez ou só faseado?', answer: 'Recomendamos faseado quando o orçamento o exige, porque cada etapa gera poupança imediata. A sequência ideal é: tratar humidade, depois melhorar o comportamento térmico (ClimateCoating), depois substituir equipamento de aquecimento, e por fim integrar painéis solares.' },
+        { question: 'Compatível com bombas de calor?', answer: 'Sim. As soluções complementam-se. A bomba de calor é eficiente em casas bem isoladas. O ClimateCoating melhora o conforto térmico, o Drymat elimina humidade e o aquecimento por infravermelhos pode reforçar divisões mais frias.' },
         { question: 'Atendem todo o país?', answer: 'Sim. Sediados no Algarve, com cobertura nacional. Visitas técnicas gratuitas em Lisboa, Porto, Coimbra, Setúbal, Braga, Madeira e Açores. Resposta entre 24 e 72 horas.' },
       ]}
       relatedProducts={[
@@ -78,7 +78,7 @@ export default function ReduzirCustosAquecimentoPage() {
       ]}
       relatedSolutions={[
         { label: 'Aquecimento sem obras', path: '/aquecimento-sem-obras' },
-        { label: 'Isolamento térmico', path: '/isolamento-termico' },
+        { label: 'Melhoramento térmico', path: '/isolamento-termico' },
         { label: 'Humidade nas paredes', path: '/humidade-nas-paredes' },
         { label: 'Reduzir custos de aquecimento', path: '/solutions/reduce-heating-costs' },
       ]}

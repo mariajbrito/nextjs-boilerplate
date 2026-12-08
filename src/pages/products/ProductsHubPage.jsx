@@ -47,7 +47,7 @@ const ALL_PRODUCTS = [
   {
     name: 'ClimateCoating',
     tag: 'REVESTIMENTO TÉRMICO',
-    desc: 'Membrana cerâmica de nanotecnologia alemã. Aplica-se como tinta, isola termicamente, regula a humidade do ar e reduz custos de climatização.',
+    desc: 'Membrana cerâmica de nanotecnologia alemã. Aplica-se como tinta, melhora o conforto térmico, regula a humidade do ar e reduz custos de climatização.',
     path: '/products/climatecoating',
     img: '/ClimateCoating/baldestinta.webp',
   },
@@ -138,7 +138,7 @@ export default function ProductsHubPage() {
     <>
       <SEOHead
         title="Aquecimento, Anti-Humidade e Arrefecimento | Produtos"
-        description="Aquecedores infravermelhos para esplanadas e interior, eliminação de humidade ascendente, isolamento térmico cerâmico, esquentadores elétricos e bioclimatizadores."
+        description="Aquecedores infravermelhos para esplanadas e interior, eliminação de humidade ascendente, melhoramento térmico cerâmico, esquentadores elétricos e bioclimatizadores."
         canonical="/products"
       />
 

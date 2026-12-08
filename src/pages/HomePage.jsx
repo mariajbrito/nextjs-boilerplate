@@ -278,7 +278,7 @@ const PRODUCTS = [
   { name: 'Solamagic', tag: 'Premium', icon: Sun, desc: 'Infravermelhos de onda curta para esplanadas. Calor imediato, 92% de eficiência. Made in Germany.', path: '/products/solamagic', img: '/Solamagic/aquecedorexterior.png' },
   { name: 'ComfortSun', tag: 'Polivalente', icon: Zap, desc: 'Quatro linhas de aquecedores infravermelhos para qualquer espaço e orçamento.', path: '/products/comfortsun', img: '/ComfortSun/esplanada.png' },
   { name: 'Duotherm', tag: 'Radiante', icon: Thermometer, desc: 'Radiadores em pedra natural. Calor saudável por infravermelhos, sem CO2.', path: '/products/duotherm', img: '/Duotherm/saladeestar.png' },
-  { name: 'ClimateCoating', tag: 'Revestimento', icon: Wind, desc: 'Membrana cerâmica de nanotecnologia. Isola termicamente e regula humidade.', path: '/products/climatecoating', img: '/ClimateCoating/baldestinta.webp' },
+  { name: 'ClimateCoating', tag: 'Revestimento', icon: Wind, desc: 'Membrana cerâmica de nanotecnologia. Melhora o conforto térmico e regula humidade.', path: '/products/climatecoating', img: '/ClimateCoating/baldestinta.webp' },
   { name: 'Drymat', tag: 'Anti-Humidade', icon: Droplets, desc: 'Elimina humidade ascendente sem obras. Tecnologia eletromagnética austríaca.', path: '/products/drymat', img: 'https://images.unsplash.com/photo-1693594558979-aed4872ff156?w=700&q=80' },
   { name: 'Bioclimatizadores', tag: 'Arrefecimento', icon: Wind, desc: 'Arrefecimento natural por evaporação. Sem compressor. Ideal para o verão.', path: '/products/bioclimatizadores', img: '/Bioclimatizadores/bioclimatizadorquarto.png', objectPosition: 'bottom' },
 ];
@@ -314,12 +314,12 @@ const THEMES = [
     ],
   },
   {
-    title: 'Humidade e Isolamento',
+    title: 'Humidade e Conforto Térmico',
     icon: Droplets,
-    desc: 'Eliminação de humidade ascendente nas paredes e isolamento térmico cerâmico aplicado como tinta. Sem demolições, sem injecções químicas.',
+    desc: 'Eliminação de humidade ascendente nas paredes e melhoramento térmico cerâmico aplicado como tinta. Sem demolições, sem injecções químicas.',
     links: [
       { label: 'Humidade nas paredes', path: '/humidade-nas-paredes' },
-      { label: 'Isolamento térmico', path: '/isolamento-termico' },
+      { label: 'Melhoramento térmico', path: '/isolamento-termico' },
       { label: 'Drymat', path: '/products/drymat' },
       { label: 'ClimateCoating', path: '/products/climatecoating' },
     ],
@@ -355,7 +355,7 @@ const HOMEPAGE_FAQS = [
     answer: 'O sistema austríaco Drymat elimina humidade ascendente através de frequência eletromagnética, sem demolições, sem químicos e sem injecções. A instalação demora poucas horas e a parede seca progressivamente entre 2 a 6 meses, com 80 a 100% de redução da humidade.',
   },
   {
-    question: 'É possível isolar termicamente uma casa sem fazer obras na fachada?',
+    question: 'É possível melhorar o conforto térmico de uma casa sem fazer obras na fachada?',
     answer: 'Sim. O revestimento cerâmico ClimateCoating é aplicado como uma tinta normal sobre paredes interiores ou exteriores. Reduz pontes térmicas, regula a humidade do ar e diminui custos de aquecimento em até 30%, sem ter de retirar mobília nem fazer obras pesadas.',
   },
   {
@@ -407,7 +407,7 @@ export default function HomePage() {
 
       <SEOHead
         title="Aquecimento e Anti-Humidade Sem Obras | Evoluimos Comércio"
-        description="Aquecimento interior e exterior, eliminação de humidade nas paredes, isolamento térmico e arrefecimento natural. Tecnologia europeia, sem obras, em todo o Portugal."
+        description="Aquecimento interior e exterior, eliminação de humidade nas paredes, melhoramento térmico e arrefecimento natural. Tecnologia europeia, sem obras, em todo o Portugal."
         canonical="/"
         schemas={[
           generateLocalBusinessSchema(),
@@ -431,7 +431,7 @@ export default function HomePage() {
                 Aquecimento, Humidade e <span style={{ color: '#B84500' }}>Eficiência Energética</span>
               </h1>
               <p className="pjs" style={{ fontSize: 'clamp(1.05rem, 2vw, 1.2rem)', color: '#B8B0A5', lineHeight: 1.75, marginBottom: '36px', maxWidth: '560px', margin: '0 auto 36px' }}>
-                Conforto térmico premium para casas e empresas. Aquecimento interior e exterior, eliminação de humidade nas paredes, isolamento térmico e arrefecimento natural. Tecnologia europeia, sem obras.
+                Conforto térmico premium para casas e empresas. Aquecimento interior e exterior, eliminação de humidade nas paredes, melhoramento térmico e arrefecimento natural. Tecnologia europeia, sem obras.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3 mb-10">
                 <a href={WA} target="_blank" rel="noopener noreferrer" className="pjs" aria-label="Contactar via WhatsApp"
@@ -563,7 +563,7 @@ export default function HomePage() {
               Cinco áreas, <span style={{ color: '#B84500' }}>uma só missão</span>
             </h2>
             <p className="pjs" style={{ color: '#9A9490', fontSize: '17px', lineHeight: 1.75 }}>
-              Trabalhamos o conforto térmico de forma integrada. Aquecimento interior e exterior, humidade e isolamento, água quente e eficiência energética. Cada área tem produtos e soluções pensados para problemas reais das casas portuguesas.
+              Trabalhamos o conforto térmico de forma integrada. Aquecimento interior e exterior, humidade e melhoramento térmico, água quente e eficiência energética. Cada área tem produtos e soluções pensados para problemas reais das casas portuguesas.
             </p>
           </motion.div>
 

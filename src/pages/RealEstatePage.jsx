@@ -32,7 +32,7 @@ const SERVICES = [
   {
     icon: Droplets,
     title: 'Sugestões de Reabilitação',
-    desc: 'Propostas de melhoria com produtos inovadores, sem obras invasivas. Focadas em humidade ascendente, isolamento térmico e valorização do imóvel.',
+    desc: 'Propostas de melhoria com produtos inovadores, sem obras invasivas. Focadas em humidade ascendente, conforto térmico e valorização do imóvel.',
   },
   {
     icon: Globe,
@@ -413,7 +413,7 @@ export default function RealEstatePage() {
           <div className="grid sm:grid-cols-3 gap-4">
             {[
               { label: 'Drymat Anti-Humidade', path: '/products/drymat', desc: 'Elimina humidade ascendente sem obras' },
-              { label: 'ClimateCoating', path: '/products/climatecoating', desc: 'Isolamento cerâmico de nanotecnologia' },
+              { label: 'ClimateCoating', path: '/products/climatecoating', desc: 'Melhoramento térmico cerâmico de nanotecnologia' },
               { label: 'Duotherm Aquecimento', path: '/products/duotherm', desc: 'Radiadores em pedra natural, sem CO₂' },
             ].map((p, i) => (
               <motion.div key={p.path} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}>

@@ -774,7 +774,7 @@ export default function SimuladorPage() {
               </Link>
               ,{' '}
               <Link to="/isolamento-termico" className="font-bold text-blue-700 hover:text-blue-900">
-                isolamento térmico sem obras
+                melhoramento térmico sem obras
               </Link>
               {' '}e{' '}
               <Link to="/casa-quente-no-verao" className="font-bold text-blue-700 hover:text-blue-900">

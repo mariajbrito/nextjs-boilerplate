@@ -28,7 +28,7 @@ const PROBLEMS = [
   {
     icon: Zap,
     title: 'Invernos frios e húmidos no Norte',
-    text: 'O clima atlântico do Norte traz humidade constante e temperaturas baixas. Soluções por infravermelhos e isolamento ClimateCoating mantêm a casa quente e seca com menos consumo.',
+    text: 'O clima atlântico do Norte traz humidade constante e temperaturas baixas. Soluções por infravermelhos e melhoramento térmico ClimateCoating mantêm a casa quente e seca com menos consumo.',
     link: '/aquecimento-sem-obras',
   },
   {
@@ -52,7 +52,7 @@ const FAQS = [
   },
   {
     question: 'O clima húmido do Norte exige soluções diferentes?',
-    answer: 'Sim. Recomendamos sempre tratar primeiro a humidade ascendente com Drymat antes de aplicar isolamento ou aquecimento. Em zonas atlânticas, a combinação Drymat + ClimateCoating é particularmente eficaz.',
+    answer: 'Sim. Recomendamos sempre tratar primeiro a humidade ascendente com Drymat antes de aplicar melhoramento térmico ou aquecimento. Em zonas atlânticas, a combinação Drymat + ClimateCoating é particularmente eficaz.',
   },
   {
     question: 'Quanto tempo demora a primeira visita?',
@@ -83,8 +83,8 @@ export default function PortoPage() {
   return (
     <>
       <SEOHead
-        title="Isolamentos e Humidade no Porto | Tratamento Sem Obras"
-        description="Soluções de aquecimento, eliminação de humidade ascendente e isolamento térmico no Porto, Gaia, Braga, Guimarães, Coimbra e Aveiro. Análise gratuita ao imóvel."
+        title="Melhoramento Térmico e Humidade no Porto | Tratamento Sem Obras"
+        description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico no Porto, Gaia, Braga, Guimarães, Coimbra e Aveiro. Análise gratuita ao imóvel."
         canonical="/porto"
         image="/Drymat/drymatcasa.png"
         schemas={[
@@ -92,7 +92,7 @@ export default function PortoPage() {
           generateFAQSchema(FAQS),
           generateServiceSchema({
             name: 'Soluções de Conforto Térmico no Norte de Portugal',
-            description: 'Aquecimento, anti-humidade e isolamento térmico no Porto, Braga, Guimarães e Norte de Portugal.',
+            description: 'Aquecimento, anti-humidade e melhoramento térmico no Porto, Braga, Guimarães e Norte de Portugal.',
             url: `${COMPANY.baseUrl}/porto`,
             serviceType: 'Conforto térmico residencial e empresarial',
             areaServed: [
@@ -120,7 +120,7 @@ export default function PortoPage() {
                   Porto e Norte
                 </div>
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
-                  Aquecimento, Anti-Humidade e Isolamento Térmico <span className="text-orange-600">no Porto</span>
+                  Aquecimento, Anti-Humidade e Melhoramento Térmico <span className="text-orange-600">no Porto</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
                   Servimos o Porto, Vila Nova de Gaia e todo o Norte de Portugal, incluindo Braga, Guimarães, Aveiro e Coimbra. Trabalhamos com habitação privada, centros históricos UNESCO, condomínios e estabelecimentos comerciais.

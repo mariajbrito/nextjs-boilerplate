@@ -78,7 +78,7 @@ export default function AquecimentoSemObrasPage() {
       ]}
       relatedSolutions={[
         { label: 'Reduzir custos de aquecimento', path: '/reduzir-custos-aquecimento' },
-        { label: 'Isolamento térmico', path: '/isolamento-termico' },
+        { label: 'Melhoramento térmico', path: '/isolamento-termico' },
         { label: 'Soluções para esplanadas', path: '/aquecimento-exterior' },
       ]}
       serviceName="Aquecimento residencial sem obras"

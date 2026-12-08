@@ -76,11 +76,11 @@ export default function CasaQuenteVeraoPage() {
       ]}
       relatedSolutions={[
         { label: 'Arrefecimento natural', path: '/solutions/natural-cooling' },
-        { label: 'Isolamento térmico', path: '/isolamento-termico' },
+        { label: 'Melhoramento térmico', path: '/isolamento-termico' },
         { label: 'Reduzir custos de energia', path: '/reduzir-custos-aquecimento' },
       ]}
       serviceName="Arrefecimento natural sem ar condicionado"
-      serviceType="Bioclimatização e isolamento térmico cerâmico"
+      serviceType="Bioclimatização e melhoramento térmico cerâmico"
     />
   );
 }

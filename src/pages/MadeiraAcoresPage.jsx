@@ -34,7 +34,7 @@ const PROBLEMS = [
   {
     icon: Zap,
     title: 'Aquecimento eléctrico caro',
-    text: 'Nas ilhas o custo de energia eléctrica é elevado e o gás difícil de logística. Soluções eficientes por infravermelhos e isolamento térmico cortam consumo até 60%.',
+    text: 'Nas ilhas o custo de energia eléctrica é elevado e o gás difícil de logística. Soluções eficientes por infravermelhos e melhoramento térmico cortam consumo até 60%.',
     link: '/reduzir-custos-aquecimento',
   },
   {
@@ -84,8 +84,8 @@ export default function MadeiraAcoresPage() {
   return (
     <>
       <SEOHead
-        title="Isolamento Térmico Natural nos Açores e Madeira | Sem Obras"
-        description="Isolamento térmico natural e tratamento de humidade nos Açores e na Madeira. Revestimento respirável aplicado como tinta, sem obras, resistente à maresia e ao clima atlântico."
+        title="Melhoramento Térmico Natural nos Açores e Madeira | Sem Obras"
+        description="Melhoramento térmico natural e tratamento de humidade nos Açores e na Madeira. Revestimento respirável aplicado como tinta, sem obras, resistente à maresia e ao clima atlântico."
         canonical="/madeira-acores"
         image="/ClimateCoating/baldestinta.webp"
         schemas={[
@@ -93,7 +93,7 @@ export default function MadeiraAcoresPage() {
           generateFAQSchema(FAQS),
           generateServiceSchema({
             name: 'Soluções de Conforto Térmico na Madeira e Açores',
-            description: 'Aquecimento, anti-humidade e isolamento térmico nas Regiões Autónomas da Madeira e Açores.',
+            description: 'Aquecimento, anti-humidade e melhoramento térmico nas Regiões Autónomas da Madeira e Açores.',
             url: `${COMPANY.baseUrl}/madeira-acores`,
             serviceType: 'Conforto térmico residencial e empresarial',
             areaServed: [
@@ -122,13 +122,13 @@ export default function MadeiraAcoresPage() {
                   Madeira e Açores
                 </div>
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
-                  Isolamento Térmico Natural e Anti-Humidade <span className="text-orange-600">nos Açores e Madeira</span>
+                  Melhoramento Térmico Natural e Anti-Humidade <span className="text-orange-600">nos Açores e Madeira</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
                   Trabalhamos em todas as ilhas da Madeira e dos Açores. As nossas soluções estão adaptadas ao clima atlântico, à humidade permanente e à maresia agressiva que caracteriza o edificado insular.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  O isolamento térmico natural que aplicamos é um revestimento cerâmico respirável, à base de água, que se aplica como tinta sobre a fachada existente. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior, o que é decisivo num clima húmido como o das ilhas.
+                  O melhoramento térmico natural que aplicamos é um revestimento cerâmico respirável, à base de água, que se aplica como tinta sobre a fachada existente. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior, o que é decisivo num clima húmido como o das ilhas.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={WA} target="_blank" rel="noopener noreferrer"
@@ -144,7 +144,7 @@ export default function MadeiraAcoresPage() {
                 </div>
               </div>
               <div className="relative h-64 md:h-auto min-h-[280px]">
-                <img src="/ClimateCoating/baldestinta.webp" alt="Tratamento de humidade e isolamento na Madeira e Açores" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
+                <img src="/ClimateCoating/baldestinta.webp" alt="Tratamento de humidade e melhoramento térmico na Madeira e Açores" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
               </div>
             </div>
           </motion.div>

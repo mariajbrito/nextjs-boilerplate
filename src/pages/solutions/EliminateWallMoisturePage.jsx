@@ -199,8 +199,8 @@ const EliminateWallMoisturePage = () => {
                       <h3 className="font-bold text-gray-900 mb-1">ClimateCoating</h3>
                       <p className="text-sm text-gray-600">
                         {isPt
-                          ? 'Revestimento cerâmico que isola termicamente e impede a condensação. Reduz custos energéticos em até 30%.'
-                          : 'Ceramic coating that provides thermal insulation and prevents condensation. Reduces energy costs by up to 30%.'}
+                          ? 'Revestimento cerâmico que melhora o conforto térmico e impede a condensação. Reduz custos energéticos em até 30%.'
+                          : 'Ceramic coating that improves thermal comfort and prevents condensation. Reduces energy costs by up to 30%.'}
                       </p>
                     </div>
                   </div>
@@ -255,13 +255,13 @@ const EliminateWallMoisturePage = () => {
                     { t: 'Diagnóstico gratuito', d: 'Visita ao imóvel, medição de humidade nas paredes e identificação do tipo de problema. Apresentamos um plano e orçamento personalizado, sem compromisso.' },
                     { t: 'Instalação do Drymat', d: 'Em poucas horas, sem obras. O equipamento é fixado a uma parede e ligado à corrente. Não há fios pelas divisões nem demolições.' },
                     { t: 'Secagem progressiva', d: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade e a água deixa de subir. Acompanhamos a evolução com medições.' },
-                    { t: 'Aplicação de ClimateCoating (opcional)', d: 'Quando a parede já está seca, aplica-se ClimateCoating como tinta interior para regular a humidade do ar e reforçar o isolamento térmico.' },
+                    { t: 'Aplicação de ClimateCoating (opcional)', d: 'Quando a parede já está seca, aplica-se ClimateCoating como tinta interior para regular a humidade do ar e reforçar o conforto térmico.' },
                     { t: 'Acompanhamento e garantia', d: 'Apoio técnico durante 10 anos no Drymat e 15 anos no ClimateCoating. Se a humidade voltar, voltamos.' },
                   ] : [
                     { t: 'Free diagnosis', d: 'On-site visit, wall moisture measurement and problem identification. We deliver a tailored plan and quote, no commitment.' },
                     { t: 'Drymat installation', d: 'A few hours, no construction. The device is mounted on a wall and connected to power. No wires across rooms, no demolition.' },
                     { t: 'Progressive drying', d: 'Over 2 to 6 months, Drymat reverses capillary action. We monitor progress with measurements.' },
-                    { t: 'ClimateCoating application (optional)', d: 'Once the wall is dry, ClimateCoating is applied as interior paint to regulate humidity and reinforce thermal insulation.' },
+                    { t: 'ClimateCoating application (optional)', d: 'Once the wall is dry, ClimateCoating is applied as interior paint to regulate humidity and improve thermal comfort.' },
                     { t: 'Follow-up and warranty', d: '10-year Drymat warranty and 15-year ClimateCoating warranty. If moisture returns, we return.' },
                   ]).map((s, i) => (
                     <li key={i} className="flex gap-4 p-4 bg-white border border-gray-200 rounded-xl">

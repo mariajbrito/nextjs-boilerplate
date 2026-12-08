@@ -62,7 +62,7 @@ const SustainableBusinessPage = () => {
     },
     {
       title: 'Reabilitação de Edifícios',
-      desc: 'Impermeabilização e isolamento térmico com ClimateCoating e eliminação de humidade com Drymat sem obras invasivas.',
+      desc: 'Impermeabilização e melhoramento térmico com ClimateCoating e eliminação de humidade com Drymat sem obras invasivas.',
       products: ['/products/climatecoating', 'ClimateCoating'],
     },
     {
@@ -83,7 +83,7 @@ const SustainableBusinessPage = () => {
     },
     {
       title: 'Building Rehabilitation',
-      desc: 'Waterproofing and thermal insulation with ClimateCoating and damp elimination with Drymat no invasive construction.',
+      desc: 'Waterproofing and thermal improvement with ClimateCoating and damp elimination with Drymat no invasive construction.',
       products: ['/products/climatecoating', 'ClimateCoating'],
     },
     {
