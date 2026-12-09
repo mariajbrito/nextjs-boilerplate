@@ -20,7 +20,7 @@ const MODELS = [
     tagColor: 'bg-teal-600',
     tag: 'Casa de Banho',
     features: [
-      'Proteção contra pingos de água (IP 24)',
+      'Proteção contra salpicos de água (IP 24)',
       'Aprovação TÜV',
       'Caixa de alumínio tratado, anti-ferrugem',
       'Lâmpada Golden Glare (opção Low Glare disponível)',
