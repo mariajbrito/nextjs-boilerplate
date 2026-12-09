@@ -84,7 +84,7 @@ export const POSTS = [
       {
         question: 'A esplanada é coberta ou está exposta à chuva?',
         answer:
-          'É a primeira pergunta, porque muda o aparelho. Numa esplanada coberta, numa pérgola ou num alpendre cabem modelos fixos de parede ou de teto, como os SRP eWave, com classificação IP55 e certificação para interior e exterior. Num espaço aberto, sem nada por cima, o que faz sentido são as torres ComfortSun com IP 65, que resistem à humidade e à intempérie. O ComfortSun Deluxe de parede tem IP 25, por isso pede um lugar resguardado.',
+          'É a primeira pergunta, porque muda o tipo de aparelho e a forma de o montar. Numa esplanada coberta, numa pérgola ou num alpendre cabem modelos fixos de parede ou de teto, como os SRP eWave, com classificação IP55 e certificação para interior e exterior. Num espaço aberto, sem nada por cima, as torres ComfortSun com IP 65 são práticas por serem móveis e por serem estanques ao pó. Quanto à água, o IP 65, o IP55 e o IP 25 têm todos o mesmo segundo dígito, por isso a proteção contra água é a mesma nos três: o que muda entre eles é a proteção contra o pó e contra o contacto.',
       },
       {
         question: 'Que área é preciso aquecer, e com quantos aparelhos?',

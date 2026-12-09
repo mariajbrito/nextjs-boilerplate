@@ -147,10 +147,10 @@ export default function AquecimentoEsplanadasInfravermelhosOuGas({ post }) {
 
       <p>
         <strong>Portáteis.</strong> As torres de aquecimento ComfortSun de 2000 W são de
-        uso móvel, sem instalação permanente, com IP 65 e resistência total à humidade e à
-        intempérie. São a opção para esplanadas sem estrutura por cima, para terraços que
-        mudam de configuração e para eventos ao ar livre, onde o aquecimento tem de ir para
-        onde as mesas forem nesse dia. Existem em Nano Antracite e Titan, com lâmpada Low
+        uso móvel, sem instalação permanente, e têm classificação IP 65, ou seja são
+        estanques ao pó. São a opção para esplanadas sem estrutura por cima, para terraços
+        que mudam de configuração e para eventos ao ar livre, onde o aquecimento tem de ir
+        para onde as mesas forem nesse dia. Existem em Nano Antracite e Titan, com lâmpada Low
         Glare incluída e controlo por Bluetooth, app ou telecomando.
       </p>
 
@@ -161,7 +161,7 @@ export default function AquecimentoEsplanadasInfravermelhosOuGas({ post }) {
         anodizado negro e a caixa de ligação estanque já integrada no corpo. São
         pensados para esplanadas com cobertura, pérgolas, alpendres, varandas e marquises.
         Na gama ComfortSun, os modelos CS 2000BT e CS 2800BT, de 2000 W e 2800 W, são de
-        parede com IP 25, por isso querem um lugar resguardado.
+        parede, com classificação IP 25.
       </p>
 
       <p>
@@ -216,29 +216,44 @@ export default function AquecimentoEsplanadasInfravermelhosOuGas({ post }) {
       </p>
 
       <p>
-        Na proteção contra água e pó, o que interessa é o índice IP, e aqui os números são
-        concretos:
+        Na proteção contra água e pó, o que interessa é o índice IP, e aqui convém ler os
+        dois dígitos em separado, porque medem coisas diferentes. O primeiro é a proteção
+        contra o contacto e contra o pó: 2 protege contra os dedos, 5 é protegido contra o
+        pó e 6 é estanque ao pó. O segundo é a água: 5 significa proteção contra jatos de
+        água vindos de qualquer direção.
+      </p>
+
+      <p>
+        Nos três aparelhos de que falei, o segundo dígito é o mesmo:
       </p>
 
       <ul>
         <li>
-          <strong>IP 65</strong>, nas torres ComfortSun: resistência total à humidade e à
-          intempérie, para espaços abertos e sem cobertura.
+          <strong>IP 65</strong>, nas torres ComfortSun: estanque ao pó, com proteção
+          contra jatos de água de qualquer direção.
         </li>
         <li>
-          <strong>IP55</strong>, nos SRP eWave: certificados para interior e exterior, com
+          <strong>IP55</strong>, nos SRP eWave: protegido contra o pó, com proteção contra
+          jatos de água de qualquer direção. Certificados para interior e exterior, com
           caixa de ligação estanque integrada.
         </li>
         <li>
-          <strong>IP 25</strong>, nos ComfortSun Deluxe de parede: pedem um lugar
-          resguardado, não a exposição direta.
+          <strong>IP 25</strong>, nos ComfortSun Deluxe de parede: proteção contra o
+          contacto com os dedos, com proteção contra jatos de água de qualquer direção.
         </li>
       </ul>
 
       <p>
+        Dito de outra maneira: <strong>os três têm a mesma proteção contra a água</strong>.
+        O que muda entre eles é a proteção contra o pó e contra o contacto, que é o que o
+        primeiro dígito mede. É um erro comum ler o IP como se fosse um único número de
+        resistência à água e concluir daí que um aparelho aguanta mais chuva do que outro.
+      </p>
+
+      <p>
         Os Solamagic são à prova de chuva e os ComfortSun têm certificação TÜV para uso
-        exterior com exposição à chuva. Ainda assim, o IP do modelo concreto é o que manda,
-        e é sempre a primeira coisa que confirmo quando o espaço é descoberto.
+        exterior com exposição à chuva. O índice IP do modelo concreto confirma-se sempre
+        na ficha do produto, que é onde está dito ao certo contra o que ele está protegido.
       </p>
 
       <h2>Perguntas a fazer antes de comprar</h2>
@@ -278,7 +293,7 @@ export default function AquecimentoEsplanadasInfravermelhosOuGas({ post }) {
         <section className="exemplo">
           <h3>Torres portáteis para esplanadas e eventos</h3>
           <p>
-            Uso móvel, sem instalação permanente, com IP 65 para espaços descobertos.
+            Uso móvel, sem instalação permanente, com IP 65, estanques ao pó.
           </p>
           <VerMais to="/products/comfortsun/polivalente">
             Ver as torres de aquecimento ComfortSun
