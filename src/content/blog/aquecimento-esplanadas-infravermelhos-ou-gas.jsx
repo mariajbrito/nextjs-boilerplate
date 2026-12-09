@@ -219,12 +219,13 @@ export default function AquecimentoEsplanadasInfravermelhosOuGas({ post }) {
         Na proteção contra água e pó, o que interessa é o índice IP, e aqui convém ler os
         dois dígitos em separado, porque medem coisas diferentes. O primeiro é a proteção
         contra o contacto e contra o pó: 2 protege contra os dedos, 5 é protegido contra o
-        pó e 6 é estanque ao pó. O segundo é a água: 5 significa proteção contra jatos de
-        água vindos de qualquer direção.
+        pó e 6 é estanque ao pó. O segundo é a água: 4 significa proteção contra salpicos
+        de água de todos os lados e 5 significa proteção contra jatos de água vindos de
+        qualquer direção.
       </p>
 
       <p>
-        Nos três aparelhos de que falei, o segundo dígito é o mesmo:
+        Nos aparelhos de que falei, os índices são estes:
       </p>
 
       <ul>
@@ -241,12 +242,18 @@ export default function AquecimentoEsplanadasInfravermelhosOuGas({ post }) {
           <strong>IP 25</strong>, nos ComfortSun Deluxe de parede: proteção contra o
           contacto com os dedos, com proteção contra jatos de água de qualquer direção.
         </li>
+        <li>
+          <strong>IP24</strong>, nos Solamagic, confirmado pelo TÜV: protegido contra
+          salpicos de água de todos os lados, o que cobre a chuva.
+        </li>
       </ul>
 
       <p>
-        Dito de outra maneira: <strong>os três têm a mesma proteção contra a água</strong>.
-        O que muda entre eles é a proteção contra o pó e contra o contacto, que é o que o
-        primeiro dígito mede. É um erro comum ler o IP como se fosse um único número de
+        Dito de outra maneira: o IP 65, o IP55 e o IP 25{' '}
+        <strong>têm todos a mesma proteção contra a água</strong>, e o que muda entre eles
+        é a proteção contra o pó e contra o contacto, que é o que o primeiro dígito mede. O
+        Solamagic difere só no segundo dígito, 4 em vez de 5, ou seja salpicos de todos os
+        lados em vez de jatos. É um erro comum ler o IP como se fosse um único número de
         resistência à água e concluir daí que um aparelho aguanta mais chuva do que outro.
       </p>
 

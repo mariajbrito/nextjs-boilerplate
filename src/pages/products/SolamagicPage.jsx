@@ -11,7 +11,7 @@ const SPECS = [
   { label: 'Tecnologia', value: 'Infravermelhos onda curta' },
   { label: 'Eficiência', value: '92% convertido em calor' },
   { label: 'Origem', value: 'Made in Germany' },
-  { label: 'Proteção', value: 'À prova de chuva (IP)' },
+  { label: 'Proteção', value: 'IP24, confirmado pelo TÜV' },
   { label: 'Luminosidade', value: 'Opção Low Glare' },
   { label: 'Aplicação', value: 'Interior e exterior' },
 ];
@@ -19,7 +19,7 @@ const SPECS = [
 const BENEFITS = [
   { icon: Zap, title: 'Calor Imediato', text: 'Ativação instantânea. Sem tempo de espera ideal para esplanadas com clientela rotativa.' },
   { icon: Shield, title: 'Segurança Total', text: 'Lâmpada HeLeN patenteada com refletor de alto rendimento. Sem risco de incêndio.' },
-  { icon: Droplets, title: 'À Prova de Chuva', text: 'Isolamento impermeável certificado. Funciona mesmo com chuva no exterior.' },
+  { icon: Droplets, title: 'Protegido Contra a Chuva', text: 'IP24, confirmado pelo TÜV: protegido contra salpicos de água de todos os lados, o que cobre a chuva.' },
   { icon: Star, title: 'Design Versátil', text: 'Múltiplos modelos e cores. Integra-se discretamente em qualquer ambiente.' },
 ];
 
