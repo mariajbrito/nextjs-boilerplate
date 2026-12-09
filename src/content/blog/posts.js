@@ -71,13 +71,13 @@ export const POSTS = [
     date: '2026-12-08',
     author: 'Eduardo Catarino',
     authorImage: '/eduardocatarino.jpg',
-    image: '/aquecimento-esplanadas-capa.webp',
+    image: '/aquecimento-esplanadas-capa-v2.webp',
     imageAlt:
-      'Quatro pessoas sentadas a uma mesa de madeira numa esplanada envidraçada, a conversar e a beber vinho tinto, com um aquecedor de infravermelhos aceso suspenso por cima da mesa',
+      'Quatro pessoas à volta de uma mesa de madeira numa esplanada envidraçada, a rir e a beber vinho tinto, com um aquecedor de infravermelhos aceso montado num poste junto à mesa',
     imageW: 1600,
     imageH: 900,
     imageRatio: '16 / 9',
-    cardImage: '/aquecimento-esplanadas-card.webp',
+    cardImage: '/aquecimento-esplanadas-card-v2.webp',
     tags: ['Aquecimento exterior', 'Esplanadas', 'Aconselhamento técnico'],
     readingMin: 6,
     faqs: [
