@@ -41,7 +41,7 @@ const MODELS = [
       'Tecnologia Bluetooth com app móvel',
       'Lâmpada Low Glare incluída',
       'Cores: Nano Antracite e Titan',
-      'IP 65, resistência total à humidade',
+      'IP 65: estanque ao pó e protegido contra jatos de água de qualquer direção',
       'Ideal para residências e espaços sem estrutura permanente',
       'Design moderno e compacto',
     ],

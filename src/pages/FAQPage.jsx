@@ -42,7 +42,7 @@ const FAQS = [
   {
     cat: 'infrared',
     q: 'Posso usar aquecedores por infravermelhos no exterior?',
-    a: 'Sim, são a solução ideal para esplanadas, jardins e terraços. O calor não é disperso pelo vento, proporcionando conforto mesmo em dias frios e ventosos. Modelos como o Solamagic e ComfortSun têm certificação IP25 para uso ao ar livre.',
+    a: 'Sim, são a solução ideal para esplanadas, jardins e terraços. O calor não é disperso pelo vento, proporcionando conforto mesmo em dias frios e ventosos. O índice IP de cada modelo diz contra o que ele está protegido, e é na ficha do produto que se confirma qual o indicado para cada espaço.',
   },
   {
     cat: 'infrared',
@@ -67,7 +67,7 @@ const FAQS = [
   {
     cat: 'infrared',
     q: 'O que é a linha Especializado da ComfortSun?',
-    a: 'A linha Especializado da ComfortSun destina-se a ambientes com requisitos específicos. Inclui o aquecedor CSB para casa de banho, certificado IP25 (proteção contra salpicos) e aprovado pelo TÜV, disponível em 1000W, 1200W e 1400W, com telecomando e timer programável. Inclui também um aquecedor para fraldário de bebé com lâmpada Low Glare de iluminação suave e proteção de dupla camada para máxima segurança.',
+    a: 'A linha Especializado da ComfortSun destina-se a ambientes com requisitos específicos. Inclui o aquecedor CSB para casa de banho, certificado IP25 e aprovado pelo TÜV, disponível em 1000W, 1200W e 1400W, com telecomando e timer programável. Inclui também um aquecedor para fraldário de bebé com lâmpada Low Glare de iluminação suave e proteção de dupla camada para máxima segurança.',
   },
   {
     cat: 'infrared',
@@ -175,7 +175,7 @@ const FAQS = [
   {
     cat: 'safety',
     q: 'Os aquecedores são resistentes às intempéries?',
-    a: 'Os modelos para exterior são concebidos para resistir a condições adversas. Modelos com classificação IP25 (ComfortSun, Solamagic) são resistentes à água e poeiras. Modelos com certificação TÜV podem permanecer expostos à chuva.',
+    a: 'Os modelos para exterior são concebidos para resistir a condições adversas. No índice IP, os dois dígitos medem coisas diferentes: o primeiro é a proteção contra o contacto e contra o pó, o segundo é a água. Num IP 25, o 5 indica proteção contra jatos de água de qualquer direção, e o 2 é proteção contra o contacto com os dedos, não contra o pó. Modelos com certificação TÜV podem permanecer expostos à chuva.',
   },
   {
     cat: 'safety',

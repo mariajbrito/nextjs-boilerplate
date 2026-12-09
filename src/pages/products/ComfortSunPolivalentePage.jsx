@@ -24,7 +24,7 @@ const MODELS = [
       'Uso móvel sem instalação permanente',
       'Tecnologia Bluetooth com app móvel ou telecomando',
       'Lâmpada Low Glare incluída',
-      'IP 65, resistência total a humidade e intempéries',
+      'IP 65: estanque ao pó e protegido contra jatos de água de qualquer direção',
       'Materiais de qualidade alemã, baixa manutenção',
       'Ideal para esplanadas sem estrutura coberta',
       'Resistente ao vento, calor direto, não aquece o ar',
