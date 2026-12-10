@@ -486,7 +486,7 @@ export default function HomePage() {
                 Complementaridade <span style={{ color: '#B84500' }}>é a chave.</span>
               </h2>
               <p className="pjs" style={{ fontSize: '16px', color: '#9A9490', lineHeight: 1.85 }}>
-                Aquecer bem um espaço não depende só do aquecedor. Paredes húmidas, pontes térmicas e falta de isolamento triplicam os custos. Por isso reunimos soluções que trabalham juntas: eliminação de humidade, revestimento térmico, aquecimento eficiente e arrefecimento natural.
+                Aquecer bem um espaço não depende só do aquecedor. Paredes húmidas, pontes térmicas e fachadas sem tratamento térmico triplicam os custos. Por isso reunimos soluções que trabalham juntas: eliminação de humidade, revestimento térmico, aquecimento eficiente e arrefecimento natural.
               </p>
             </div>
 

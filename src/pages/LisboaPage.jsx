@@ -28,7 +28,7 @@ const PROBLEMS = [
   {
     icon: Zap,
     title: 'Casas frias com aquecimento caro',
-    text: 'Lisboa tem invernos amenos mas húmidos. Casas sem isolamento ficam frias e o aquecimento eléctrico convencional dispara a fatura. Soluções por infravermelhos e ClimateCoating cortam custos.',
+    text: 'Lisboa tem invernos amenos mas húmidos. Casas com pouco conforto térmico ficam frias e o aquecimento eléctrico convencional dispara a fatura. Soluções por infravermelhos e ClimateCoating cortam custos.',
     link: '/reduzir-custos-aquecimento',
   },
   {
