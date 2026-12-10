@@ -119,7 +119,7 @@ export default function AlgarvePage() {
             animate={{ opacity: 1, y: 0 }}
             className="bg-white rounded-3xl overflow-hidden shadow-sm mt-6 mb-12"
           >
-            <div className="grid md:grid-cols-2">
+            <div className="grid lg:grid-cols-2">
               <div className="p-8 sm:p-12 flex flex-col justify-center">
                 <div className="inline-flex items-center gap-2 text-orange-600 text-xs font-extrabold uppercase tracking-widest mb-4">
                   <MapPin className="w-4 h-4" aria-hidden="true" />
@@ -148,9 +148,13 @@ export default function AlgarvePage() {
                   era a quantidade de texto da coluna ao lado: ia de 2.57 aos 767 px para
                   0.35 aos 768, e o object-cover chegava a comer 71% da largura da foto.
                   Com a proporcao fixa a imagem passa a ser previsivel em qualquer largura.
+                  A troca passa-se no lg e nao no md: entre os 768 e os 1023 px a coluna da
+                  imagem so tinha 353 px de largura, a imagem ficava com 441 de altura contra
+                  710 a 890 de texto ao lado, e sobrava uma faixa branca por baixo dela. Ate
+                  aos 1024 px fica tudo numa coluna so, com o recorte horizontal.
                   O self-start e preciso: sem ele a grelha estica a caixa ate a altura da
                   linha, isso fixa-lhe a altura, e uma altura fixa anula o aspect-ratio. */}
-              <div className="relative self-start aspect-[4/3] md:aspect-[4/5]">
+              <div className="relative self-start aspect-[4/3] lg:aspect-[4/5]">
                 {/* O recorte vertical entra por <source> e nao por uma segunda <img>
                     escondida com hidden md:block, porque o browser descarrega na mesma
                     o que esta escondido: assim o telemovel so vai buscar um ficheiro.
@@ -160,7 +164,7 @@ export default function AlgarvePage() {
                     Os dois ficheiros ja estao recortados a medida da caixa, 4:3 e 4:5,
                     por isso o object-cover nao chega a cortar nada. */}
                 <picture className="contents">
-                  <source media="(min-width: 768px)" srcSet="/algarve-hero-4x5.webp" />
+                  <source media="(min-width: 1024px)" srcSet="/algarve-hero-4x5.webp" />
                   <img
                     src="/algarve-hero-4x3.webp"
                     width={1200}
