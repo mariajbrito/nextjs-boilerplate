@@ -86,7 +86,7 @@ export default function PortoPage() {
         title="Melhoramento Térmico e Humidade no Porto | Tratamento Sem Obras"
         description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico no Porto, Gaia, Braga, Guimarães, Coimbra e Aveiro. Análise gratuita ao imóvel."
         canonical="/porto"
-        image="/Drymat/drymatcasa.png"
+        image="/Drymat/drymat.jpg"
         schemas={[
           localBusinessPorto,
           generateFAQSchema(FAQS),
@@ -139,7 +139,7 @@ export default function PortoPage() {
                 </div>
               </div>
               <div className="relative h-64 md:h-auto min-h-[280px]">
-                <img src="/Drymat/drymatcasa.png" alt="Tratamento de humidade no Porto" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
+                <img src="/Drymat/drymat.jpg" alt="Esquema de uma casa em corte com o aparelho Drymat instalado na cave: cargas positivas na base das paredes e cargas negativas no solo em redor, que ilustram como a eletro-osmose faz a humidade ascendente descer de volta ao terreno" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
               </div>
             </div>
           </motion.div>
