@@ -143,8 +143,14 @@ export default function MadeiraAcoresPage() {
                   </a>
                 </div>
               </div>
-              <div className="relative h-64 md:h-auto min-h-[280px]">
-                <img src="/ClimateCoating/baldestinta.webp" alt="Tratamento de humidade e melhoramento térmico na Madeira e Açores" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
+              {/* A caixa tinha h-auto a partir do md, portanto quem mandava na proporcao
+                  era a quantidade de texto da coluna ao lado: ia de 2.57 aos 767 px para
+                  0.35 aos 768, e o object-cover chegava a comer 71% da largura da foto.
+                  Com a proporcao fixa a imagem passa a ser previsivel em qualquer largura.
+                  O self-start e preciso: sem ele a grelha estica a caixa ate a altura da
+                  linha, isso fixa-lhe a altura, e uma altura fixa anula o aspect-ratio. */}
+              <div className="relative self-start aspect-[4/3] md:aspect-[4/5]">
+                <img src="/ClimateCoating/baldestinta.webp" alt="Tratamento de humidade e melhoramento térmico na Madeira e Açores" className="absolute inset-0 w-full h-full object-cover object-center" loading="eager" />
               </div>
             </div>
           </motion.div>
