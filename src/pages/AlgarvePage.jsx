@@ -210,6 +210,24 @@ export default function AlgarvePage() {
             </div>
           </section>
 
+          {/* Uma aplicacao no Algarve, a toda a largura. O ficheiro ja esta em 16:9,
+              a mesma proporcao da caixa, por isso nao se perde nada ao recortar. */}
+          <figure className="mb-12">
+            <div className="rounded-2xl overflow-hidden aspect-[16/9]">
+              <img
+                src="/algarve-telhado-16x9.webp"
+                width={1600}
+                height={900}
+                alt="Telhado de telha de canudo no Algarve revestido com ClimateCoating, de cor salmão uniforme, junto a uma platibanda branca"
+                className="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <figcaption className="text-gray-600 text-sm mt-2">
+              Cobertura de telha de canudo no Algarve, depois da aplicação do revestimento ClimateCoating.
+            </figcaption>
+          </figure>
+
           {/* Cities */}
           <section aria-label="Cidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Servimos todo o Algarve</h2>

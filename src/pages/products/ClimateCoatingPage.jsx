@@ -160,6 +160,25 @@ export default function ClimateCoatingPage() {
                 </div>
               </div>
 
+              {/* Uma aplicacao real, a largura da coluna de conteudo. O ficheiro ja
+                  esta em 3:2, a mesma proporcao da caixa, por isso o object-cover nao
+                  chega a cortar nada. */}
+              <figure>
+                <div className="rounded-xl overflow-hidden aspect-[3/2]">
+                  <img
+                    src="/ClimateCoating/telhado-algarve-3x2.webp"
+                    width={1280}
+                    height={854}
+                    alt="Telhado de telha de canudo no Algarve revestido com ClimateCoating, de cor salmão uniforme, junto a uma platibanda branca"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption className="text-gray-600 text-sm mt-2">
+                  Cobertura de telha de canudo no Algarve, depois da aplicação do revestimento ClimateCoating.
+                </figcaption>
+              </figure>
+
               {/* Real photos */}
               <div>
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-4">A Nossa Equipa em Ação</h2>
