@@ -87,7 +87,10 @@ export default function AlgarvePage() {
         title="Aquecimento e Anti-Humidade no Algarve | Evoluimos Comércio"
         description="Soluções de aquecimento, eliminação de humidade ascendente e arrefecimento natural em todo o Algarve. Análise gratuita ao imóvel em Faro, Tavira, Lagos, Portimão."
         canonical="/algarve"
-        image="/eduardoexp1.webp"
+        image="/algarve-og.webp"
+        imageWidth={1200}
+        imageHeight={630}
+        imageAlt="Moradia algarvia de dois pisos com paredes brancas, molduras de janela em ocre, portadas de madeira verde-escuro e telha de canudo vermelha, ao sol do fim da tarde"
         schemas={[
           localBusinessAlgarve,
           generateFAQSchema(FAQS),
@@ -148,7 +151,25 @@ export default function AlgarvePage() {
                   O self-start e preciso: sem ele a grelha estica a caixa ate a altura da
                   linha, isso fixa-lhe a altura, e uma altura fixa anula o aspect-ratio. */}
               <div className="relative self-start aspect-[4/3] md:aspect-[4/5]">
-                <img src="/eduardoexp2.webp" alt="Conforto térmico no Algarve" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
+                {/* O recorte vertical entra por <source> e nao por uma segunda <img>
+                    escondida com hidden md:block, porque o browser descarrega na mesma
+                    o que esta escondido: assim o telemovel so vai buscar um ficheiro.
+                    O contents tira ao <picture> a caixa de layout, senao o inset-0 da
+                    <img> passava a contar a partir dele, que nao tem altura, em vez da
+                    caixa que tem a proporcao.
+                    Os dois ficheiros ja estao recortados a medida da caixa, 4:3 e 4:5,
+                    por isso o object-cover nao chega a cortar nada. */}
+                <picture className="contents">
+                  <source media="(min-width: 768px)" srcSet="/algarve-hero-4x5.webp" />
+                  <img
+                    src="/algarve-hero-4x3.webp"
+                    width={1200}
+                    height={900}
+                    alt="Moradia algarvia de dois pisos com paredes brancas, molduras de janela em ocre, portadas de madeira verde-escuro e telha de canudo vermelha, ao sol do fim da tarde"
+                    className="absolute inset-0 w-full h-full object-cover"
+                    loading="eager"
+                  />
+                </picture>
               </div>
             </div>
           </motion.div>

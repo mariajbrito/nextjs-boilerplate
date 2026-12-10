@@ -15,6 +15,10 @@ const SEOHead = ({
   // valores por omissao sao os que o site ja anunciava.
   imageWidth = 1200,
   imageHeight = 630,
+  // Descricao da imagem de partilha, para quem navega com leitor de ecra nas
+  // redes. Por omissao repete o titulo, que era o que o site ja anunciava, por
+  // isso so muda nas paginas que passem um valor proprio.
+  imageAlt,
   type = 'website',
   // Par de URLs equivalentes em portugues e ingles, por exemplo
   // { pt: '/solutions', en: '/en/solutions' }. Quando existe, a pagina declara
@@ -56,7 +60,7 @@ const SEOHead = ({
       <meta property="og:image" content={fullImageUrl} />
       <meta property="og:image:width" content={String(imageWidth)} />
       <meta property="og:image:height" content={String(imageHeight)} />
-      <meta property="og:image:alt" content={title} />
+      <meta property="og:image:alt" content={imageAlt || title} />
       <meta property="og:url" content={fullCanonical} />
       <meta property="og:type" content={type} />
       <meta property="og:locale" content={locale} />
