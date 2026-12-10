@@ -33,8 +33,8 @@ const PROBLEMS = [
   },
   {
     icon: Zap,
-    title: 'Aquecimento eléctrico caro',
-    text: 'Nas ilhas o custo de energia eléctrica é elevado e o gás difícil de logística. Soluções eficientes por infravermelhos e melhoramento térmico cortam consumo até 60%.',
+    title: 'Aquecimento elétrico caro',
+    text: 'Nas ilhas o custo de energia elétrica é elevado e o gás difícil de logística. Soluções eficientes por infravermelhos e melhoramento térmico cortam consumo até 60%.',
     link: '/reduzir-custos-aquecimento',
   },
   {
@@ -87,7 +87,10 @@ export default function MadeiraAcoresPage() {
         title="Melhoramento Térmico Natural nos Açores e Madeira | Sem Obras"
         description="Melhoramento térmico natural e tratamento de humidade nos Açores e na Madeira. Revestimento respirável aplicado como tinta, sem obras, resistente à maresia e ao clima atlântico."
         canonical="/madeira-acores"
-        image="/ClimateCoating/baldestinta.webp"
+        image="/madeira-acores-og-v2.webp"
+        imageWidth={1200}
+        imageHeight={630}
+        imageAlt="Família de três gerações à mesa numa esplanada junto ao mar, entre pinheiros, com um aquecedor de infravermelhos aceso num poste"
         schemas={[
           localBusinessIlhas,
           generateFAQSchema(FAQS),
@@ -154,7 +157,24 @@ export default function MadeiraAcoresPage() {
                   O self-start e preciso: sem ele a grelha estica a caixa ate a altura da
                   linha, isso fixa-lhe a altura, e uma altura fixa anula o aspect-ratio. */}
               <div className="relative self-start aspect-[4/3] lg:aspect-[4/5]">
-                <img src="/ClimateCoating/baldestinta.webp" alt="Tratamento de humidade e melhoramento térmico na Madeira e Açores" className="absolute inset-0 w-full h-full object-cover object-center" loading="eager" />
+                {/* Mesmo sistema do hero do Algarve: o recorte vertical entra por
+                    <source> e nao por uma segunda <img> escondida, senao o telemovel
+                    descarregava os dois ficheiros. O contents tira ao <picture> a caixa
+                    de layout, senao o inset-0 da <img> contava a partir dele em vez da
+                    caixa que tem a proporcao.
+                    Os dois ficheiros ja estao recortados a medida, 4:3 e 4:5, por isso o
+                    object-cover nao chega a cortar nada. */}
+                <picture className="contents">
+                  <source media="(min-width: 1024px)" srcSet="/madeira-acores-hero-4x5-v2.webp" />
+                  <img
+                    src="/madeira-acores-hero-4x3-v2.webp"
+                    width={1200}
+                    height={900}
+                    alt="Família de três gerações à mesa numa esplanada junto ao mar, entre pinheiros, com um aquecedor de infravermelhos aceso num poste"
+                    className="absolute inset-0 w-full h-full object-cover"
+                    loading="eager"
+                  />
+                </picture>
               </div>
             </div>
           </motion.div>
