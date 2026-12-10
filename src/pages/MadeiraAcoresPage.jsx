@@ -128,7 +128,7 @@ export default function MadeiraAcoresPage() {
                   Trabalhamos em todas as ilhas da Madeira e dos Açores. As nossas soluções estão adaptadas ao clima atlântico, à humidade permanente e à maresia agressiva que caracteriza o edificado insular.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  O revestimento não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior, o que é decisivo num clima húmido como o das ilhas.
+                  O revestimento aplica-se como tinta sobre a fachada existente. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={WA} target="_blank" rel="noopener noreferrer"
