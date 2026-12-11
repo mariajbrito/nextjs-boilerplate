@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Calculator, CheckCircle2, MessageCircle, Wind } from 'lucide-react';
+import { Calculator, CheckCircle2, FileText, MessageCircle, Wind } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
@@ -9,6 +9,18 @@ import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import { SIMULADOR_CONFIG } from '@/config/simulador';
 import { calcularZona, formatarEuros, formatarNumero, formatarPercentagem } from '@/lib/simulador';
+
+/* Fichas tecnicas em PDF, servidas de public/fichas-tecnicas/. Para publicar
+   outra ficha basta juntar uma entrada a esta lista. O tamanho vai escrito no
+   texto da ligacao porque o ficheiro abre num separador novo, e convem saber
+   o que se esta a descarregar antes de clicar. */
+const FICHAS_TECNICAS = [
+  {
+    url: '/fichas-tecnicas/climatecoating-thermovital-ficha-tecnica.pdf',
+    label: 'Ficha técnica ThermoVital (PDF, 214 KB)',
+    desc: 'Dados técnicos, aplicação e cores disponíveis.',
+  },
+];
 
 /* Exemplo do convite ao simulador, calculado a partir da mesma configuração
    do simulador para que os números nunca divirjam entre as duas páginas. */
@@ -156,6 +168,31 @@ export default function ClimateCoatingPage() {
                         <p className="text-gray-600 text-sm">{p.desc}</p>
                       </div>
                     </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Fichas tecnicas em PDF. Os dados estao em FICHAS_TECNICAS, no
+                  topo do ficheiro, para acrescentar fichas sem mexer no JSX. */}
+              <div>
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Fichas técnicas</h2>
+                <div className="space-y-4">
+                  {FICHAS_TECNICAS.map((f, i) => (
+                    <a
+                      key={i}
+                      href={f.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex gap-4 p-5 bg-gray-50 rounded-2xl border border-gray-200 hover:border-blue-300 hover:bg-blue-50 transition-colors"
+                    >
+                      <div className="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <FileText className="w-5 h-5 text-blue-600" />
+                      </div>
+                      <div>
+                        <span className="block font-extrabold text-gray-900 text-sm mb-1">{f.label}</span>
+                        <p className="text-gray-600 text-sm">{f.desc}</p>
+                      </div>
+                    </a>
                   ))}
                 </div>
               </div>
