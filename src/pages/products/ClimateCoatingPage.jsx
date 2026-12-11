@@ -20,6 +20,16 @@ const FICHAS_TECNICAS = [
     label: 'Ficha técnica ThermoVital (PDF, 214 KB)',
     desc: 'Dados técnicos, aplicação e cores disponíveis.',
   },
+  {
+    url: '/fichas-tecnicas/climatecoating-thermoprotect-ficha-tecnica.pdf',
+    label: 'Ficha técnica ThermoProtect (PDF, 157 KB)',
+    desc: 'Revestimento de fachadas. Dados técnicos e aplicação.',
+  },
+  {
+    url: '/fichas-tecnicas/climatecoating-thermoactive-ficha-tecnica.pdf',
+    label: 'Ficha técnica ThermoActive (PDF, 1,5 MB)',
+    desc: 'Revestimento de coberturas. Dados técnicos, valores medidos e exemplos de aplicação.',
+  },
 ];
 
 /* Exemplo do convite ao simulador, calculado a partir da mesma configuração
