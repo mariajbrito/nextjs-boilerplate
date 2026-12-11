@@ -148,7 +148,7 @@ export default function LisboaPage() {
                   O self-start e preciso: sem ele a grelha estica a caixa ate a altura da
                   linha, isso fixa-lhe a altura, e uma altura fixa anula o aspect-ratio. */}
               <div className="relative self-start aspect-[4/3] lg:aspect-[4/5]">
-                <img src="/eduardoexp3.webp" alt="Aquecimento e anti-humidade em Lisboa" className="absolute inset-0 w-full h-full object-cover object-[65%_40%]" loading="eager" />
+                <img src="/eduardoexp3.webp" alt="Homem de camisa azul-clara sentado numa poltrona cor de laranja, com crachá de evento ao pescoço e um caderno aberto ao colo, a mão no queixo, numa fila de poltronas iguais" className="absolute inset-0 w-full h-full object-cover object-[65%_40%]" loading="eager" />
               </div>
             </div>
           </motion.div>
