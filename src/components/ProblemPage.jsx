@@ -248,7 +248,7 @@ export default function ProblemPage({
                   ,{' '}
                   <Link to="/porto" className="text-orange-600 font-bold hover:underline">Porto</Link>
                   {' ou '}
-                  <Link to="/madeira-acores" className="text-orange-600 font-bold hover:underline">Madeira e Açores</Link>
+                  <Link to="/madeira-acores" className="text-orange-600 font-bold hover:underline">Açores e Madeira</Link>
                   .
                 </p>
               </section>

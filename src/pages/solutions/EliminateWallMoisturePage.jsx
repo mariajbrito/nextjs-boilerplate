@@ -43,7 +43,7 @@ const EliminateWallMoisturePage = () => {
     { question: 'Is construction work needed?', answer: 'No. The Drymat system is installed in a few hours without demolition. ClimateCoating is then applied like a normal paint.' },
     { question: 'How do I eliminate saltpeter and mold smell?', answer: 'Saltpeter and mold smell are caused by moisture. Once moisture is eliminated, both disappear within a few months.' },
     { question: 'What is the warranty?', answer: 'The Drymat system has a 10-year warranty. ClimateCoating has a warranty of over 15 years.' },
-    { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide, including mainland Portugal, Madeira and the Azores.' },
+    { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide, including mainland Portugal, the Azores and Madeira.' },
   ];
 
   const symptoms = isPt

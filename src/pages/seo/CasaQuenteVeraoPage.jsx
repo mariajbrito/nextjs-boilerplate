@@ -68,7 +68,7 @@ export default function CasaQuenteVeraoPage() {
         { question: 'Posso combinar bioclimatizador com ar condicionado existente?', answer: 'Sim, é uma estratégia que recomendamos. O bioclimatizador é usado a maior parte do tempo, em modo contínuo e suave, e o AC é reservado para os dias mais extremos. O resultado é a manutenção do conforto com redução significativa na conta de eletricidade.' },
         { question: 'É preciso obras para instalar bioclimatizadores?', answer: 'Não. Existem modelos portáteis (basta ligar à corrente e ao depósito de água), modelos fixos para uma divisão e modelos canalizados para várias divisões. Os portáteis instalam-se em minutos.' },
         { question: 'O ClimateCoating é mais caro do que uma pintura normal?', answer: 'Por metro quadrado é mais caro do que tinta convencional, mas dura mais de 15 anos sem necessidade de repintura, é impermeável, autolimpante e gera poupanças significativas em aquecimento no inverno e arrefecimento no verão. O retorno de investimento médio é entre 4 e 7 anos.' },
-        { question: 'Atendem em todas as regiões de Portugal?', answer: 'Sim. Estamos sediados no Algarve e fazemos instalações em todo o continente, Madeira e Açores. Algumas regiões com clima mais quente, como Alentejo e Algarve, são particularmente adequadas a este tipo de tecnologia.' },
+        { question: 'Atendem em todas as regiões de Portugal?', answer: 'Sim. Estamos sediados no Algarve e fazemos instalações em todo o continente, Açores e Madeira. Algumas regiões com clima mais quente, como Alentejo e Algarve, são particularmente adequadas a este tipo de tecnologia.' },
       ]}
       relatedProducts={[
         { label: 'Bioclimatizadores', path: '/products/bioclimatizadores' },

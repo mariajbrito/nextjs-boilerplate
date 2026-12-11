@@ -360,7 +360,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     question: 'Em que zonas de Portugal trabalham?',
-    answer: 'Cobertura nacional, com sede em Vila Nova de Cacela no Algarve. Fazemos visitas técnicas gratuitas em todo o Algarve, Lisboa, Porto, Setúbal, Coimbra, Braga, Madeira e Açores. Tempo de resposta tipicamente entre 24 e 72 horas.',
+    answer: 'Cobertura nacional, com sede em Vila Nova de Cacela no Algarve. Fazemos visitas técnicas gratuitas em todo o Algarve, Lisboa, Porto, Setúbal, Coimbra, Braga, Açores e Madeira. Tempo de resposta tipicamente entre 24 e 72 horas.',
   },
   {
     question: 'Quanto custa uma análise ao imóvel?',

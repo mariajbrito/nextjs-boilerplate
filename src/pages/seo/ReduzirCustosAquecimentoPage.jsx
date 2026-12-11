@@ -68,7 +68,7 @@ export default function ReduzirCustosAquecimentoPage() {
         { question: 'Existem apoios para eficiência energética?', answer: 'Sim, regularmente existem programas como o Fundo Ambiental, vales de eficiência, IFRRU ou apoios da Comissão Europeia (NextGenerationEU). Mantemos atenção aos programas activos no momento da intervenção e informamos os clientes.' },
         { question: 'É possível fazer tudo de uma vez ou só faseado?', answer: 'Recomendamos faseado quando o orçamento o exige, porque cada etapa gera poupança imediata. A sequência ideal é: tratar humidade, depois melhorar o comportamento térmico (ClimateCoating), depois substituir equipamento de aquecimento, e por fim integrar painéis solares.' },
         { question: 'Compatível com bombas de calor?', answer: 'Sim. As soluções complementam-se. A bomba de calor é eficiente em casas bem isoladas. O ClimateCoating melhora o conforto térmico, o Drymat elimina humidade e o aquecimento por infravermelhos pode reforçar divisões mais frias.' },
-        { question: 'Atendem todo o país?', answer: 'Sim. Sediados no Algarve, com cobertura nacional. Visitas técnicas gratuitas em Lisboa, Porto, Coimbra, Setúbal, Braga, Madeira e Açores. Resposta entre 24 e 72 horas.' },
+        { question: 'Atendem todo o país?', answer: 'Sim. Sediados no Algarve, com cobertura nacional. Visitas técnicas gratuitas em Lisboa, Porto, Coimbra, Setúbal, Braga, Açores e Madeira. Resposta entre 24 e 72 horas.' },
       ]}
       relatedProducts={[
         { label: 'ClimateCoating', path: '/products/climatecoating' },

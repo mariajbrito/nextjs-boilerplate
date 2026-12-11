@@ -37,7 +37,7 @@ const NAV = [
       { label: 'Lisboa e Margem Sul', path: '/lisboa' },
       { label: 'Porto e Norte', path: '/porto' },
       { label: 'Algarve', path: '/algarve' },
-      { label: 'Madeira e Açores', path: '/madeira-acores' },
+      { label: 'Açores e Madeira', path: '/madeira-acores' },
     ]
   },
   { label: 'Blogue', path: '/blogue', matchPrefix: true },

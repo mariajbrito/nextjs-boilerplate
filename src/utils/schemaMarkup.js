@@ -11,8 +11,8 @@ export const generateLocalBusinessSchema = (language = 'pt') => {
     'name': COMPANY.name,
     'image': `${COMPANY.baseUrl}/logo.png`,
     'description': isPortuguese
-      ? 'Soluções inteligentes de aquecimento interior e exterior, conforto térmico, melhoramento térmico, eliminação de humidade, água quente e eficiência energética. Instalação em todo o Portugal: Algarve, Lisboa, Porto, Madeira e Açores.'
-      : 'Intelligent heating, thermal comfort, thermal improvement, moisture elimination, hot water and energy efficiency solutions. Service across Portugal: Algarve, Lisbon, Porto, Madeira and Azores.',
+      ? 'Soluções inteligentes de aquecimento interior e exterior, conforto térmico, melhoramento térmico, eliminação de humidade, água quente e eficiência energética. Instalação em todo o Portugal: Algarve, Lisboa, Porto, Açores e Madeira.'
+      : 'Intelligent heating, thermal comfort, thermal improvement, moisture elimination, hot water and energy efficiency solutions. Service across Portugal: Algarve, Lisbon, Porto, Azores and Madeira.',
     '@id': COMPANY.baseUrl,
     'url': COMPANY.baseUrl,
     'telephone': COMPANY.phoneBare,

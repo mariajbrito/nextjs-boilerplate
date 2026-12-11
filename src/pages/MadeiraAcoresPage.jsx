@@ -22,7 +22,7 @@ const PROBLEMS = [
   {
     icon: Droplets,
     title: 'Humidade severa em casas insulares',
-    text: 'A humidade atmosférica permanente de Madeira e Açores penetra paredes e degrada acabamentos. Drymat trata humidade ascendente, ClimateCoating regula o ar interior e impede condensação.',
+    text: 'A humidade atmosférica permanente dos Açores e da Madeira penetra paredes e degrada acabamentos. Drymat trata humidade ascendente, ClimateCoating regula o ar interior e impede condensação.',
     link: '/humidade-nas-paredes',
   },
   {
@@ -40,14 +40,14 @@ const PROBLEMS = [
   {
     icon: Sun,
     title: 'Aquecimento de varandas e esplanadas',
-    text: 'Hotelaria e restauração na Madeira e Açores prolongam estação turística com aquecedores Solamagic em esplanadas e varandas, mesmo em meses ventosos.',
+    text: 'Hotelaria e restauração nos Açores e na Madeira prolongam estação turística com aquecedores Solamagic em esplanadas e varandas, mesmo em meses ventosos.',
     link: '/aquecimento-exterior',
   },
 ];
 
 const FAQS = [
   {
-    question: 'Trabalham em todas as ilhas da Madeira e dos Açores?',
+    question: 'Trabalham em todas as ilhas dos Açores e da Madeira?',
     answer: 'Sim. Atendemos Madeira, Porto Santo e todas as ilhas dos Açores: São Miguel, Terceira, Faial, Pico, São Jorge, Graciosa, Santa Maria, Flores e Corvo. Logística agendada por blocos de instalação.',
   },
   {
@@ -95,8 +95,8 @@ export default function MadeiraAcoresPage() {
           localBusinessIlhas,
           generateFAQSchema(FAQS),
           generateServiceSchema({
-            name: 'Soluções de Conforto Térmico na Madeira e Açores',
-            description: 'Aquecimento, anti-humidade e melhoramento térmico nas Regiões Autónomas da Madeira e Açores.',
+            name: 'Soluções de Conforto Térmico nos Açores e na Madeira',
+            description: 'Aquecimento, anti-humidade e melhoramento térmico nas Regiões Autónomas dos Açores e da Madeira.',
             url: `${COMPANY.baseUrl}/madeira-acores`,
             serviceType: 'Conforto térmico residencial e empresarial',
             areaServed: [
@@ -105,13 +105,13 @@ export default function MadeiraAcoresPage() {
               { '@type': 'Country', 'name': 'Portugal' },
             ],
           }),
-          generatePtBreadcrumb([{ name: 'Madeira e Açores', path: '/madeira-acores' }]),
+          generatePtBreadcrumb([{ name: 'Açores e Madeira', path: '/madeira-acores' }]),
         ]}
       />
 
       <div className="min-h-screen bg-gray-50 pt-10 pb-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <Breadcrumb items={[{ label: 'Início', path: '/' }, { label: 'Madeira e Açores', path: '/madeira-acores' }]} />
+          <Breadcrumb items={[{ label: 'Início', path: '/' }, { label: 'Açores e Madeira', path: '/madeira-acores' }]} />
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -122,13 +122,13 @@ export default function MadeiraAcoresPage() {
               <div className="p-8 sm:p-12 flex flex-col justify-center">
                 <div className="inline-flex items-center gap-2 text-orange-600 text-xs font-extrabold uppercase tracking-widest mb-4">
                   <MapPin className="w-4 h-4" aria-hidden="true" />
-                  Madeira e Açores
+                  Açores e Madeira
                 </div>
                 <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4 tracking-tight">
                   Melhoramento Térmico Natural e Anti-Humidade <span className="text-orange-600">nos Açores e Madeira</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Trabalhamos em todas as ilhas da Madeira e dos Açores. As nossas soluções estão adaptadas ao clima atlântico, à humidade permanente e à maresia agressiva que caracteriza o edificado insular.
+                  Trabalhamos em todas as ilhas dos Açores e da Madeira. As nossas soluções estão adaptadas ao clima atlântico, à humidade permanente e à maresia agressiva que caracteriza o edificado insular.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-6">
                   O revestimento aplica-se como tinta sobre a fachada existente. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior.
@@ -213,7 +213,7 @@ export default function MadeiraAcoresPage() {
           <section aria-label="Localidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Atendemos todas as ilhas</h2>
             <p className="text-gray-600 mb-6">
-              Cobertura em todas as ilhas da Madeira e dos Açores. Logística por blocos de instalação para optimizar deslocação de técnico e materiais. Marcação típica entre 4 e 8 semanas.
+              Cobertura em todas as ilhas dos Açores e da Madeira. Logística por blocos de instalação para optimizar deslocação de técnico e materiais. Marcação típica entre 4 e 8 semanas.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {ISLANDS.map(city => (
@@ -238,7 +238,7 @@ export default function MadeiraAcoresPage() {
           </section>
 
           <section aria-label="Pedir análise gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
-            <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita na Madeira ou Açores</h2>
+            <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita nos Açores ou na Madeira</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
               Resposta inicial em 48 horas. Visita técnica agendada por bloco de instalação na ilha, sem compromisso.
             </p>

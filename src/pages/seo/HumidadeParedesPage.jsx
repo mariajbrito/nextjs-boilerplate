@@ -69,7 +69,7 @@ export default function HumidadeParedesPage() {
         { question: 'O sistema consome muita eletricidade?', answer: 'O Drymat consome menos do que uma lâmpada LED, cerca de 0,5 a 1 watt. O custo mensal de eletricidade é praticamente imperceptível na fatura.' },
         { question: 'Funciona em apartamentos?', answer: 'Sim. O Drymat foi instalado em vários apartamentos em Lisboa, Porto, Faro e Tavira. Trata as paredes do apartamento independentemente dos pisos superiores ou inferiores.' },
         { question: 'O salitre desaparece sem ser raspado?', answer: 'O salitre é um sintoma da humidade. Após o tratamento, o salitre deixa de aparecer e o que existia desaparece naturalmente em poucos meses com a secagem da parede. Não exige raspagem agressiva nem produtos químicos.' },
-        { question: 'Atendem em todo o Portugal?', answer: 'Sim. Estamos sediados no Algarve mas fazemos visitas e instalações em todo o Portugal continental, Madeira e Açores. Resposta inicial entre 24 e 72 horas após contacto.' },
+        { question: 'Atendem em todo o Portugal?', answer: 'Sim. Estamos sediados no Algarve mas fazemos visitas e instalações em todo o Portugal continental, Açores e Madeira. Resposta inicial entre 24 e 72 horas após contacto.' },
       ]}
       relatedProducts={[
         { label: 'Drymat Anti-Humidade', path: '/products/drymat' },
