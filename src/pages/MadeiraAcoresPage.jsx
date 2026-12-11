@@ -87,10 +87,10 @@ export default function MadeiraAcoresPage() {
         title="Melhoramento Térmico Natural nos Açores e Madeira | Sem Obras"
         description="Melhoramento térmico natural e tratamento de humidade nos Açores e na Madeira. Revestimento respirável aplicado como tinta, sem obras, resistente à maresia e ao clima atlântico."
         canonical="/madeira-acores"
-        image="/madeira-acores-og-v2.webp"
+        image="/madeira-acores-og-cobertura-v2.webp"
         imageWidth={1200}
         imageHeight={630}
-        imageAlt="Família de três gerações à mesa numa esplanada junto ao mar, entre pinheiros, com um aquecedor de infravermelhos aceso num poste"
+        imageAlt="Aplicador de fato-macaco a pulverizar um revestimento branco sobre uma cobertura de chapa metálica ondulada, com céu azul ao fundo"
         schemas={[
           localBusinessIlhas,
           generateFAQSchema(FAQS),
@@ -131,7 +131,7 @@ export default function MadeiraAcoresPage() {
                   Trabalhamos em todas as ilhas dos Açores e da Madeira. As nossas soluções estão adaptadas ao clima atlântico, à humidade permanente e à maresia agressiva que caracteriza o edificado insular.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  O revestimento aplica-se como tinta sobre a fachada existente. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior.
+                  O revestimento aplica-se como tinta sobre a fachada ou a cobertura existentes. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={WA} target="_blank" rel="noopener noreferrer"
@@ -165,12 +165,12 @@ export default function MadeiraAcoresPage() {
                     Os dois ficheiros ja estao recortados a medida, 4:3 e 4:5, por isso o
                     object-cover nao chega a cortar nada. */}
                 <picture className="contents">
-                  <source media="(min-width: 1024px)" srcSet="/madeira-acores-hero-4x5-v2.webp" />
+                  <source media="(min-width: 1024px)" srcSet="/madeira-acores-hero-cobertura-4x5-v2.webp" />
                   <img
-                    src="/madeira-acores-hero-4x3-v2.webp"
+                    src="/madeira-acores-hero-cobertura-4x3-v2.webp"
                     width={1200}
                     height={900}
-                    alt="Família de três gerações à mesa numa esplanada junto ao mar, entre pinheiros, com um aquecedor de infravermelhos aceso num poste"
+                    alt="Aplicador de fato-macaco a pulverizar um revestimento branco sobre uma cobertura de chapa metálica ondulada, com céu azul ao fundo"
                     className="absolute inset-0 w-full h-full object-cover"
                     loading="eager"
                   />
