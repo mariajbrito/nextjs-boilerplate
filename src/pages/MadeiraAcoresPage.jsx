@@ -13,9 +13,9 @@ import {
 } from '@/utils/schemaMarkup';
 
 const ISLANDS = [
-  'Funchal', 'Câmara de Lobos', 'Santa Cruz', 'Machico', 'Calheta', 'Ribeira Brava',
   'Ponta Delgada', 'Ribeira Grande', 'Lagoa', 'Angra do Heroísmo', 'Praia da Vitória',
   'Horta', 'São Jorge', 'Pico', 'Santa Maria', 'Graciosa', 'Flores', 'Corvo',
+  'Funchal', 'Câmara de Lobos', 'Santa Cruz', 'Machico', 'Calheta', 'Ribeira Brava',
 ];
 
 const PROBLEMS = [
@@ -48,7 +48,7 @@ const PROBLEMS = [
 const FAQS = [
   {
     question: 'Trabalham em todas as ilhas dos Açores e da Madeira?',
-    answer: 'Sim. Atendemos Madeira, Porto Santo e todas as ilhas dos Açores: São Miguel, Terceira, Faial, Pico, São Jorge, Graciosa, Santa Maria, Flores e Corvo. Logística agendada por blocos de instalação.',
+    answer: 'Sim. Atendemos todas as ilhas dos Açores: São Miguel, Terceira, Faial, Pico, São Jorge, Graciosa, Santa Maria, Flores e Corvo. Atendemos também a Madeira e o Porto Santo. Logística agendada por blocos de instalação.',
   },
   {
     question: 'Como funciona a logística de instalação nas ilhas?',
@@ -69,8 +69,8 @@ export default function MadeiraAcoresPage() {
   const localBusinessIlhas = {
     ...localBusiness,
     'areaServed': [
-      { '@type': 'AdministrativeArea', 'name': 'Região Autónoma da Madeira' },
       { '@type': 'AdministrativeArea', 'name': 'Região Autónoma dos Açores' },
+      { '@type': 'AdministrativeArea', 'name': 'Região Autónoma da Madeira' },
       { '@type': 'City', 'name': 'Funchal' },
       { '@type': 'City', 'name': 'Ponta Delgada' },
       { '@type': 'City', 'name': 'Angra do Heroísmo' },
@@ -100,8 +100,8 @@ export default function MadeiraAcoresPage() {
             url: `${COMPANY.baseUrl}/madeira-acores`,
             serviceType: 'Conforto térmico residencial e empresarial',
             areaServed: [
-              { '@type': 'AdministrativeArea', 'name': 'Madeira' },
               { '@type': 'AdministrativeArea', 'name': 'Açores' },
+              { '@type': 'AdministrativeArea', 'name': 'Madeira' },
               { '@type': 'Country', 'name': 'Portugal' },
             ],
           }),
