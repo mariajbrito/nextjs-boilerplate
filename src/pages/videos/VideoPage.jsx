@@ -5,18 +5,21 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import VideoPlayer from '@/components/videos/VideoPlayer';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generateVideoObjectSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import {
   VIDEOS_BASE, findVideo, formatDate, videoCover, videoPath, videoSeoTitle, videosByDate,
 } from '@/content/videos/videos';
 import { BODIES } from '@/content/videos/bodies';
+import { useContactos } from '@/config/contactos';
 
 /**
  * Pagina de um video. O slug vem do URL, os metadados de videos.js e o texto de
  * bodies.jsx. Nenhum video precisa de uma pagina propria.
  */
 export default function VideoPage() {
+  const contactos = useContactos();
+
   const { slug } = useParams();
   const video = findVideo(slug);
   const Corpo = video ? BODIES[video.slug] : null;
@@ -164,7 +167,7 @@ export default function VideoPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a
-                href={WA}
+                href={contactos.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

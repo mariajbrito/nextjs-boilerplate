@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const FEATURES = [
   'Aquecimento uniforme por toda a superfície do piso',
@@ -78,6 +78,8 @@ const BENEFITS = [
 ];
 
 export default function PisoRadiantePage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -289,7 +291,7 @@ export default function PisoRadiantePage() {
               <div className="bg-gray-900 rounded-3xl p-6 text-white">
                 <h3 className="font-extrabold text-xl mb-2">Pedir Informação</h3>
                 <p className="text-gray-400 text-sm mb-5">Indicamos a solução certa para a sua divisão e tipo de revestimento.</p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />
                   WhatsApp

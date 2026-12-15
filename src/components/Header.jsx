@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, MessageCircle } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { WA_URL as WA } from '@/config/company';
 import { PRODUCT_MENU } from '@/config/productMenu';
+import { useContactos } from '@/config/contactos';
 
 const NAV = [
   {
@@ -139,6 +139,8 @@ const DesktopDrop = ({ item }) => {
 };
 
 export default function Header() {
+  const contactos = useContactos();
+
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [expanded, setExpanded] = useState(null);
@@ -215,7 +217,7 @@ export default function Header() {
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
               </svg>
             </a>
-            <a href={WA} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
+            <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
               style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '9px 15px', background: '#16A34A', color: '#fff', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' }}>
               <MessageCircle style={{ width: '16px', height: '16px' }} aria-hidden="true" />
               <span className="hidden xl:inline">WhatsApp</span>
@@ -356,7 +358,7 @@ export default function Header() {
                 largura era pior do que um que e sempre o mesmo.
               */}
               <div style={{ padding: '16px 14px', borderTop: '1px solid rgba(255,255,255,0.07)', display: 'flex', gap: '8px' }}>
-                <a href={WA} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
                   style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', height: '44px', background: '#16A34A', color: '#fff', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none' }}>
                   <MessageCircle style={{ width: '18px', height: '18px' }} aria-hidden="true" />
                   WhatsApp

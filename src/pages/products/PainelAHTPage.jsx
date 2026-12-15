@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const FEATURES = [
   'Ecrã LED touchscreen integrado no painel',
@@ -19,6 +19,8 @@ const FEATURES = [
 ];
 
 export default function PainelAHTPage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -121,7 +123,7 @@ export default function PainelAHTPage() {
               <div className="bg-gray-900 rounded-3xl p-6 text-white">
                 <h3 className="font-extrabold text-xl mb-2">Pedir Informação</h3>
                 <p className="text-gray-400 text-sm mb-5">Indicamos o modelo certo para o seu espaço interior.</p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />
                   WhatsApp

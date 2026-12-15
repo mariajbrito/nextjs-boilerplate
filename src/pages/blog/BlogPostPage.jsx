@@ -5,18 +5,21 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ShareButtons from '@/components/blog/ShareButtons';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generateBlogPostingSchema, generateFAQSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import {
   BLOG_BASE, findPost, formatDate, postPath, postSeoTitle, postsByDate,
 } from '@/content/blog/posts';
 import { BODIES } from '@/content/blog/bodies';
+import { useContactos } from '@/config/contactos';
 
 /**
  * Pagina de um artigo. O slug vem do URL, os metadados de posts.js e o texto de
  * bodies.jsx. Nenhum artigo precisa de uma pagina propria.
  */
 export default function BlogPostPage() {
+  const contactos = useContactos();
+
   const { slug } = useParams();
   const post = findPost(slug);
   const Corpo = post ? BODIES[post.slug] : null;
@@ -187,7 +190,7 @@ export default function BlogPostPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a
-                href={WA}
+                href={contactos.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

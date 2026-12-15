@@ -4,7 +4,8 @@ import { CheckCircle2, MessageCircle, Phone, MapPin, Sun, Droplets, Wind, Zap, A
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 import {
   generateLocalBusinessSchema,
   generateFAQSchema,
@@ -65,6 +66,8 @@ const FAQS = [
 ];
 
 export default function MadeiraAcoresPage() {
+  const contactos = useContactos();
+
   const localBusiness = generateLocalBusinessSchema('pt');
   const localBusinessIlhas = {
     ...localBusiness,
@@ -134,7 +137,7 @@ export default function MadeiraAcoresPage() {
                   O revestimento aplica-se como tinta sobre a fachada ou a cobertura existentes. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <a href={WA} target="_blank" rel="noopener noreferrer"
+                  <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                     <MessageCircle className="w-5 h-5" aria-hidden="true" />
                     WhatsApp
@@ -243,7 +246,7 @@ export default function MadeiraAcoresPage() {
               Resposta inicial em 48 horas. Visita técnica agendada por bloco de instalação na ilha, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href={WA} target="_blank" rel="noopener noreferrer"
+              <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                 <MessageCircle className="w-5 h-5" aria-hidden="true" />
                 WhatsApp

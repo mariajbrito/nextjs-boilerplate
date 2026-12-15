@@ -1,8 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, MessageCircle } from 'lucide-react';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { PRODUCT_GROUPS } from '@/config/productMenu';
+import { useContactos } from '@/config/contactos';
 
 const SOLUTIONS = [
   { label: 'Humidade nas Paredes', path: '/humidade-nas-paredes' },
@@ -21,6 +22,8 @@ const REGIONS = [
 ];
 
 export default function Footer() {
+  const contactos = useContactos();
+
   const year = new Date().getFullYear();
 
   return (
@@ -37,7 +40,7 @@ export default function Footer() {
               Soluções de alta tecnologia europeia para aquecimento, arrefecimento e proteção de edifícios.
             </p>
           </div>
-          <a href={WA} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
+          <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp"
             style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', background: '#16A34A', color: '#fff', padding: '13px 22px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none', whiteSpace: 'nowrap', boxShadow: '0 0 24px rgba(22,163,74,0.2)' }}>
             <MessageCircle style={{ width: '18px', height: '18px' }} aria-hidden="true" />
             Contactar via WhatsApp
@@ -67,7 +70,7 @@ export default function Footer() {
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
               {[
                 { icon: Phone, text: COMPANY.phone, href: `tel:${COMPANY.phoneBare}` },
-                { icon: Mail, text: COMPANY.email, href: `mailto:${COMPANY.email}` },
+                { icon: Mail, text: COMPANY.email, href: contactos.email },
               ].map((c, i) => {
                 const Icon = c.icon;
                 return (

@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle, Wind } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const MODELS = [
   { name: 'Elite 8', area: 'até 15 m²', desc: 'Compacto e silencioso. Ideal para escritórios, quartos e pequenas salas.' },
@@ -14,6 +14,8 @@ const MODELS = [
 ];
 
 export default function BioclimatizadoresPage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -112,7 +114,7 @@ export default function BioclimatizadoresPage() {
               <div className="bg-gray-900 rounded-3xl p-6 text-white">
                 <h3 className="font-extrabold text-xl mb-2">Encomendar</h3>
                 <p className="text-gray-400 text-sm mb-5">Entrega em Portugal continental.</p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />WhatsApp
                 </a>

@@ -4,7 +4,8 @@ import { CheckCircle2, MessageCircle, Phone, MapPin, Sun, Droplets, Wind, Zap, A
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 import {
   generateLocalBusinessSchema,
   generateFAQSchema,
@@ -65,6 +66,8 @@ const FAQS = [
 ];
 
 export default function LisboaPage() {
+  const contactos = useContactos();
+
   const localBusiness = generateLocalBusinessSchema('pt');
   const localBusinessLisboa = {
     ...localBusiness,
@@ -125,7 +128,7 @@ export default function LisboaPage() {
                   Servimos toda a área metropolitana de Lisboa, do litoral atlântico à península de Setúbal. Trabalhamos com habitação privada, prédios antigos do centro histórico, condomínios e estabelecimentos comerciais.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <a href={WA} target="_blank" rel="noopener noreferrer"
+                  <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                     <MessageCircle className="w-5 h-5" aria-hidden="true" />
                     WhatsApp
@@ -217,7 +220,7 @@ export default function LisboaPage() {
               Resposta entre 48 e 96 horas. Visita técnica gratuita em Lisboa e área metropolitana, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href={WA} target="_blank" rel="noopener noreferrer"
+              <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                 <MessageCircle className="w-5 h-5" aria-hidden="true" />
                 WhatsApp

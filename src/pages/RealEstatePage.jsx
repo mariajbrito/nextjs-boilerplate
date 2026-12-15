@@ -8,7 +8,8 @@ import {
 } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 
 const LANGUAGES = [
   { code: 'PT', name: 'Português', native: true },
@@ -111,6 +112,8 @@ const LI_SVG = (
 );
 
 export default function RealEstatePage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -170,7 +173,7 @@ export default function RealEstatePage() {
 
               {/* CTAs */}
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#16A34A', color: '#fff', padding: '13px 22px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none', boxShadow: '0 0 28px rgba(22,163,74,0.25)' }}>
                   <MessageCircle style={{ width: '18px', height: '18px' }} />WhatsApp
                 </a>
@@ -461,7 +464,7 @@ export default function RealEstatePage() {
 
               {/* Right: contact cards */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   style={{ display: 'flex', alignItems: 'center', gap: '14px', background: '#16A34A', borderRadius: '14px', padding: '16px 20px', textDecoration: 'none', transition: 'filter 0.2s' }}
                   onMouseEnter={e => e.currentTarget.style.filter = 'brightness(1.1)'}
                   onMouseLeave={e => e.currentTarget.style.filter = 'brightness(1)'}>

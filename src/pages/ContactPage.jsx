@@ -4,8 +4,9 @@ import { MessageCircle, Phone, Mail, MapPin, Send, ArrowRight } from 'lucide-rea
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generateLocalBusinessSchema, generateContactSchema } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const CONTACT_ITEMS = [
   {
@@ -206,6 +207,8 @@ function ContactForm() {
 }
 
 export default function ContactPage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -252,7 +255,7 @@ export default function ContactPage() {
                 <p className="text-gray-400 text-sm mb-5">
                   Envie fotos, vídeos ou descreva o seu caso, respondemos rapidamente.
                 </p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                   <MessageCircle className="w-4 h-4" />
                   Abrir WhatsApp
@@ -275,8 +278,10 @@ export default function ContactPage() {
                       </div>
                     </div>
                   );
-                  return c.href
-                    ? <a key={i} href={c.href} aria-label={`${c.label}: ${c.value}`}>{inner}</a>
+                  // O email leva o assunto e o corpo desta pagina; o resto fica igual.
+                  const href = c.label === 'Email' ? contactos.email : c.href;
+                  return href
+                    ? <a key={i} href={href} aria-label={`${c.label}: ${c.value}`}>{inner}</a>
                     : <div key={i}>{inner}</div>;
                 })}
               </div>

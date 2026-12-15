@@ -4,9 +4,10 @@ import { ArrowRight, CalendarDays, Clock, MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generateBlogSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import { BLOG_BASE, formatDate, postsByDate, postPath } from '@/content/blog/posts';
+import { useContactos } from '@/config/contactos';
 
 /**
  * Listagem dos artigos do blogue.
@@ -15,6 +16,8 @@ import { BLOG_BASE, formatDate, postsByDate, postPath } from '@/content/blog/pos
  * aqui sem ser preciso tocar nesta pagina.
  */
 export default function BlogListPage() {
+  const contactos = useContactos();
+
   const posts = postsByDate();
   const [destaque, ...restantes] = posts;
   const canonical = BLOG_BASE;
@@ -198,7 +201,7 @@ export default function BlogListPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href={WA}
+                href={contactos.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

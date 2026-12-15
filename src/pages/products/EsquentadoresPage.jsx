@@ -4,8 +4,8 @@ import { CheckCircle2, MessageCircle, Droplets, Zap, FileText, ExternalLink, Shi
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const FEATURES = [
   'Aquecimento instantâneo sem depósito',
@@ -49,6 +49,8 @@ const CATALOGS = [
 ];
 
 export default function EsquentadoresPage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -267,7 +269,7 @@ export default function EsquentadoresPage() {
                   <p className="text-gray-400 text-sm mb-6">
                     Diga-nos a sua aplicação, o caudal necessário e o ponto de instalação, recomendamos o modelo certo.
                   </p>
-                  <a href={WA} target="_blank" rel="noopener noreferrer"
+                  <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                     <MessageCircle className="w-5 h-5" />
                     WhatsApp

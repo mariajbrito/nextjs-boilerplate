@@ -4,7 +4,8 @@ import { CheckCircle2, MessageCircle, Phone, MapPin, Sun, Droplets, Wind, Zap, A
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 import {
   generateLocalBusinessSchema,
   generateFAQSchema,
@@ -65,6 +66,8 @@ const FAQS = [
 ];
 
 export default function PortoPage() {
+  const contactos = useContactos();
+
   const localBusiness = generateLocalBusinessSchema('pt');
   const localBusinessPorto = {
     ...localBusiness,
@@ -126,7 +129,7 @@ export default function PortoPage() {
                   Servimos o Porto, Vila Nova de Gaia e todo o Norte de Portugal, incluindo Braga, Guimarães, Aveiro e Coimbra. Trabalhamos com habitação privada, centros históricos UNESCO, condomínios e estabelecimentos comerciais.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <a href={WA} target="_blank" rel="noopener noreferrer"
+                  <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                     <MessageCircle className="w-5 h-5" aria-hidden="true" />
                     WhatsApp
@@ -218,7 +221,7 @@ export default function PortoPage() {
               Visita técnica gratuita em Porto, Gaia, Braga, Guimarães, Aveiro e Coimbra. Sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href={WA} target="_blank" rel="noopener noreferrer"
+              <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                 <MessageCircle className="w-5 h-5" aria-hidden="true" />
                 WhatsApp

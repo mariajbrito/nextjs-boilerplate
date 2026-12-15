@@ -4,7 +4,8 @@ import { ArrowRight, MessageCircle, Phone, AlertTriangle, CheckCircle2, HelpCirc
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 import {
   generateFAQSchema,
   generateServiceSchema,
@@ -42,6 +43,8 @@ export default function ProblemPage({
   ctaTitle = 'Pedir análise gratuita',
   ctaText = 'Visita técnica gratuita ao seu imóvel, sem compromisso. Resposta entre 24 e 72 horas.',
 }) {
+  const contactos = useContactos();
+
   const canonical = `/${slug}`;
 
   const schemas = [
@@ -285,7 +288,7 @@ export default function ProblemPage({
                 <p className="text-orange-100 text-sm mb-5 leading-relaxed">{ctaText}</p>
                 <div className="flex flex-col gap-3">
                   <a
-                    href={WA}
+                    href={contactos.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-4 py-3 bg-white text-green-700 rounded-xl font-bold hover:bg-orange-50 transition-colors"

@@ -8,7 +8,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import { generateFAQSchema } from '@/utils/schemaMarkup';
-import { WA_URL as WA } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 
 /* ─── Categories ─── */
 const CATEGORIES = [
@@ -273,6 +273,8 @@ function FAQItem({ item, globalIndex, isOpen, onToggle }) {
 
 /* ─── Page ─── */
 export default function FAQPage() {
+  const contactos = useContactos();
+
   const [activeCat, setActiveCat] = useState('all');
   const [search, setSearch] = useState('');
   const [openItems, setOpenItems] = useState({});
@@ -471,7 +473,7 @@ export default function FAQPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href={WA}
+                href={contactos.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

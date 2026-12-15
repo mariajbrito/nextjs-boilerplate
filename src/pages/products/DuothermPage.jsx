@@ -5,10 +5,12 @@ import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
 
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 export default function DuothermPage() {
+  const contactos = useContactos();
+
   const benefits = [
     'Sem emissão de CO₂ 100% ecológico',
     'Sem manutenção apenas ligar/desligar',
@@ -161,7 +163,7 @@ export default function DuothermPage() {
               <div className="bg-gray-900 rounded-3xl p-6 text-white">
                 <h3 className="font-extrabold text-xl mb-2">Pedir Informação</h3>
                 <p className="text-gray-400 text-sm mb-5">Calculamos a potência ideal para o seu espaço.</p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />WhatsApp
                 </a>

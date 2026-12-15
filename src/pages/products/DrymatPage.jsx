@@ -4,10 +4,12 @@ import { CheckCircle2, MessageCircle, Droplets, AlertTriangle } from 'lucide-rea
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 export default function DrymatPage() {
+  const contactos = useContactos();
+
   const symptoms = ['Manchas escuras nas paredes', 'Cheiro a bolor', 'Salitre e eflorescências', 'Tinta a descascar', 'Paredes frias e húmidas', 'Problemas respiratórios'];
   const how = [
     { step: '1', title: 'Instalação', text: 'O aparelho é colocado estrategicamente numa das paredes com humidade ascendente. Sem obras, sem demolições.' },
@@ -115,7 +117,7 @@ export default function DrymatPage() {
                   <div>✓ Sem obras invasivas</div>
                   <div>✓ Elegível apoios PT2030</div>
                 </div>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />WhatsApp
                 </a>

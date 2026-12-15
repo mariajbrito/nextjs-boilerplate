@@ -4,12 +4,14 @@ import { MessageCircle, CheckCircle2, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA } from '@/config/company';
 import { generateOrganizationSchema } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const BRANDS = ['SOLAMAGIC', 'COMFORTSUN', 'DUOTHERM', 'CLIMATECOATING', 'DRYMAT', 'HERKELL', 'CLAGE'];
 
 export default function AboutPage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -48,7 +50,7 @@ export default function AboutPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-3">
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                   <MessageCircle className="w-5 h-5" />
                   Falar com o Eduardo

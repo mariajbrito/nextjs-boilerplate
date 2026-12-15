@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, MessageCircle, Phone, Sun, Droplets, Wind, Thermometer, Zap, Flame, Snowflake } from 'lucide-react';
 import { motion, useInView, useMotionValue, useSpring } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generateLocalBusinessSchema, generateOrganizationSchema, generateFAQSchema } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 /* ── Animated SVG Hero (interactive) ──────────────────────────────── */
 function HeroGraphic() {
@@ -374,6 +375,8 @@ const HOMEPAGE_FAQS = [
 
 /* ── Component ─────────────────────────────────────────────────────── */
 export default function HomePage() {
+  const contactos = useContactos();
+
   return (
     <div style={{ background: '#0F0F11', color: '#EDE8E0' }}>
       <style>{`
@@ -434,7 +437,7 @@ export default function HomePage() {
                 Conforto térmico premium para casas e empresas. Aquecimento interior e exterior, eliminação de humidade nas paredes, melhoramento térmico e arrefecimento natural. Tecnologia europeia, sem obras.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3 mb-10">
-                <a href={WA} target="_blank" rel="noopener noreferrer" className="pjs" aria-label="Contactar via WhatsApp"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer" className="pjs" aria-label="Contactar via WhatsApp"
                   style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#16A34A', color: '#fff', padding: '14px 24px', borderRadius: '12px', fontWeight: 700, fontSize: '15px', textDecoration: 'none', boxShadow: '0 0 28px rgba(22,163,74,0.3)' }}>
                   <MessageCircle style={{ width: '18px', height: '18px' }} aria-hidden="true" />WhatsApp
                 </a>
@@ -679,7 +682,7 @@ export default function HomePage() {
               Análise gratuita, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href={WA} target="_blank" rel="noopener noreferrer" className="pjs" aria-label="Contactar via WhatsApp"
+              <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer" className="pjs" aria-label="Contactar via WhatsApp"
                 style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '8px', background: '#fff', color: '#14532D', padding: '15px 28px', borderRadius: '14px', fontWeight: 800, fontSize: '16px', textDecoration: 'none', boxShadow: '0 8px 32px rgba(0,0,0,0.2)' }}>
                 <MessageCircle style={{ width: '19px', height: '19px' }} aria-hidden="true" />
                 WhatsApp

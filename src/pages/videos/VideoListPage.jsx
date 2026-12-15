@@ -4,8 +4,9 @@ import { CalendarDays, MessageCircle, Play } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generateVideosCollectionSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 import {
   VIDEOS_BASE, formatDate, videoCover, videoPath, videosByDate,
 } from '@/content/videos/videos';
@@ -17,6 +18,8 @@ import {
  * aqui sem ser preciso tocar nesta pagina.
  */
 export default function VideoListPage() {
+  const contactos = useContactos();
+
   const videos = videosByDate();
   const primeiro = videos[0];
   const canonical = VIDEOS_BASE;
@@ -153,7 +156,7 @@ export default function VideoListPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href={WA}
+                href={contactos.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

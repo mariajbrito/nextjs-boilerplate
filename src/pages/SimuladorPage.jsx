@@ -23,8 +23,9 @@ import {
   formatarNumero,
   formatarPercentagem,
 } from '@/lib/simulador';
-import { WA_URL, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generatePtBreadcrumb, generateFAQSchema } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 // A ferramenta em si nao da texto para o Google indexar, e a secao de resultados
 // so existe depois de a pessoa interagir. Este bloco de conteudo esta sempre
@@ -63,6 +64,8 @@ const classeCampo =
   'w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-sm text-gray-900 placeholder:text-gray-400 focus:border-orange-400 focus:ring-2 focus:ring-orange-100 outline-none transition-all';
 
 export default function SimuladorPage() {
+  const contactos = useContactos();
+
   const [passo, setPasso] = useState(1);
   const [zonaId, setZonaId] = useState('exterior');
   const [area, setArea] = useState(String(CONFIG.areaInicial));
@@ -704,7 +707,7 @@ export default function SimuladorPage() {
                 </p>
                 <div className="grid sm:grid-cols-2 gap-3">
                   <a
-                    href={WA_URL}
+                    href={contactos.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2 py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

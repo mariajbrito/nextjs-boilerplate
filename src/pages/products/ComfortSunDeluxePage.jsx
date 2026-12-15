@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ComfortSunLineNav from '@/components/ComfortSunLineNav';
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 const MODELS = [
   {
@@ -56,6 +56,8 @@ const APP_FEATURES = [
 ];
 
 export default function ComfortSunDeluxePage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -187,7 +189,7 @@ export default function ComfortSunDeluxePage() {
                   Indique o espaço e o uso pretendido, recomendamos o modelo certo.
                 </p>
                 <a
-                  href={WA}
+                  href={contactos.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3"

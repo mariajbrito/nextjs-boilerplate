@@ -5,10 +5,10 @@ import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
 import ConviteVideo from '@/components/videos/ConviteVideo';
 
-import { WA_URL as WA } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import { SIMULADOR_CONFIG } from '@/config/simulador';
 import { calcularZona, formatarEuros, formatarNumero, formatarPercentagem } from '@/lib/simulador';
+import { useContactos } from '@/config/contactos';
 
 /* Fichas tecnicas em PDF, servidas de public/fichas-tecnicas/. Para publicar
    outra ficha basta juntar uma entrada a esta lista. O tamanho vai escrito no
@@ -44,6 +44,8 @@ function exemploExterior() {
 }
 
 export default function ClimateCoatingPage() {
+  const contactos = useContactos();
+
   const exemplo = exemploExterior();
   const products = [
     { name: 'ThermoVital / ThermoPlus', zone: 'Interior', desc: 'Regula a humidade do ar (≈55%), funciona como esponja. Ideal para todas as paredes e tetos interiores.' },
@@ -287,7 +289,7 @@ export default function ClimateCoatingPage() {
               <div className="bg-gray-900 rounded-3xl p-6 text-white">
                 <h3 className="font-extrabold text-xl mb-2">Pedir Informação</h3>
                 <p className="text-gray-400 text-sm mb-5">Indicamos o produto certo para interior, exterior ou cobertura.</p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />WhatsApp
                 </a>

@@ -6,9 +6,11 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import SEOHead from '@/components/SEOHead';
 import { useCanonical } from '@/hooks/useCanonical';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 
 const SolutionsHubPage = () => {
+  const contactos = useContactos();
+
   const { language = 'pt', t = {} } = useLanguage() || {};
   const { canonical, alternates } = useCanonical();
 
@@ -108,7 +110,7 @@ const SolutionsHubPage = () => {
                 : 'We offer a free, no-obligation analysis of your space. Get in touch.'}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6">
-              <a href={WA} target="_blank" rel="noopener noreferrer"
+              <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors">
                 <MessageCircle className="w-5 h-5" aria-hidden="true" />
                 WhatsApp

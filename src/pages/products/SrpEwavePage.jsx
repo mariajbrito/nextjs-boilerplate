@@ -7,8 +7,9 @@ import {
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
 import { generatePtBreadcrumb } from '@/utils/schemaMarkup';
+import { useContactos } from '@/config/contactos';
 
 /* Dados confirmados na documentacao do fabricante (Superior Radiant Products,
    brochura dos modelos eWAVE de onda media). As medidas originais estao
@@ -87,6 +88,8 @@ const NovidadeBadge = ({ dark = false }) => (
 );
 
 export default function SrpEwavePage() {
+  const contactos = useContactos();
+
   return (
     <>
       <SEOHead
@@ -154,7 +157,7 @@ export default function SrpEwavePage() {
 
                 <div className="flex flex-col sm:flex-row gap-3 mt-8">
                   <a
-                    href={WA}
+                    href={contactos.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"
@@ -346,7 +349,7 @@ export default function SrpEwavePage() {
                   potência, o número de aparelhos e a melhor posição de instalação.
                 </p>
                 <a
-                  href={WA}
+                  href={contactos.whatsapp}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3"
@@ -414,7 +417,7 @@ export default function SrpEwavePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href={WA}
+                href={contactos.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors"

@@ -8,9 +8,12 @@ import { useCanonical } from '@/hooks/useCanonical';
 import PaginaIrma from '@/components/PaginaIrma';
 import Breadcrumb from '@/components/Breadcrumb';
 import { generateFAQSchema, generateServiceSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
-import { WA_URL as WA, COMPANY } from '@/config/company';
+import { COMPANY } from '@/config/company';
+import { useContactos } from '@/config/contactos';
 
 const ArrefecimentoNaturalPage = () => {
+  const contactos = useContactos();
+
   const { language = 'pt', t = {} } = useLanguage() || {};
   const { canonical, alternates } = useCanonical();
   const isPt = language === 'pt';
@@ -377,7 +380,7 @@ const ArrefecimentoNaturalPage = () => {
                     ? 'Analisamos o seu espaço e recomendamos a solução de arrefecimento ideal, sem compromisso.'
                     : 'We analyze your space and recommend the ideal cooling solution, with no obligation.'}
                 </p>
-                <a href={WA} target="_blank" rel="noopener noreferrer"
+                <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full px-5 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold text-sm transition-colors mb-3">
                   WhatsApp
                 </a>
