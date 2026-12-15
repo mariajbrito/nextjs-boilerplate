@@ -182,6 +182,26 @@ export default function ClimateCoatingPage() {
                 </div>
               </div>
 
+              {/* Esquema do fabricante, mostrado por inteiro. O object-contain e o
+                  h-auto garantem que nada e cortado, seja qual for a largura da
+                  coluna. O width e o height sao os do ficheiro, para reservar o
+                  espaco e evitar saltos no carregamento. */}
+              <figure>
+                <div className="rounded-xl overflow-hidden border border-gray-200 bg-white">
+                  <img
+                    src="/climatecoating-thermoactive-esquema-v2.webp"
+                    width={1600}
+                    height={1143}
+                    alt="Esquema do fabricante que compara um telhado com revestimento ThermoActive e um telhado convencional, quanto à reflexão do calor do sol e à temperatura no interior"
+                    className="w-full h-auto object-contain"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption className="text-gray-600 text-sm mt-2">
+                  Esquema ilustrativo do fabricante.
+                </figcaption>
+              </figure>
+
               {/* Fichas tecnicas em PDF. Os dados estao em FICHAS_TECNICAS, no
                   topo do ficheiro, para acrescentar fichas sem mexer no JSX. */}
               <div>
