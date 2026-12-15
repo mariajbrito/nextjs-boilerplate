@@ -10,7 +10,7 @@ export default function ReduzirCustosAquecimentoPage() {
       metaDescription="Como ter aquecimento económico em casa: infravermelhos de baixo consumo, melhoramento térmico ClimateCoating e integração com painéis solares. Até 60% menos na fatura."
       heroImage="/reduzircustos.png"
       heroImageAlt="Familia confortável com aquecimento eficiente e baixo consumo"
-      introParagraph="Aquecer a casa não tem de ser sinónimo de contas de eletricidade dolorosas. Combinando equipamentos eficientes, isolamento adequado e bons hábitos, é possível baixar a fatura de aquecimento em 40 a 60% sem perder conforto."
+      introParagraph="Aquecer a casa não tem de ser sinónimo de contas de eletricidade dolorosas. Combinando equipamentos eficientes, melhoramento térmico e bons hábitos, é possível baixar a fatura de aquecimento em 40 a 60% sem perder conforto."
       searchKeywords={[
         'reduzir custos aquecimento',
         'aquecimento económico',
@@ -18,15 +18,15 @@ export default function ReduzirCustosAquecimentoPage() {
         'aquecimento eficiente',
         'poupar energia em casa',
       ]}
-      problem="A fatura de eletricidade em Portugal é uma das mais altas da Europa, sobretudo durante os meses de inverno. Famílias com aquecedores eléctricos convencionais, termoacumuladores antigos e casas mal isoladas chegam a pagar valores superiores a 200 euros por mês entre Dezembro e Fevereiro. A maior parte do problema não está no consumo do equipamento mas na ineficiência do conjunto: equipamento desadequado + isolamento fraco + hábitos pouco optimizados."
+      problem="A fatura de eletricidade em Portugal é uma das mais altas da Europa, sobretudo durante os meses de inverno. Famílias com aquecedores eléctricos convencionais, termoacumuladores antigos e casas com muita perda de calor chegam a pagar valores superiores a 200 euros por mês entre Dezembro e Fevereiro. A maior parte do problema não está no consumo do equipamento mas na ineficiência do conjunto: equipamento desadequado + muita perda de calor + hábitos pouco optimizados."
       causes={[
         {
           title: 'Equipamentos de baixa eficiência',
           text: 'Aquecedores a óleo, termoventiladores e radiadores convencionais transformam praticamente toda a eletricidade em calor que se escapa rapidamente. Não há optimização do ponto onde o calor é gerado.',
         },
         {
-          title: 'Falta de isolamento térmico',
-          text: 'Paredes, telhados e janelas sem isolamento adequado permitem perdas de calor entre 30 e 50%. Por cada kWh gerado, metade pode escapar pela envolvente do edifício em poucas horas.',
+          title: 'Perda de calor pela envolvente',
+          text: 'Paredes, telhados e janelas sem tratamento térmico permitem perdas de calor entre 30 e 50%. Por cada kWh gerado, metade pode escapar pela envolvente do edifício em poucas horas.',
         },
         {
           title: 'Humidade nas paredes',
@@ -61,13 +61,13 @@ export default function ReduzirCustosAquecimentoPage() {
         { title: 'Acompanhamento e medições', text: 'Após instalação, ajudamos a configurar termóstatos, programar horários e medir a poupança real ao longo das primeiras estações.' },
       ]}
       faqs={[
-        { question: 'Qual é o aquecimento mais económico para uma casa em Portugal?', answer: 'Em casas com bom isolamento, o aquecimento por infravermelhos combinado com painéis fotovoltaicos é geralmente a solução mais económica em uso. Em casas frias, tratar primeiro o melhoramento térmico (ClimateCoating) e a humidade (Drymat) gera maior poupança do que mudar de equipamento.' },
-        { question: 'Os painéis infravermelhos consomem menos do que aquecedores convencionais?', answer: 'Sim. Como aquecem por radiação directa, transferem mais energia útil para as pessoas e objectos, e menos para aquecer o ar (que escapa). Em divisões com isolamento razoável, o consumo eficaz é entre 30 e 50% inferior ao de aquecedores tradicionais.' },
+        { question: 'Qual é o aquecimento mais económico para uma casa em Portugal?', answer: 'Em casas com pouca perda de calor, o aquecimento por infravermelhos combinado com painéis fotovoltaicos é geralmente a solução mais económica em uso. Em casas frias, tratar primeiro o melhoramento térmico (ClimateCoating) e a humidade (Drymat) gera maior poupança do que mudar de equipamento.' },
+        { question: 'Os painéis infravermelhos consomem menos do que aquecedores convencionais?', answer: 'Sim. Como aquecem por radiação directa, transferem mais energia útil para as pessoas e objectos, e menos para aquecer o ar (que escapa). Em divisões com pouca perda de calor, o consumo eficaz é entre 30 e 50% inferior ao de aquecedores tradicionais.' },
         { question: 'Vale a pena substituir o esquentador a gás?', answer: 'Em muitos casos sim. Os esquentadores eléctricos Clage instantâneos eliminam o consumo de gás, são mais compactos e funcionam só quando há procura de água quente. Quando combinados com painéis fotovoltaicos, o custo operativo da água quente baixa drasticamente.' },
         { question: 'Quanto tempo demora o retorno do investimento?', answer: 'Tipicamente entre 4 e 8 anos, dependendo do ponto de partida. Casas com humidade severa ou com aquecimento a óleo recuperam o investimento mais depressa, porque a poupança é maior. Em todos os casos, o conforto melhora a partir do primeiro inverno.' },
         { question: 'Existem apoios para eficiência energética?', answer: 'Sim, regularmente existem programas como o Fundo Ambiental, vales de eficiência, IFRRU ou apoios da Comissão Europeia (NextGenerationEU). Mantemos atenção aos programas activos no momento da intervenção e informamos os clientes.' },
         { question: 'É possível fazer tudo de uma vez ou só faseado?', answer: 'Recomendamos faseado quando o orçamento o exige, porque cada etapa gera poupança imediata. A sequência ideal é: tratar humidade, depois melhorar o comportamento térmico (ClimateCoating), depois substituir equipamento de aquecimento, e por fim integrar painéis solares.' },
-        { question: 'Compatível com bombas de calor?', answer: 'Sim. As soluções complementam-se. A bomba de calor é eficiente em casas bem isoladas. O ClimateCoating melhora o conforto térmico, o Drymat elimina humidade e o aquecimento por infravermelhos pode reforçar divisões mais frias.' },
+        { question: 'Compatível com bombas de calor?', answer: 'Sim. As soluções complementam-se. A bomba de calor é eficiente em casas com pouca perda de calor. O ClimateCoating melhora o conforto térmico, o Drymat elimina humidade e o aquecimento por infravermelhos pode reforçar divisões mais frias.' },
         { question: 'Atendem todo o país?', answer: 'Sim. Sediados no Algarve, com cobertura nacional. Visitas técnicas gratuitas em Lisboa, Porto, Coimbra, Setúbal, Braga, Açores e Madeira. Resposta entre 24 e 72 horas.' },
       ]}
       relatedProducts={[
