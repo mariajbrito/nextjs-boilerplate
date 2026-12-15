@@ -26,6 +26,10 @@ const NAV = [
       { label: 'Aquecer Esplanadas e Terraços', path: '/solutions/outdoor-comfort' },
       { label: 'Eliminar Humidade nas Paredes', path: '/solutions/eliminate-moisture' },
       { label: 'Arrefecimento Natural', path: '/solutions/natural-cooling' },
+      // Rotulada pelo title da pagina, "Eficiencia Energetica em Edificios", e nao
+      // por "Reduzir Custos de Aquecimento": esse rotulo ja esta acima, na pagina
+      // de problema, e duas entradas iguais para URLs diferentes confundiam.
+      { label: 'Eficiência Energética em Edifícios', path: '/solutions/reduce-heating-costs' },
       { label: 'Soluções para Empresas', path: '/solutions/sustainable-business' },
     ]
   },

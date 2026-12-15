@@ -14,6 +14,12 @@ const SolutionsHubPage = () => {
   const { language = 'pt', t = {} } = useLanguage() || {};
   const { canonical, alternates } = useCanonical();
 
+  // As ligacoes desta lista tinham o prefixo /solutions fixo, tambem na versao
+  // inglesa: quem entrava em /en/solutions e clicava numa solucao caia na pagina
+  // portuguesa, e as cinco paginas /en/solutions/... ficavam sem uma unica
+  // ligacao em todo o site. Agora o prefixo acompanha a lingua.
+  const baseSolucoes = language === 'pt' ? '/solutions' : '/en/solutions';
+
   const title = language === 'pt' ? 'Soluções de Conforto Térmico e Anti-Humidade' : 'Thermal Comfort and Anti-Moisture Solutions';
   const metaTitle = language === 'pt'
     ? 'Soluções de Conforto Térmico para Empresas | Evoluimos'
@@ -85,7 +91,7 @@ const SolutionsHubPage = () => {
                     <Icon className="w-8 h-8 text-orange-600 mb-4" aria-hidden="true" />
                     <h2 className="text-xl font-bold text-gray-900 mb-2">{sol.name}</h2>
                     <p className="text-gray-600 mb-6">{sol.desc}</p>
-                    <Link to={`/solutions/${sol.id}`} className="inline-flex items-center text-orange-600 font-semibold hover:text-orange-700 transition-colors">
+                    <Link to={`${baseSolucoes}/${sol.id}`} className="inline-flex items-center text-orange-600 font-semibold hover:text-orange-700 transition-colors">
                       {language === 'pt' ? 'Ver Solução' : 'View Solution'} <ArrowRight className="ml-2 w-5 h-5" aria-hidden="true" />
                     </Link>
                   </div>
