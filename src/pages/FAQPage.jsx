@@ -109,7 +109,7 @@ const FAQS = [
   {
     cat: 'moisture',
     q: 'O ClimateCoating substitui um cápoto?',
-    a: 'Não. É um revestimento cerâmico que melhora o conforto térmico e regula a humidade, sem as obras de um cápoto. Em fachadas que não podem receber ETICS, é uma alternativa para melhorar o ambiente interior.',
+    a: 'Não. É um revestimento cerâmico que melhora o conforto térmico e regula a humidade, sem as obras de um cápoto. Em fachadas que não podem receber ETICS, é uma forma de melhorar o ambiente interior.',
   },
   {
     cat: 'moisture',
