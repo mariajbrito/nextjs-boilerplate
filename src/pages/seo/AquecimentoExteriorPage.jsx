@@ -9,7 +9,12 @@ export default function AquecimentoExteriorPage() {
       metaTitle="Aquecedor de Esplanada e Terraço | Infravermelhos Sem Gás"
       metaDescription="Aquecedores de esplanada por infravermelhos, sem gás e sem bilhas. Calor imediato mesmo com vento, 92% de eficiência. Solamagic e ComfortSun para restaurantes, hotéis e varandas."
       heroImage="/Solamagic/aquecedorexterior.png"
-      heroImageAlt="Aquecedor infravermelho exterior numa esplanada"
+      heroImageAlt="Varanda ao anoitecer com dois cadeirões de vime, um vaso com gramíneas e um aquecedor de parede aceso por cima, com dois cones de luz na parede"
+      /* O aquecedor esta a 20-28% da altura da imagem. Centrada, a faixa de
+         440 px deixava-o de fora a partir dos 1400 px de largura: via-se a
+         parede e os cones de luz, nao o aparelho. A 25% fica inteiro desde o
+         telemovel ate aos 2560 px. */
+      heroImagePosition="50% 25%"
       introParagraph="No inverno, a esplanada pode ser a divisão mais rentável do restaurante, do bar ou do hotel. Com o aquecedor de esplanada certo, mantém os clientes confortáveis com qualquer tempo e prolonga a estação alta o ano todo."
       searchKeywords={[
         'aquecedor de esplanada',

@@ -26,6 +26,14 @@ export default function ProblemPage({
   metaDescription,
   heroImage,
   heroImageAlt,
+  /* Enquadramento do hero dentro da faixa. O object-cover corta o que sobra
+     e, sem object-position, o browser centra: numa faixa de 440 px com um
+     ecra largo so se ve a tira do meio da imagem.
+
+     Sem esta prop nao se escreve object-position nenhum, e o browser faz o
+     seu 50% 50%. Fica assim, e nao com '50% 50%' por omissao, para o HTML
+     das paginas que nao a passam nao mudar um unico byte. */
+  heroImagePosition,
   introParagraph,
   searchKeywords = [],
   problem,
@@ -93,6 +101,7 @@ export default function ProblemPage({
             src={heroImage}
             alt={heroImageAlt || pageTitle}
             className="w-full h-full object-cover"
+            style={heroImagePosition ? { objectPosition: heroImagePosition } : undefined}
             loading="eager"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/55 to-black/80" />
