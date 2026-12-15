@@ -275,7 +275,7 @@ const ArrefecimentoNaturalPage = () => {
                       num: 1,
                       title: isPt ? 'Análise do Espaço' : 'Space Analysis',
                       desc: isPt
-                        ? 'Medimos área, volume, ventilação, isolamento e clima local para determinar necessidades de arrefecimento.'
+                        ? 'Medimos área, volume, ventilação, comportamento térmico e clima local para determinar necessidades de arrefecimento.'
                         : 'We measure area, volume, ventilation, insulation and local climate to determine cooling needs.',
                     },
                     {
