@@ -181,13 +181,33 @@ const DesktopDrop = ({ item, id }) => {
         animacao de saida, porque display:none nao anima: a lista desaparece de
         um golpe. A de entrada e a classe menu-surge, do index.css.
       */}
+      {/*
+        A caixa de fora so serve de ponte para o rato. O painel ficava 8 px
+        abaixo do botao por marginTop, e essa margem nao pertence a caixa que
+        tem o onMouseLeave: quem descia do botao para a lista passava por 8 px
+        onde nao estava em cima de nada do menu, o mouseleave disparava e a
+        lista fechava-se antes de a pessoa la chegar.
+
+        Trocando a margem por enchimento numa caixa que envolve a lista, esses
+        8 px passam a ser area do menu e o rato atravessa-os sem o fechar. O
+        enchimento e transparente, por isso o aspeto fica igual: a lista
+        continua a comecar 8 px abaixo do botao.
+
+        Isto sempre esteve errado, mas nao se via: a versao anterior animava a
+        saida durante 0,15 s, e nesse tempo a lista continuava montada e
+        sensivel ao rato, o que dava folga para atravessar a frincha. Com
+        display:none a lista desaparece de um golpe e a frincha passou a
+        apanhar toda a gente.
+      */}
       <div
         ref={painelRef}
         id={painelId}
         aria-labelledby={botaoId}
         className={open ? 'menu-surge' : 'hidden'}
-        style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>
-        {item.children.map((c, i) => <DropItem key={i} item={c} onClose={() => setOpen(false)} />)}
+        style={{ position: 'absolute', top: '100%', left: 0, paddingTop: '8px', zIndex: 100 }}>
+        <div style={{ width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>
+          {item.children.map((c, i) => <DropItem key={i} item={c} onClose={() => setOpen(false)} />)}
+        </div>
       </div>
     </div>
   );
