@@ -10,7 +10,7 @@ export default function IsolamentoTermicoPage() {
       metaDescription="Melhoramento térmico aplicado como tinta. ClimateCoating reduz perdas de calor no inverno, calor no verão e humidade do ar. Sem ETICS, sem cápotos, sem obras."
       heroImage="/ClimateCoating/baldestinta.webp"
       heroImageAlt="Aplicação de ClimateCoating como tinta de melhoramento térmico"
-      introParagraph="O isolamento térmico tradicional, ETICS ou cápoto, exige andaimes, semanas de obras e custos elevados. Existe agora uma alternativa: o ClimateCoating é um revestimento cerâmico aplicado como tinta, em qualquer parede ou fachada."
+      introParagraph="O isolamento térmico tradicional, ETICS ou cápoto, exige andaimes, semanas de obras e custos elevados. O ClimateCoating é outra coisa: um revestimento cerâmico aplicado como tinta, em qualquer parede ou fachada, que contribui para o conforto térmico sem obras."
       searchKeywords={[
         'conforto térmico',
         'como melhorar o conforto da casa',
@@ -61,7 +61,7 @@ export default function IsolamentoTermicoPage() {
         { title: 'Acabamento e validação', text: 'Demão final, validação visual e térmica. Apoio técnico contínuo durante a garantia.' },
       ]}
       faqs={[
-        { question: 'O ClimateCoating é mesmo equivalente a um cápoto tradicional?', answer: 'Tem um princípio físico diferente. O cápoto adiciona uma camada espessa de material isolante (poliestireno, lã mineral) que reduz a condução térmica. O ClimateCoating atua principalmente por reflexão de radiação infravermelha e por regulação da humidade do ar. Em conjunto com tratamento da humidade, o desempenho real em conforto e em consumo é comparável, com a vantagem de não alterar a fachada.' },
+        { question: 'O ClimateCoating substitui um cápoto?', answer: 'Não. Um cápoto acrescenta uma camada espessa de material isolante, e é isso que lhe dá resistência térmica; o ClimateCoating não tem essa camada. É um revestimento de melhoramento térmico, aplicado como tinta, que contribui para o conforto térmico e para a melhoria do ambiente interior. São coisas diferentes e resolvem problemas diferentes.' },
         { question: 'Que poupança energética posso esperar?', answer: 'Tipicamente entre 20 e 35% nas faturas de aquecimento e arrefecimento, dependendo do estado inicial do edifício, da exposição solar e do clima. Em edifícios muito mal isolados as poupanças podem ser superiores.' },
         { question: 'É possível aplicar só em algumas paredes?', answer: 'Sim. Recomendamos priorizar paredes mais frias (orientadas a norte), paredes mais quentes (orientadas a oeste no verão) e tectos sob cobertura. A aplicação faseada é prática comum em apartamentos e moradias com orçamentos repartidos.' },
         { question: 'Funciona em paredes com humidade?', answer: 'Antes de aplicar ClimateCoating é fundamental eliminar a humidade ascendente. O nosso processo recomenda Drymat primeiro (2 a 6 meses) e ClimateCoating depois. Se a parede tiver apenas condensação, o ClimateCoating sozinho resolve ao regular a humidade do ar para cerca de 55%.' },
