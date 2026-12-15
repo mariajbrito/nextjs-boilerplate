@@ -26,10 +26,10 @@ const ReduceHeatingCostsPage = () => {
     : 'Cut heating bills by 30 to 40% with Duotherm natural stone radiators and ClimateCoating ceramic coating. Return on investment in 3 to 5 years.';
 
   const faqs = isPt ? [
-    { question: 'Quanto posso poupar na fatura de energia?', answer: 'Os nossos clientes registam poupanças de 30 a 40% nos custos de aquecimento, dependendo do isolamento existente e dos hábitos de uso.' },
+    { question: 'Quanto posso poupar na fatura de energia?', answer: 'Os nossos clientes registam poupanças de 30 a 40% nos custos de aquecimento, dependendo do estado térmico do edifício e dos hábitos de uso.' },
     { question: 'Em quanto tempo recupero o investimento?', answer: 'Tipicamente entre 3 a 5 anos, com base nas poupanças mensais em energia. Após esse período, o ganho é total.' },
     { question: 'O Duotherm funciona em todas as divisões?', answer: 'Sim. Existe uma gama ampla de modelos em diferentes tamanhos e acabamentos em pedra natural, adequados a qualquer divisão e estilo de decoração.' },
-    { question: 'O ClimateCoating substitui o isolamento tradicional?', answer: 'Complementa o isolamento existente. A membrana cerâmica reduz as perdas térmicas em paredes e tetos, funcionando em conjunto com outros sistemas.' },
+    { question: 'O ClimateCoating é um revestimento ou uma tinta normal?', answer: 'É um revestimento de melhoramento térmico, aplicado como tinta. Reduz a perda de calor em paredes e tetos e funciona em conjunto com o que o edifício já tem.' },
     { question: 'A Climate Coating é isolamento térmico?', answer: 'Não. A Climate Coating é um revestimento de melhoramento térmico: contribui para o conforto térmico e para a melhoria do ambiente interior, mas não é um material de isolamento nem substitui o isolamento do edifício.' },
     { question: 'Preciso de obras para instalar o Duotherm?', answer: 'Não. Os radiadores Duotherm são plug-and-play ligam à tomada elétrica normal, sem necessidade de instalação de tubagens ou obras.' },
     { question: 'Qual é a diferença entre Duotherm e caldeira tradicional?', answer: 'O Duotherm aquece por irradiação, sem perder energia por tubagens e circulação de água. Isto resulta em 40% mais eficiência e menor desperdício. A caldeira tradicional aquece o ar que se dispersa facilmente.' },
@@ -151,7 +151,7 @@ const ReduceHeatingCostsPage = () => {
                 </h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
                   {isPt
-                    ? 'Com a escalada dos preços da energia na Europa, o aquecimento doméstico e comercial tornou-se um dos maiores encargos fixos. Sistemas ineficientes, paredes sem isolamento e hábitos de uso inadequados podem triplicar os custos reais face ao necessário.'
+                    ? 'Com a escalada dos preços da energia na Europa, o aquecimento doméstico e comercial tornou-se um dos maiores encargos fixos. Sistemas ineficientes, paredes com muita perda de calor e hábitos de uso inadequados podem triplicar os custos reais face ao necessário.'
                     : 'With rising energy prices across Europe, domestic and commercial heating has become one of the biggest fixed costs. Inefficient systems, uninsulated walls and improper usage habits can triple actual costs compared to what is necessary.'}
                 </p>
                 <p className="text-gray-700 leading-relaxed">
@@ -227,7 +227,7 @@ const ReduceHeatingCostsPage = () => {
                       </h3>
                       <p className="text-sm text-gray-600">
                         {isPt
-                          ? 'Aplicar membrana cerâmica em paredes e tetos reduz perdas de 30%. Complementa o isolamento existente. ROI em 4-6 anos.'
+                          ? 'Aplicar membrana cerâmica em paredes e tetos reduz perdas de 30%, em conjunto com o que o edifício já tem. ROI em 4-6 anos.'
                           : 'Applying ceramic membrane to walls and ceilings reduces losses by 30%. Complements existing insulation. ROI in 4-6 years.'}
                       </p>
                     </div>
@@ -322,7 +322,7 @@ const ReduceHeatingCostsPage = () => {
                       num: 1,
                       title: isPt ? 'Diagnóstico Energético Gratuito' : 'Free Energy Audit',
                       desc: isPt
-                        ? 'Analisamos consumo atual, sistemas existentes, isolamento das paredes, janelas e hábitos de uso.'
+                        ? 'Analisamos consumo atual, sistemas existentes, comportamento térmico das paredes, janelas e hábitos de uso.'
                         : 'We analyze current consumption, existing systems, wall insulation, windows and usage habits.',
                     },
                     {
