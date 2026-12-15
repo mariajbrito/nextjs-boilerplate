@@ -88,7 +88,8 @@ export default function LisboaPage() {
         title="Melhoramento Térmico e Humidade em Lisboa | Sem Obras"
         description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico em Lisboa, Cascais, Sintra, Almada e Setúbal. Análise gratuita ao imóvel."
         canonical="/lisboa"
-        image="/ClimateCoating/bannermarketing.png"
+        image="/lisboa-og-v2.webp"
+        imageAlt="Dois homens a sorrir, de pé, num stand de feira, com painéis informativos ao fundo"
         schemas={[
           localBusinessLisboa,
           generateFAQSchema(FAQS),
@@ -151,7 +152,26 @@ export default function LisboaPage() {
                   O self-start e preciso: sem ele a grelha estica a caixa ate a altura da
                   linha, isso fixa-lhe a altura, e uma altura fixa anula o aspect-ratio. */}
               <div className="relative self-start aspect-[4/3] lg:aspect-[4/5]">
-                <img src="/eduardoexp3.webp" alt="Homem de camisa azul-clara sentado numa poltrona cor de laranja, com crachá de evento ao pescoço e um caderno aberto ao colo, a mão no queixo, numa fila de poltronas iguais" className="absolute inset-0 w-full h-full object-cover object-[65%_40%]" loading="eager" />
+                {/* O recorte vertical entra por <source> e nao por uma segunda <img>
+                    escondida com hidden md:block, porque o browser descarrega na mesma
+                    o que esta escondido: assim o telemovel so vai buscar um ficheiro.
+                    O contents tira ao <picture> a caixa de layout, senao o inset-0 da
+                    <img> passava a contar a partir dele, que nao tem altura, em vez da
+                    caixa que tem a proporcao.
+                    Os dois ficheiros ja estao recortados a medida da caixa, 4:3 e 4:5,
+                    por isso o object-cover nao chega a cortar nada e o object-position
+                    deixou de fazer falta. */}
+                <picture className="contents">
+                  <source media="(min-width: 1024px)" srcSet="/lisboa-hero-4x5-v2.webp" />
+                  <img
+                    src="/lisboa-hero-4x3-v2.webp"
+                    width={1200}
+                    height={900}
+                    alt="Dois homens a sorrir, de pé, num stand de feira, com painéis informativos ao fundo"
+                    className="absolute inset-0 w-full h-full object-cover"
+                    loading="eager"
+                  />
+                </picture>
               </div>
             </div>
           </motion.div>
