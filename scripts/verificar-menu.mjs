@@ -1,16 +1,14 @@
 /**
  * Confirma que as ligacoes dos menus do cabecalho chegam ao HTML de cada rota.
  *
- * Porque isto existe: os tres menus com filhos estavam dentro de {open && ...}.
- * No pre-render esse estado e sempre falso, por isso o HTML servido trazia so
- * os botoes e nenhuma das ligacoes. Agora a lista e renderizada sempre e, quando
- * fechada, sai de cena por aria-hidden, inert e tabIndex -1, sem display:none,
- * que impediria a animacao de altura.
+ * Porque isto existe: os tres menus com filhos do computador estavam dentro de
+ * {open && ...}. No pre-render esse estado e sempre falso, por isso o HTML
+ * servido trazia so os botoes e nenhuma das ligacoes. Agora a lista e sempre
+ * renderizada e, fechada, leva a classe hidden, que e display:none.
  *
- * A forma de essa garantia se perder sem ninguem reparar e alguem voltar a por
- * o {open && ...}, ou tirar o inert: o site continuava a funcionar no browser e
- * o HTML voltava a sair vazio, ou as ligacoes escondidas voltavam a apanhar o
- * foco. Este script falha nos dois casos.
+ * A gaveta do telemovel continua montada so quando abre, de proposito: as
+ * ligacoes dela sao as mesmas, e duplica-las so engordava as 53 paginas. Por
+ * isso o {mobileOpen && ...} nao e erro, e o {open && ...} e.
  *
  * Correr depois de "npm run build":
  *   node scripts/verificar-menu.mjs
@@ -80,28 +78,25 @@ for (const [grupo, urls] of Object.entries(MENUS)) {
   }
 }
 
-/* 3. os tres paineis fechados estao fora de cena, em todas as paginas */
+/* 3. os tres paineis do computador estao sempre montados e escondidos */
 const nMenus = Object.keys(MENUS).length;
 for (const p of paginas) {
-  const paineis = [...p.html.matchAll(/<div id="(menu-painel-\d+)"([^>]*)>/g)];
-  if (paineis.length !== nMenus) {
-    erros.push(`${p.rota}: esperava ${nMenus} paineis de menu, encontrei ${paineis.length}`);
-    continue;
-  }
-  for (const [, pid, attrs] of paineis) {
-    if (!attrs.includes('aria-hidden="true"')) erros.push(`${p.rota}: ${pid} sem aria-hidden="true"`);
-    if (!/\binert(=""|\s|$)/.test(attrs)) erros.push(`${p.rota}: ${pid} sem o atributo inert`);
-    if (!attrs.includes('aria-labelledby=')) erros.push(`${p.rota}: ${pid} sem aria-labelledby`);
+  const escondidos = (p.html.match(/class="hidden"/g) || []).length;
+  if (escondidos !== nMenus) {
+    erros.push(`${p.rota}: esperava ${nMenus} paineis com class="hidden", encontrei ${escondidos}`);
   }
   if (p.html.includes('aria-hidden="false"')) erros.push(`${p.rota}: tem aria-hidden="false"`);
 }
 
-/* 4. as ligacoes dos paineis fechados estao fora da ordem de tabulacao */
-const totalLinksMenu = Object.values(MENUS).reduce((a, u) => a + u.length, 0);
-const amostra = paginas.find((p) => p.rota === '/lisboa') ?? paginas[0];
-const comTab = (amostra.html.match(/tabindex="-1"/g) || []).length;
-if (comTab < totalLinksMenu) {
-  erros.push(`${amostra.rota}: esperava pelo menos ${totalLinksMenu} ligacoes com tabindex="-1", encontrei ${comTab}`);
+/* 4. ninguem voltou a por o painel do computador dentro de {open && ...}.
+      O {mobileOpen && ...} da gaveta e de proposito e nao conta. */
+/* O padrao exige o parentese de abertura do JSX, "{open && (", para nao
+   apanhar o "{open && ...}" que os comentarios deste ficheiro citam. */
+if (/\{\s*open\s*&&\s*\(/.test(header)) {
+  erros.push('Header.jsx: o painel do computador voltou a {open && ...}, e sai do HTML pre-renderizado');
+}
+if (!header.includes("className={open ? 'menu-surge' : 'hidden'}")) {
+  erros.push('Header.jsx: o painel do computador deixou de usar className hidden quando fechado');
 }
 
 /* 5. as cinco paginas inglesas deixaram de ser orfas */
@@ -123,8 +118,8 @@ console.log(`URLs distintos nos menus:      ${urlsMenu.length}`);
 for (const [g, urls] of Object.entries(MENUS)) {
   console.log(`  ${g}: ${new Set(urls).size} URLs distintos, ${urls.length} entradas`);
 }
-console.log(`paineis por pagina:            ${nMenus}, todos com aria-hidden="true" e inert`);
-console.log(`ligacoes com tabindex="-1" em ${amostra.rota}: ${comTab}`);
+console.log(`paineis por pagina:            ${nMenus}, todos com class="hidden" quando fechados`);
+console.log(`gaveta do telemovel:           montada so quando abre ({mobileOpen && ...})`);
 console.log(`aria-hidden="false":           ${paginas.some((p) => p.html.includes('aria-hidden="false"')) ? 'PRESENTE' : 'nenhum'}`);
 console.log(`ligacoes internas para URLs do menu: ${somaRecebidas}`);
 console.log('\nligacoes recebidas pelas paginas inglesas:');
