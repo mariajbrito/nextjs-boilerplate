@@ -1,6 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, MessageCircle } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { PRODUCT_MENU } from '@/config/productMenu';
 import { useContactos } from '@/config/contactos';
 
@@ -69,7 +70,11 @@ const isNavActive = (item, pathname) =>
  * vez de como divisoes de um submenu. Na gaveta ficam mais pequenos e cinzentos:
  * quem separa os grupos ali e o painel que os envolve, nao a cor do texto.
  */
-const DropItem = ({ item, onClose, compact = false }) => {
+/* focavel e false enquanto a lista do computador esta fechada: a ligacao fica no
+   HTML mas fora da ordem de tabulacao, mesmo que o browser ignore o inert do
+   painel. Na gaveta do telemovel nao se aplica, porque ali a lista so e montada
+   quando abre, e por isso o valor por defeito e true. */
+const DropItem = ({ item, onClose, compact = false, focavel = true }) => {
   const location = useLocation();
   if (item.group) return (
     <div style={{ padding: compact ? '12px 12px 6px' : '10px 14px 4px', fontSize: compact ? '10px' : '11px', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: compact ? '#6A6460' : '#B84500', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
@@ -78,7 +83,7 @@ const DropItem = ({ item, onClose, compact = false }) => {
   );
   const active = location.pathname === item.path;
   return (
-    <Link to={item.path} onClick={onClose}
+    <Link to={item.path} onClick={onClose} tabIndex={focavel ? undefined : -1}
       style={{
         display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         padding: '10px 14px', margin: '1px 6px', borderRadius: '8px',
@@ -96,52 +101,107 @@ const DropItem = ({ item, onClose, compact = false }) => {
   );
 };
 
-const DesktopDrop = ({ item }) => {
+/**
+ * Um dos menus do cabecalho com lista por baixo.
+ *
+ * A lista existe sempre no DOM, para entrar no HTML pre-renderizado: dentro de
+ * {open && ...} nenhuma ligacao de Produtos, Solucoes ou Regioes chegava ao HTML
+ * servido, e o Google nao via o menu. Fechada, continua la mas sai de cena por
+ * tres vias ao mesmo tempo: aria-hidden tira-a aos leitores de ecra, inert tira-a
+ * ao foco e ao rato, e o tabIndex -1 em cada ligacao e a rede de seguranca para
+ * um browser que ignore o inert. Nao se usa display:none porque impediria a
+ * animacao de altura.
+ */
+const DesktopDrop = ({ item, id }) => {
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
+  const botaoRef = useRef(null);
+  const painelRef = useRef(null);
+  const painelId = `menu-painel-${id}`;
+  const botaoId = `menu-botao-${id}`;
   const active = item.children?.some(c => c.path && location.pathname === c.path) || (item.path && location.pathname === item.path);
+
+  /** Leva o foco a primeira ligacao da lista, depois de ela deixar de estar inerte. */
+  const focarPrimeira = () => {
+    requestAnimationFrame(() => painelRef.current?.querySelector('a[href]')?.focus());
+  };
+
+  /*
+    O rato mantem-se como estava: entra e abre, sai e fecha, e o clique no botao
+    navega para a pagina-mae. Para o teclado isso nao chegava, porque so o
+    onMouseEnter abria a lista e quem navega com Tab nunca lhe chegava. Enter,
+    Espaco e seta para baixo passam a abrir, com preventDefault para o Enter nao
+    disparar o clique e a seta nao deslocar a pagina. O Escape fecha e devolve o
+    foco ao botao, e o onBlur fecha quando o foco sai do conjunto.
+  */
+  const noTeclado = (e) => {
+    if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar' || e.key === 'ArrowDown') {
+      e.preventDefault();
+      setOpen(true);
+      if (e.key === 'ArrowDown') focarPrimeira();
+    } else if (e.key === 'Escape') {
+      setOpen(false);
+    }
+  };
+
   return (
-    <div className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+    <div
+      className="relative"
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}
+      onKeyDown={(e) => { if (e.key === 'Escape' && open) { setOpen(false); botaoRef.current?.focus(); } }}>
       <button
+        ref={botaoRef}
+        id={botaoId}
         aria-expanded={open}
         aria-haspopup="true"
+        aria-controls={painelId}
         onClick={() => item.path && navigate(item.path)}
+        onKeyDown={noTeclado}
         style={{ display: 'flex', alignItems: 'center', gap: '4px', padding: '8px 10px', borderRadius: '8px', border: 'none', background: 'transparent', cursor: 'pointer', fontSize: '14px', fontWeight: 500, color: active ? '#F0A020' : '#A09890', transition: 'color 0.15s', fontFamily: "'Plus Jakarta Sans', sans-serif" }}
         onMouseEnter={e => { if (!active) e.currentTarget.style.color = '#F0EBE3'; }}
         onMouseLeave={e => { if (!active) e.currentTarget.style.color = '#A09890'; }}>
         {item.label}
-        <ChevronDown style={{ width: '14px', height: '14px', transition: 'transform 0.2s', transform: open ? 'rotate(180deg)' : 'none' }} />
+        <ChevronDown style={{ width: '14px', height: '14px', transition: 'transform 0.2s', transform: open ? 'rotate(180deg)' : 'none' }} aria-hidden="true" />
       </button>
-        {/*
-          Os treze produtos, em cinco grupos, pedem cerca de 720 px. Numa
-          janela de 768 px isso nao cabe, e sem travao as ultimas entradas
-          caiam fora do ecra, sem maneira de la chegar. Com ele a lista
-          encurta ao que cabe e desliza por dentro; nas janelas altas nada
-          muda, porque o travao fica acima da altura pedida.
+      {/*
+        Os treze produtos, em cinco grupos, pedem cerca de 720 px. Numa
+        janela de 768 px isso nao cabe, e sem travao as ultimas entradas
+        caiam fora do ecra, sem maneira de la chegar. Com ele a lista
+        encurta ao que cabe e desliza por dentro; nas janelas altas nada
+        muda, porque o travao fica acima da altura pedida.
 
-          Os 96 px sao o pior caso do topo da lista mais uma folga em baixo.
-          A lista pende do botao e nao do cabecalho, por isso o topo fica nos
-          58 px e nao nos 72 px que os 64 px do cabecalho mais os 8 px de
-          margem dariam; o travao conta pelos 72 px, que e o limite, e os 24
-          px restantes afastam-na da aresta de baixo.
+        Os 96 px sao o pior caso do topo da lista mais uma folga em baixo.
+        A lista pende do botao e nao do cabecalho, por isso o topo fica nos
+        58 px e nao nos 72 px que os 64 px do cabecalho mais os 8 px de
+        margem dariam; o travao conta pelos 72 px, que e o limite, e os 24
+        px restantes afastam-na da aresta de baixo.
 
-          overscroll-behavior impede que o fim da lista passe o deslocamento
-          a pagina atras dela.
+        overscroll-behavior impede que o fim da lista passe o deslocamento
+        a pagina atras dela.
 
-          A lista existe sempre no DOM, para entrar no HTML pre-renderizado:
-          dentro de {open && ...} nenhuma ligacao de Produtos, Solucoes ou
-          Regioes chegava ao HTML servido, e o Google nao via o menu. Fechada
-          leva a classe hidden, que e display:none e por isso tira as ligacoes
-          da ordem de tabulacao e da arvore de acessibilidade, sem precisar de
-          aria-hidden nem de inert. Como display:none nao anima, a abertura e
-          uma animacao CSS de entrada, sem desmontar nada.
-        */}
-        <div
-          className={open ? 'menu-surge' : 'hidden'}
-          style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>
-          {item.children.map((c, i) => <DropItem key={i} item={c} onClose={() => setOpen(false)} />)}
-        </div>
+        Fechada, a lista fica com altura zero, opacidade zero e sem receber
+        rato: a 248 px de largura, a borda e a sombra de uma caixa de altura
+        zero ainda apanhariam cliques e desenhariam um risco por baixo do
+        botao. O inert leva um "" e nao um booleano porque este projeto esta
+        no React 18, que so passa atributos desconhecidos quando sao cadeias.
+      */}
+      <motion.div
+        ref={painelRef}
+        id={painelId}
+        aria-labelledby={botaoId}
+        aria-hidden={!open}
+        inert={open ? undefined : ''}
+        initial={false}
+        animate={{ height: open ? 'auto' : 0, opacity: open ? 1 : 0 }}
+        transition={{ duration: 0.15 }}
+        style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: open ? 'auto' : 'hidden', overscrollBehavior: 'contain', pointerEvents: open ? 'auto' : 'none' }}>
+        {item.children.map((c, i) => (
+          <DropItem key={i} item={c} onClose={() => setOpen(false)} focavel={open} />
+        ))}
+      </motion.div>
     </div>
   );
 };
@@ -194,7 +254,7 @@ export default function Header() {
           */}
           <nav aria-label="Navegação principal" className="hidden min-[1152px]:flex items-center gap-0 flex-1 justify-center">
             {NAV.map((item, i) => item.children
-              ? <DesktopDrop key={i} item={item} />
+              ? <DesktopDrop key={i} item={item} id={i} />
               : (
                 <Link key={i} to={item.path}
                   style={{ padding: '8px 10px', borderRadius: '8px', fontSize: '14px', fontWeight: 500, color: isNavActive(item, location.pathname) ? '#F0A020' : '#A09890', textDecoration: 'none', whiteSpace: 'nowrap', transition: 'color 0.15s' }}
@@ -266,23 +326,24 @@ export default function Header() {
       </header>
 
       {/*
-        A gaveta e o fundo existem sempre no DOM, pela mesma razao do menu do
-        computador. Fechados levam hidden, que e display:none.
-
-        O display:flex saiu do style inline e passou a classe: um estilo inline
-        ganha sempre a uma classe, por isso com ele a gaveta continuava visivel
-        apesar do hidden.
+        A gaveta do telemovel fica como estava, dentro de {mobileOpen && ...}.
+        As suas ligacoes sao as mesmas do menu do computador, que ja entram no
+        HTML pre-renderizado; duplica-las so engordava cada uma das 53 paginas
+        sem acrescentar um unico URL novo.
       */}
-      <div
-        className={mobileOpen ? 'fixed inset-0 min-[1152px]:hidden fundo-surge' : 'hidden'}
-        style={{ background: 'rgba(0,0,0,0.65)', zIndex: 40, backdropFilter: 'blur(4px)' }}
-        onClick={() => setMobileOpen(false)}
-        aria-hidden="true" />
-      <nav
-        id="mobile-menu"
-        aria-label="Menu mobile"
-        className={mobileOpen ? 'fixed top-0 right-0 bottom-0 min-[1152px]:hidden flex flex-col gaveta-entra' : 'hidden'}
-        style={{ width: '85vw', maxWidth: '360px', background: '#111114', zIndex: 50, boxShadow: '-8px 0 48px rgba(0,0,0,0.6)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <AnimatePresence>
+        {mobileOpen && (
+          <>
+            <motion.div initial={{ opacity:0 }} animate={{ opacity:1 }} exit={{ opacity:0 }}
+              className="fixed inset-0 min-[1152px]:hidden" style={{ background: 'rgba(0,0,0,0.65)', zIndex: 40, backdropFilter: 'blur(4px)' }}
+              onClick={() => setMobileOpen(false)}
+              aria-hidden="true" />
+            <motion.nav
+              id="mobile-menu"
+              aria-label="Menu mobile"
+              initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} transition={{ type: 'tween', duration: 0.25 }}
+              className="fixed top-0 right-0 bottom-0 min-[1152px]:hidden"
+              style={{ width: '85vw', maxWidth: '360px', background: '#111114', zIndex: 50, display: 'flex', flexDirection: 'column', boxShadow: '-8px 0 48px rgba(0,0,0,0.6)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 18px', height: '64px', borderBottom: '1px solid rgba(255,255,255,0.07)' }}>
                 <span style={{ fontWeight: 800, color: '#B84500', fontSize: '16px' }}>Menu</span>
                 <button
@@ -315,17 +376,20 @@ export default function Header() {
                       {item.label}
                       <ChevronDown style={{ width: '16px', height: '16px', transition: 'transform 0.2s', transform: expanded === i ? 'rotate(180deg)' : 'none' }} aria-hidden="true" />
                     </button>
-                    {/*
-                      Painel com fundo proprio, risco laranja a esquerda e margem
-                      em baixo. Sem ele os treze produtos encostavam ao resto do
-                      menu e nao se via onde acabavam e comecava "Solucoes".
-
-                      Existe sempre no DOM, pela mesma razao do menu do computador.
-                    */}
-                    <div className={expanded === i ? 'grupo-abre' : 'hidden'}
-                      style={{ background: 'rgba(255,255,255,0.04)', borderLeft: '2px solid #B84500', borderRadius: '10px', margin: '2px 0 14px', padding: '2px 0 6px' }}>
-                      {item.children.map((c, j) => <DropItem key={j} item={c} onClose={() => setMobileOpen(false)} compact />)}
-                    </div>
+                    <AnimatePresence>
+                      {expanded === i && (
+                        <motion.div initial={{ height:0, opacity:0 }} animate={{ height:'auto', opacity:1 }} exit={{ height:0, opacity:0 }} style={{ overflow: 'hidden' }}>
+                          {/*
+                            Painel com fundo proprio, risco laranja a esquerda e margem
+                            em baixo. Sem ele os treze produtos encostavam ao resto do
+                            menu e nao se via onde acabavam e comecava "Solucoes".
+                          */}
+                          <div style={{ background: 'rgba(255,255,255,0.04)', borderLeft: '2px solid #B84500', borderRadius: '10px', margin: '2px 0 14px', padding: '2px 0 6px' }}>
+                            {item.children.map((c, j) => <DropItem key={j} item={c} onClose={() => setMobileOpen(false)} compact />)}
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
                   </div>
                 ) : (
                   <Link key={i} to={item.path}
@@ -378,7 +442,10 @@ export default function Header() {
                   Orçamento
                 </Link>
               </div>
-            </nav>
+            </motion.nav>
+          </>
+        )}
+      </AnimatePresence>
     </>
   );
 }
