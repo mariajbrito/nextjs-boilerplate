@@ -71,7 +71,12 @@ const SolutionsHubPage = () => {
       <SEOHead title={metaTitle} description={desc} canonical={canonical} alternates={alternates} language={language} image="/semhumidade.png" />
       <div className="min-h-screen pt-24 pb-16 bg-gray-50">
         <div className="container mx-auto px-4">
-          <Breadcrumb items={[{ label: t?.nav?.home || 'Home', path: '/' }, { label: t?.nav?.solutions || 'Solutions', path: '/solutions' }]} />
+          {/* O ultimo degrau do migalho e a propria pagina, por isso o Breadcrumb
+              desenha-o como <span> e este path nunca chega a ser um href. Mesmo
+              assim passa a acompanhar a lingua, como as ligacoes da lista: serve
+              de key no React e passaria a ligacao no dia em que esta pagina deixe
+              de ser o ultimo degrau. */}
+          <Breadcrumb items={[{ label: t?.nav?.home || 'Home', path: '/' }, { label: t?.nav?.solutions || 'Solutions', path: baseSolucoes }]} />
           
           <div className="text-center max-w-3xl mx-auto mb-16">
             <motion.h1 initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
