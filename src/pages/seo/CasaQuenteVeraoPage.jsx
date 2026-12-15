@@ -25,8 +25,8 @@ export default function CasaQuenteVeraoPage() {
           text: 'Paredes orientadas a oeste e a sudoeste absorvem radiação solar durante horas e libertam-na para o interior à noite, mantendo a casa quente mesmo após o pôr-do-sol.',
         },
         {
-          title: 'Falta de isolamento térmico exterior',
-          text: 'Paredes simples, sem isolamento na fachada, transferem rapidamente o calor do exterior para o interior. Em horas de pico, a temperatura interior aproxima-se da exterior.',
+          title: 'Fachada sem proteção ao calor',
+          text: 'Paredes simples, sem tratamento térmico na fachada, transferem rapidamente o calor do exterior para o interior. Em horas de pico, a temperatura interior aproxima-se da exterior.',
         },
         {
           title: 'Cobertura sem proteção térmica',
@@ -55,7 +55,7 @@ export default function CasaQuenteVeraoPage() {
         'Compatível com fachadas históricas e edifícios em reabilitação',
       ]}
       process={[
-        { title: 'Diagnóstico térmico ao imóvel', text: 'Análise da orientação solar, das superfícies expostas, do isolamento e dos pontos de entrada de calor. Identificamos as zonas críticas a tratar.' },
+        { title: 'Diagnóstico térmico ao imóvel', text: 'Análise da orientação solar, das superfícies expostas, do comportamento térmico e dos pontos de entrada de calor. Identificamos as zonas críticas a tratar.' },
         { title: 'Aplicação de ClimateCoating ThermoProtect', text: 'Aplicação do revestimento cerâmico nas fachadas e coberturas como uma tinta. A superfície reflete a radiação solar e a casa deixa de aquecer pelo exterior.' },
         { title: 'Instalação de bioclimatizadores', text: 'Instalação de bioclimatizadores nas divisões principais. O ar passa por filtros humidificados, é arrefecido por evaporação e distribuído pela divisão.' },
         { title: 'Otimização da ventilação', text: 'Aconselhamento sobre ventilação cruzada, melhor utilização de estores e momentos do dia para abrir e fechar a casa.' },
