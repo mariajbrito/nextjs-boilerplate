@@ -301,3 +301,38 @@ a:focus-visible {
 @media (min-width: 640px) {
   .artigo-corpo .exemplo { padding-left: 1.5rem; }
 }
+
+/* ---------------------------------------------------------------------------
+   Animacoes de entrada dos menus do cabecalho.
+
+   As listas dos submenus existem sempre no DOM e, fechadas, levam a classe
+   hidden do Tailwind, que e display:none. Como display:none nao anima, nao ha
+   animacao de saida: o elemento desaparece de imediato. A entrada e feita por
+   estas animacoes, que correm quando a classe hidden sai.
+
+   O bloco de prefers-reduced-motion acima ja as encurta a quase nada para quem
+   pediu menos movimento.
+--------------------------------------------------------------------------- */
+@keyframes menu-surge {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.menu-surge { animation: menu-surge 0.15s ease-out; }
+
+@keyframes fundo-surge {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.fundo-surge { animation: fundo-surge 0.25s ease-out; }
+
+@keyframes gaveta-entra {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+.gaveta-entra { animation: gaveta-entra 0.25s ease-out; }
+
+@keyframes grupo-abre {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.grupo-abre { animation: grupo-abre 0.2s ease-out; }

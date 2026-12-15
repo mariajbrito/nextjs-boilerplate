@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, MessageCircle } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
 import { PRODUCT_MENU } from '@/config/productMenu';
 import { useContactos } from '@/config/contactos';
 
@@ -110,7 +109,6 @@ const DesktopDrop = ({ item }) => {
         {item.label}
         <ChevronDown style={{ width: '14px', height: '14px', transition: 'transform 0.2s', transform: open ? 'rotate(180deg)' : 'none' }} />
       </button>
-      <AnimatePresence>
         {/*
           Os treze produtos, em cinco grupos, pedem cerca de 720 px. Numa
           janela de 768 px isso nao cabe, e sem travao as ultimas entradas
@@ -126,14 +124,20 @@ const DesktopDrop = ({ item }) => {
 
           overscroll-behavior impede que o fim da lista passe o deslocamento
           a pagina atras dela.
+
+          A lista existe sempre no DOM, para entrar no HTML pre-renderizado:
+          dentro de {open && ...} nenhuma ligacao de Produtos, Solucoes ou
+          Regioes chegava ao HTML servido, e o Google nao via o menu. Fechada
+          leva a classe hidden, que e display:none e por isso tira as ligacoes
+          da ordem de tabulacao e da arvore de acessibilidade, sem precisar de
+          aria-hidden nem de inert. Como display:none nao anima, a abertura e
+          uma animacao CSS de entrada, sem desmontar nada.
         */}
-        {open && (
-          <motion.div initial={{ opacity:0, y:8 }} animate={{ opacity:1, y:0 }} exit={{ opacity:0, y:8 }} transition={{ duration: 0.15 }}
-            style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>
-            {item.children.map((c, i) => <DropItem key={i} item={c} onClose={() => setOpen(false)} />)}
-          </motion.div>
-        )}
-      </AnimatePresence>
+        <div
+          className={open ? 'menu-surge' : 'hidden'}
+          style={{ position: 'absolute', top: '100%', left: 0, marginTop: '8px', width: '248px', background: '#1A1816', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '16px', padding: '8px 0', zIndex: 100, boxShadow: '0 24px 48px rgba(0,0,0,0.5)', maxHeight: 'calc(100vh - 96px)', overflowY: 'auto', overscrollBehavior: 'contain' }}>
+          {item.children.map((c, i) => <DropItem key={i} item={c} onClose={() => setOpen(false)} />)}
+        </div>
     </div>
   );
 };
@@ -257,19 +261,24 @@ export default function Header() {
         </div>
       </header>
 
-      <AnimatePresence>
-        {mobileOpen && (
-          <>
-            <motion.div initial={{ opacity:0 }} animate={{ opacity:1 }} exit={{ opacity:0 }}
-              className="fixed inset-0 min-[1152px]:hidden" style={{ background: 'rgba(0,0,0,0.65)', zIndex: 40, backdropFilter: 'blur(4px)' }}
-              onClick={() => setMobileOpen(false)}
-              aria-hidden="true" />
-            <motion.nav
-              id="mobile-menu"
-              aria-label="Menu mobile"
-              initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} transition={{ type: 'tween', duration: 0.25 }}
-              className="fixed top-0 right-0 bottom-0 min-[1152px]:hidden"
-              style={{ width: '85vw', maxWidth: '360px', background: '#111114', zIndex: 50, display: 'flex', flexDirection: 'column', boxShadow: '-8px 0 48px rgba(0,0,0,0.6)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      {/*
+        A gaveta e o fundo existem sempre no DOM, pela mesma razao do menu do
+        computador. Fechados levam hidden, que e display:none.
+
+        O display:flex saiu do style inline e passou a classe: um estilo inline
+        ganha sempre a uma classe, por isso com ele a gaveta continuava visivel
+        apesar do hidden.
+      */}
+      <div
+        className={mobileOpen ? 'fixed inset-0 min-[1152px]:hidden fundo-surge' : 'hidden'}
+        style={{ background: 'rgba(0,0,0,0.65)', zIndex: 40, backdropFilter: 'blur(4px)' }}
+        onClick={() => setMobileOpen(false)}
+        aria-hidden="true" />
+      <nav
+        id="mobile-menu"
+        aria-label="Menu mobile"
+        className={mobileOpen ? 'fixed top-0 right-0 bottom-0 min-[1152px]:hidden flex flex-col gaveta-entra' : 'hidden'}
+        style={{ width: '85vw', maxWidth: '360px', background: '#111114', zIndex: 50, boxShadow: '-8px 0 48px rgba(0,0,0,0.6)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 18px', height: '64px', borderBottom: '1px solid rgba(255,255,255,0.07)' }}>
                 <span style={{ fontWeight: 800, color: '#B84500', fontSize: '16px' }}>Menu</span>
                 <button
@@ -302,20 +311,17 @@ export default function Header() {
                       {item.label}
                       <ChevronDown style={{ width: '16px', height: '16px', transition: 'transform 0.2s', transform: expanded === i ? 'rotate(180deg)' : 'none' }} aria-hidden="true" />
                     </button>
-                    <AnimatePresence>
-                      {expanded === i && (
-                        <motion.div initial={{ height:0, opacity:0 }} animate={{ height:'auto', opacity:1 }} exit={{ height:0, opacity:0 }} style={{ overflow: 'hidden' }}>
-                          {/*
-                            Painel com fundo proprio, risco laranja a esquerda e margem
-                            em baixo. Sem ele os treze produtos encostavam ao resto do
-                            menu e nao se via onde acabavam e comecava "Solucoes".
-                          */}
-                          <div style={{ background: 'rgba(255,255,255,0.04)', borderLeft: '2px solid #B84500', borderRadius: '10px', margin: '2px 0 14px', padding: '2px 0 6px' }}>
-                            {item.children.map((c, j) => <DropItem key={j} item={c} onClose={() => setMobileOpen(false)} compact />)}
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                    {/*
+                      Painel com fundo proprio, risco laranja a esquerda e margem
+                      em baixo. Sem ele os treze produtos encostavam ao resto do
+                      menu e nao se via onde acabavam e comecava "Solucoes".
+
+                      Existe sempre no DOM, pela mesma razao do menu do computador.
+                    */}
+                    <div className={expanded === i ? 'grupo-abre' : 'hidden'}
+                      style={{ background: 'rgba(255,255,255,0.04)', borderLeft: '2px solid #B84500', borderRadius: '10px', margin: '2px 0 14px', padding: '2px 0 6px' }}>
+                      {item.children.map((c, j) => <DropItem key={j} item={c} onClose={() => setMobileOpen(false)} compact />)}
+                    </div>
                   </div>
                 ) : (
                   <Link key={i} to={item.path}
@@ -368,10 +374,7 @@ export default function Header() {
                   Orçamento
                 </Link>
               </div>
-            </motion.nav>
-          </>
-        )}
-      </AnimatePresence>
+            </nav>
     </>
   );
 }
