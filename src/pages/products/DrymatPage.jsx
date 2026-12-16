@@ -71,7 +71,7 @@ export default function DrymatPage() {
                     </div>
                   ))}
                 </div>
-                <p className="text-sm text-gray-600 mt-4">Se sim, pode ter humidade ascendente. Contacte-nos para uma análise gratuita.</p>
+                <p className="text-sm text-gray-600 mt-4">Se sim, pode ter humidade ascendente. Contacte-nos para uma avaliação inicial gratuita.</p>
               </div>
 
               {/* How it works */}

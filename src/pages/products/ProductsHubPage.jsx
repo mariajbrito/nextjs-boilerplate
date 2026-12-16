@@ -172,7 +172,7 @@ export default function ProductsHubPage() {
           >
             <h2 className="text-xl font-extrabold text-gray-900 mb-2">Não sabe qual o produto ideal?</h2>
             <p className="text-gray-600 text-sm mb-6 max-w-md mx-auto">
-              Descubra a solução certa para o seu caso, ou fale diretamente connosco para uma análise gratuita.
+              Descubra a solução certa para o seu caso, ou fale diretamente connosco para uma avaliação inicial gratuita.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"

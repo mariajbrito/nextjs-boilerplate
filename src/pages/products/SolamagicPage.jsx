@@ -146,7 +146,7 @@ export default function SolamagicPage() {
                   <Star className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="font-extrabold text-xl mb-2">Pedir Informação</h3>
-                <p className="text-gray-400 text-sm mb-5">Análise gratuita para a sua esplanada ou espaço exterior.</p>
+                <p className="text-gray-400 text-sm mb-5">Avaliação inicial gratuita para a sua esplanada ou espaço exterior.</p>
                 <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-3.5 bg-green-500 hover:bg-green-600 text-white rounded-xl font-bold transition-colors mb-3">
                   <MessageCircle className="w-5 h-5" />

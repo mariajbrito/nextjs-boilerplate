@@ -278,7 +278,7 @@ export default function EsquentadoresPage() {
                     className="block w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold text-center transition-colors text-sm">
                     Formulário de Contacto
                   </Link>
-                  <p className="text-gray-500 text-xs text-center mt-3">Análise gratuita e sem compromisso</p>
+                  <p className="text-gray-500 text-xs text-center mt-3">Avaliação inicial gratuita e sem compromisso</p>
                 </div>
               </motion.div>
             </div>

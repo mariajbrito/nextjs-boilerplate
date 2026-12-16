@@ -117,8 +117,8 @@ const SolutionsHubPage = () => {
             </h2>
             <p className="text-gray-600 text-sm mb-6 max-w-md mx-auto">
               {language === 'pt'
-                ? 'Fazemos uma análise gratuita e sem compromisso ao seu espaço. Fale connosco.'
-                : 'We offer a free, no-obligation analysis of your space. Get in touch.'}
+                ? 'Fazemos uma avaliação inicial gratuita e sem compromisso. Fale connosco.'
+                : 'We offer a free initial assessment, no obligation. Get in touch.'}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"

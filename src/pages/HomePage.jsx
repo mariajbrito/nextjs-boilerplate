@@ -679,7 +679,7 @@ export default function HomePage() {
               Pronto para começar?
             </h2>
             <p className="pjs" style={{ color: 'rgba(255,255,255,0.85)', marginBottom: '36px', fontSize: '17px', lineHeight: 1.6 }}>
-              Análise gratuita, sem compromisso.
+              Avaliação inicial gratuita, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer" className="pjs" aria-label="Contactar via WhatsApp"
