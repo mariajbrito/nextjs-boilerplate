@@ -7,6 +7,7 @@ import SEOHead from '@/components/SEOHead';
 import { useCanonical } from '@/hooks/useCanonical';
 import PaginaIrma from '@/components/PaginaIrma';
 import Breadcrumb from '@/components/Breadcrumb';
+import PrimeiroPasso from '@/components/PrimeiroPasso';
 import { generateFAQSchema, generateServiceSchema, generatePtBreadcrumb } from '@/utils/schemaMarkup';
 import { COMPANY } from '@/config/company';
 import { useContactos } from '@/config/contactos';
@@ -367,6 +368,12 @@ const ArrefecimentoNaturalPage = () => {
                   ))}
                 </div>
               </section>
+
+              {/* Primeiro passo, mesmo antes do pedido de contacto */}
+              <PrimeiroPasso
+                lang={isPt ? 'pt' : 'en'}
+                tituloClassName="text-2xl font-extrabold text-gray-900 mb-4"
+              />
             </div>
 
             {/* Sidebar */}

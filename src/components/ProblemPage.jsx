@@ -4,6 +4,7 @@ import { ArrowRight, MessageCircle, Phone, AlertTriangle, CheckCircle2, HelpCirc
 import { motion } from 'framer-motion';
 import SEOHead from '@/components/SEOHead';
 import Breadcrumb from '@/components/Breadcrumb';
+import PrimeiroPasso from '@/components/PrimeiroPasso';
 import { COMPANY } from '@/config/company';
 import { useContactos } from '@/config/contactos';
 import {
@@ -288,6 +289,9 @@ export default function ProblemPage({
                   </div>
                 </section>
               )}
+
+              {/* Primeiro passo, mesmo antes do pedido de contacto */}
+              <PrimeiroPasso tituloClassName="text-2xl font-extrabold text-gray-900 mb-4" />
             </div>
 
             {/* Sidebar */}
