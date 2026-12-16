@@ -79,8 +79,8 @@ const ReduceHeatingCostsPage = () => {
           generateServiceSchema({
             name: isPt ? 'Redução de Custos de Aquecimento' : 'Heating Cost Reduction',
             description: isPt
-              ? 'Redução de 30 a 40% nos custos de aquecimento com radiadores Duotherm em pedra natural e revestimento ClimateCoating. Análise gratuita.'
-              : 'Cut heating costs by 30 to 40% with Duotherm natural stone radiators and ClimateCoating. Free assessment.',
+              ? 'Redução de 30 a 40% nos custos de aquecimento com radiadores Duotherm em pedra natural e ClimateCoating. Avaliação inicial gratuita.'
+              : 'Cut heating costs by 30 to 40% with Duotherm stone radiators and ClimateCoating. Free initial assessment.',
             url: `${COMPANY.baseUrl}/solutions/reduce-heating-costs`,
             serviceType: isPt ? 'Eficiência energética em aquecimento' : 'Heating energy efficiency',
           }),

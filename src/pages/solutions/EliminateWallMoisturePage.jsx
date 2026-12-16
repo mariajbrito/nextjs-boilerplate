@@ -35,7 +35,7 @@ const EliminateWallMoisturePage = () => {
     { question: 'É necessário fazer obras para instalar o Drymat?', answer: 'Não. O sistema Drymat é instalado numa parede em poucas horas, sem demolição. O ClimateCoating, quando aplicado posteriormente, funciona como uma tinta normal.' },
     { question: 'Como elimino o salitre e o cheiro a mofo nas paredes?', answer: 'A causa do salitre e do cheiro a mofo é a humidade. Eliminada a humidade ascendente com Drymat, o salitre deixa de aparecer e o cheiro desaparece em poucos meses.' },
     { question: 'Qual é a garantia do tratamento?', answer: 'O sistema Drymat tem garantia de 10 anos. O ClimateCoating tem garantia superior a 15 anos.' },
-    { question: 'Atendem no Algarve, Lisboa e Porto?', answer: 'Sim. Estamos sediados no Algarve, com cobertura nacional. Fazemos visitas técnicas gratuitas e instalações em todo o Portugal continental e ilhas.' },
+    { question: 'Atendem no Algarve, Lisboa e Porto?', answer: 'Sim. Estamos sediados no Algarve, com cobertura nacional, e instalamos em todo o Portugal continental e ilhas. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica.' },
   ] : [
     { question: 'What is ascending moisture?', answer: 'It is water rising through walls from the ground, by capillary action. It is the most difficult type of moisture to treat and the most common in older buildings or coastal areas.' },
     { question: 'How do I know if I have ascending moisture and not condensation?', answer: 'Ascending moisture appears in the lower part of walls (up to about 1.5 metres), with stains, saltpeter, peeling paint and mold smell. Condensation appears in corners and ceilings, near windows, and usually disappears with proper ventilation.' },
@@ -44,7 +44,7 @@ const EliminateWallMoisturePage = () => {
     { question: 'Is construction work needed?', answer: 'No. The Drymat system is installed in a few hours without demolition. ClimateCoating is then applied like a normal paint.' },
     { question: 'How do I eliminate saltpeter and mold smell?', answer: 'Saltpeter and mold smell are caused by moisture. Once moisture is eliminated, both disappear within a few months.' },
     { question: 'What is the warranty?', answer: 'The Drymat system has a 10-year warranty. ClimateCoating has a warranty of over 15 years.' },
-    { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide, including mainland Portugal, the Azores and Madeira.' },
+    { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide, including mainland Portugal, the Azores and Madeira. The initial assessment is free and usually done remotely, and we travel to the site where the case warrants it.' },
   ];
 
   const symptoms = isPt
@@ -70,8 +70,8 @@ const EliminateWallMoisturePage = () => {
           generateServiceSchema({
             name: isPt ? 'Eliminação de Humidade Ascendente' : 'Ascending Moisture Elimination',
             description: isPt
-              ? 'Serviço de eliminação de humidade ascendente em paredes sem obras, com Drymat e ClimateCoating. Análise gratuita ao imóvel.'
-              : 'Service to eliminate ascending wall moisture without renovation, using Drymat and ClimateCoating. Free property analysis.',
+              ? 'Serviço de eliminação de humidade ascendente em paredes sem obras, com Drymat e ClimateCoating. Avaliação inicial gratuita.'
+              : 'Service to eliminate ascending wall moisture without renovation, using Drymat and ClimateCoating. Free initial assessment.',
             url: `${COMPANY.baseUrl}/solutions/eliminate-moisture`,
             serviceType: isPt ? 'Tratamento de humidade nas paredes' : 'Wall moisture treatment',
           }),
@@ -253,13 +253,13 @@ const EliminateWallMoisturePage = () => {
                 </h2>
                 <ol className="space-y-3">
                   {(isPt ? [
-                    { t: 'Diagnóstico gratuito', d: 'Visita ao imóvel, medição de humidade nas paredes e identificação do tipo de problema. Apresentamos um plano e orçamento personalizado, sem compromisso.' },
+                    { t: 'Avaliação inicial gratuita', d: 'Com fotos, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
                     { t: 'Instalação do Drymat', d: 'Em poucas horas, sem obras. O equipamento é fixado a uma parede e ligado à corrente. Não há fios pelas divisões nem demolições.' },
                     { t: 'Secagem progressiva', d: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade e a água deixa de subir. Acompanhamos a evolução com medições.' },
                     { t: 'Aplicação de ClimateCoating (opcional)', d: 'Quando a parede já está seca, aplica-se ClimateCoating como tinta interior para regular a humidade do ar e reforçar o conforto térmico.' },
                     { t: 'Acompanhamento e garantia', d: 'Apoio técnico durante 10 anos no Drymat e 15 anos no ClimateCoating. Se a humidade voltar, voltamos.' },
                   ] : [
-                    { t: 'Free diagnosis', d: 'On-site visit, wall moisture measurement and problem identification. We deliver a tailored plan and quote, no commitment.' },
+                    { t: 'Free initial assessment', d: 'With photos, the floor plan and the measurements we identify the type of problem and deliver a tailored plan and quote, no commitment. On-site moisture measurement happens where the case warrants it.' },
                     { t: 'Drymat installation', d: 'A few hours, no construction. The device is mounted on a wall and connected to power. No wires across rooms, no demolition.' },
                     { t: 'Progressive drying', d: 'Over 2 to 6 months, Drymat reverses capillary action. We monitor progress with measurements.' },
                     { t: 'ClimateCoating application (optional)', d: 'Once the wall is dry, ClimateCoating is applied as interior paint to regulate humidity and improve thermal comfort.' },
@@ -296,7 +296,7 @@ const EliminateWallMoisturePage = () => {
                 </div>
                 {isPt && (
                   <p className="text-sm text-gray-600 mt-4">
-                    Cobertura especial no <Link to="/algarve" className="text-orange-600 font-bold hover:underline">Algarve</Link>, com visita gratuita em 24 a 72 horas.
+                    Cobertura especial no <Link to="/algarve" className="text-orange-600 font-bold hover:underline">Algarve</Link>, com resposta em 24 a 72 horas.
                   </p>
                 )}
               </div>
@@ -325,12 +325,12 @@ const EliminateWallMoisturePage = () => {
             <div className="space-y-5">
               <div className="bg-orange-600 rounded-2xl p-6 text-white">
                 <h3 className="font-bold text-xl mb-3">
-                  {isPt ? 'Avaliação Gratuita' : 'Free Assessment'}
+                  {isPt ? 'Avaliação Inicial Gratuita' : 'Free Initial Assessment'}
                 </h3>
                 <p className="text-orange-100 text-sm mb-5">
                   {isPt
-                    ? 'Peça uma avaliação gratuita ao seu espaço. Sem compromisso.'
-                    : 'Request a free assessment for your space. No commitment.'}
+                    ? 'Peça uma avaliação inicial gratuita, normalmente à distância. Sem compromisso.'
+                    : 'Request a free initial assessment, usually done remotely. No commitment.'}
                 </p>
                 <Link to="/contact" className="block w-full py-3 bg-white text-orange-600 rounded-xl text-center font-bold hover:bg-orange-50 transition-colors">
                   {isPt ? 'Pedir Avaliação' : 'Request Assessment'}
@@ -364,7 +364,7 @@ const EliminateWallMoisturePage = () => {
         <PaginaIrma
           to="/humidade-nas-paredes"
           label="Ver tratamento de humidade nas paredes"
-          texto="Esta página explica as causas da humidade e como se distinguem. Se o que procura é resolver o problema numa casa concreta, com análise no local e orçamento, a página de tratamento de humidade nas paredes cobre o serviço, as zonas onde trabalhamos e os prazos de resultado."
+          texto="Esta página explica as causas da humidade e como se distinguem. Se o que procura é resolver o problema numa casa concreta, com avaliação do caso e orçamento, a página de tratamento de humidade nas paredes cobre o serviço, as zonas onde trabalhamos e os prazos de resultado."
         />
       ) : null}
     </>

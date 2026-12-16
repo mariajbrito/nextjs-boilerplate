@@ -32,7 +32,7 @@ const OutdoorComfortPage = () => {
     { question: 'Qual o consumo elétrico dos aquecedores para esplanada?', answer: 'Os modelos variam entre 900W e 3000W. Com a tecnologia de carbono Solamagic, o consumo é até 30% inferior a aquecedores convencionais. Por isso, em ciclos de utilização típicos de restauração, o custo elétrico é compensado pelo aumento de faturação.' },
     { question: 'Cogumelo a gás ou aquecedor por infravermelhos?', answer: 'Os infravermelhos vencem em quase tudo: sem fumo, sem cheiros, sem botija de gás, ligar e desligar imediato, custos de operação mais baixos e maior segurança. O cogumelo a gás tem ainda problemas regulatórios em vários municípios.' },
     { question: 'Quanto tempo demora a instalação?', answer: 'Tipicamente entre 1 e 3 dias. A maioria dos modelos é fixada em parede, teto ou suporte, com ligação à rede elétrica padrão. Não há obras significativas.' },
-    { question: 'Atendem em todo o Portugal?', answer: 'Sim. Estamos sediados no Algarve, com cobertura nacional. Para esplanadas no Algarve, fazemos visita técnica gratuita em 24 a 72 horas.' },
+    { question: 'Atendem em todo o Portugal?', answer: 'Sim. Estamos sediados no Algarve, com cobertura nacional. A avaliação inicial é gratuita e faz-se normalmente à distância, com resposta em 24 a 72 horas. Para esplanadas no Algarve, deslocamo-nos ao local quando o caso o justifica.' },
   ] : [
     { question: 'How to heat a restaurant patio efficiently?', answer: 'The most efficient solution is short-wave infrared heaters. They heat people and objects directly, are wind-immune and turn on in seconds. For a typical 30 to 50 m² patio, 2 to 4 units are enough.' },
     { question: 'Does infrared heating work in wind?', answer: 'Yes. Unlike conventional heating, infrared warms objects and people directly, not the air, so wind does not affect efficiency.' },
@@ -41,7 +41,7 @@ const OutdoorComfortPage = () => {
     { question: 'What is the electrical consumption?', answer: 'Models range from 900W to 3000W. With Solamagic carbon technology, consumption is up to 30% lower than conventional heaters.' },
     { question: 'Gas mushroom or infrared heater?', answer: 'Infrared wins almost across the board: no smoke, no odors, no gas bottle, instant on/off, lower operating costs and better safety. Gas mushrooms also face regulatory restrictions in many municipalities.' },
     { question: 'How long does installation take?', answer: 'Typically 1 to 3 days. Most units mount on wall, ceiling or stand, with standard electrical connection. No major construction.' },
-    { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide. For Algarve patios, we offer free technical visits within 24 to 72 hours.' },
+    { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide. The initial assessment is free and usually done remotely, with a reply within 24 to 72 hours. For Algarve patios, we travel to the site where the case warrants it.' },
   ];
 
   const benefits = [
@@ -252,13 +252,13 @@ const OutdoorComfortPage = () => {
                 </h2>
                 <ol className="space-y-3">
                   {(isPt ? [
-                    { t: 'Visita gratuita ao espaço', d: 'Medimos a esplanada, observamos a exposição ao vento, identificamos pontos de instalação e tomada elétrica. Conversamos sobre o tipo de cliente e horário de utilização.' },
+                    { t: 'Avaliação inicial gratuita', d: 'Com fotos e as medidas da esplanada, vemos a exposição ao vento, os pontos de instalação e a tomada elétrica, e falamos do tipo de cliente e do horário de utilização. Quando o caso o justifica, medimos no local.' },
                     { t: 'Plano técnico personalizado', d: 'Calculamos a potência total necessária, número e disposição dos aquecedores, e estimamos consumo por mês.' },
                     { t: 'Estudo de retorno do investimento', d: 'Apresentamos uma estimativa de ROI baseada na ocupação atual da esplanada e no aumento esperado pela extensão da época.' },
                     { t: 'Instalação rápida', d: 'Em 1 a 3 dias, sem obras. Os aquecedores ficam fixados em parede, pilar ou suporte, com ligação elétrica padrão.' },
                     { t: 'Apoio pós-venda', d: 'Garantia, manutenção e substituição de lâmpadas. Estamos cá quando precisar.' },
                   ] : [
-                    { t: 'Free site visit', d: 'We measure the patio, observe wind exposure, identify mounting points and electrical access. We discuss customer type and usage hours.' },
+                    { t: 'Free initial assessment', d: 'With photos and the patio measurements we look at wind exposure, mounting points and electrical access, and discuss customer type and usage hours. We measure on site where the case warrants it.' },
                     { t: 'Tailored technical plan', d: 'We calculate total power required, number and layout of heaters, and estimate monthly consumption.' },
                     { t: 'ROI study', d: 'We present an ROI estimate based on current patio occupancy and expected gain from extending the season.' },
                     { t: 'Fast installation', d: 'In 1 to 3 days, no construction. Heaters mount on wall, pillar or stand, standard electrical connection.' },
@@ -282,8 +282,8 @@ const OutdoorComfortPage = () => {
                 </h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
                   {isPt
-                    ? 'Trabalhamos com restaurantes, hotéis e espaços de eventos em todo o Portugal. Cobertura especial e visita gratuita imediata na zona do Algarve.'
-                    : 'We work with restaurants, hotels and event venues throughout Portugal. Special coverage and immediate free visit in the Algarve.'}
+                    ? 'Trabalhamos com restaurantes, hotéis e espaços de eventos em todo o Portugal. Cobertura especial e resposta imediata na zona do Algarve.'
+                    : 'We work with restaurants, hotels and event venues throughout Portugal. Special coverage and immediate response in the Algarve.'}
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm">
                   {['Algarve', 'Lisboa', 'Porto', 'Cascais', 'Sintra', 'Setúbal', 'Comporta', 'Madeira', 'Açores'].map(r => (
