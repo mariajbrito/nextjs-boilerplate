@@ -49,14 +49,14 @@ const PROBLEMS = [
 const FAQS = [
   {
     question: 'Trabalham em todo o distrito de Lisboa?',
-    answer: 'Sim. Servimos Lisboa, Cascais, Estoril, Oeiras, Sintra, Mafra, Loures, Odivelas, Amadora, Almada e toda a margem sul incluindo Setúbal. Visitas técnicas gratuitas.',
+    answer: 'Sim. Servimos Lisboa, Cascais, Estoril, Oeiras, Sintra, Mafra, Loures, Odivelas, Amadora, Almada e toda a margem sul incluindo Setúbal. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica.',
   },
   {
     question: 'É possível tratar humidade em prédios antigos de Lisboa?',
     answer: 'Sim. Trabalhamos frequentemente em edifícios pombalinos e gaioleiros em Alfama, Bairro Alto, Mouraria e Estrela. O sistema Drymat não exige demolições, sendo adequado a estruturas históricas.',
   },
   {
-    question: 'Quanto tempo demora a primeira visita?',
+    question: 'Quanto tempo demora a primeira resposta?',
     answer: 'Tipicamente entre 48 e 96 horas após contacto. Como temos sede no Algarve, a marcação para Lisboa é semanal e agendada por zonas.',
   },
   {
@@ -86,7 +86,7 @@ export default function LisboaPage() {
     <>
       <SEOHead
         title="Melhoramento Térmico e Humidade em Lisboa | Sem Obras"
-        description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico em Lisboa, Cascais, Sintra, Almada e Setúbal. Análise gratuita ao imóvel."
+        description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico em Lisboa, Cascais, Sintra, Almada e Setúbal. Avaliação inicial gratuita."
         canonical="/lisboa"
         image="/lisboa-og-v2.webp"
         imageAlt="Dois homens a sorrir, de pé, num stand de feira, com painéis informativos ao fundo"
@@ -210,7 +210,7 @@ export default function LisboaPage() {
           <section aria-label="Cidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Servimos toda a área metropolitana</h2>
             <p className="text-gray-600 mb-6">
-              Visitas técnicas gratuitas em Lisboa, Cascais, Sintra, Oeiras, Almada e toda a margem sul até Setúbal. Marcações agrupadas semanalmente por zona.
+              Trabalhamos em Lisboa, Cascais, Sintra, Oeiras, Almada e toda a margem sul até Setúbal, com deslocação ao local quando o caso o justifica. Marcações agrupadas semanalmente por zona.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {CITIES.map(city => (
@@ -237,7 +237,7 @@ export default function LisboaPage() {
           <section aria-label="Pedir análise gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita ao imóvel em Lisboa</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
-              Resposta entre 48 e 96 horas. Visita técnica gratuita em Lisboa e área metropolitana, sem compromisso.
+              Resposta entre 48 e 96 horas. Avaliação inicial gratuita, normalmente à distância, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"

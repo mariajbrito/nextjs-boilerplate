@@ -49,11 +49,11 @@ const PROBLEMS = [
 const FAQS = [
   {
     question: 'Atendem em todo o Algarve?',
-    answer: 'Sim. Estamos sediados em Vila Nova de Cacela e fazemos análise gratuita ao imóvel em todo o distrito de Faro, incluindo Algarve barlavento e sotavento.',
+    answer: 'Sim. Estamos sediados em Vila Nova de Cacela e trabalhamos em todo o distrito de Faro, do barlavento ao sotavento. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica.',
   },
   {
-    question: 'Quanto tempo demora a primeira visita?',
-    answer: 'Tipicamente entre 24 e 72 horas após contacto. A análise técnica ao imóvel é gratuita e sem compromisso.',
+    question: 'Quanto tempo demora a primeira resposta?',
+    answer: 'Tipicamente entre 24 e 72 horas após contacto. A avaliação inicial é gratuita e sem compromisso, e faz-se normalmente à distância. A visita ao local combina-se quando o caso o justifica.',
   },
   {
     question: 'Trabalham com casas antigas em zonas históricas?',
@@ -61,7 +61,7 @@ const FAQS = [
   },
   {
     question: 'Há clientes de referência no Algarve?',
-    answer: 'Sim. Servimos restaurantes, hotéis e condomínios no Algarve. Apresentamos casos de referência com autorização do cliente, durante a visita.',
+    answer: 'Sim. Servimos restaurantes, hotéis e condomínios no Algarve. Apresentamos casos de referência com autorização do cliente, quando nos deslocamos ao local.',
   },
 ];
 
@@ -88,7 +88,7 @@ export default function AlgarvePage() {
     <>
       <SEOHead
         title="Aquecimento e Anti-Humidade no Algarve | Evoluimos Comércio"
-        description="Soluções de aquecimento, eliminação de humidade ascendente e arrefecimento natural em todo o Algarve. Análise gratuita ao imóvel em Faro, Tavira, Lagos, Portimão."
+        description="Soluções de aquecimento, eliminação de humidade ascendente e arrefecimento natural em todo o Algarve. Avaliação inicial gratuita em Faro, Tavira, Lagos, Portimão."
         canonical="/algarve"
         image="/algarve-og.webp"
         imageWidth={1200}
@@ -99,7 +99,7 @@ export default function AlgarvePage() {
           generateFAQSchema(FAQS),
           generateServiceSchema({
             name: 'Soluções de Conforto Térmico no Algarve',
-            description: 'Aquecimento, anti-humidade e arrefecimento natural com instalação em todo o Algarve. Análise gratuita ao imóvel.',
+            description: 'Aquecimento, anti-humidade e arrefecimento natural com instalação em todo o Algarve. Avaliação inicial gratuita.',
             url: `${COMPANY.baseUrl}/algarve`,
             serviceType: 'Conforto térmico residencial e empresarial',
             areaServed: [
@@ -132,7 +132,7 @@ export default function AlgarvePage() {
                   Aquecimento, Anti-Humidade e Arrefecimento <span className="text-orange-600">no Algarve</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Sediados em Vila Nova de Cacela, fazemos visitas gratuitas a imóveis em todo o Algarve, do barlavento ao sotavento. Trabalhamos com habitação privada, restauração, hotelaria e reabilitação de edifícios.
+                  Sediados em Vila Nova de Cacela, trabalhamos em todo o Algarve, do barlavento ao sotavento, com avaliação inicial gratuita e deslocação ao local quando o caso o justifica. Trabalhamos com habitação privada, restauração, hotelaria e reabilitação de edifícios.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
@@ -235,7 +235,7 @@ export default function AlgarvePage() {
           <section aria-label="Cidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Servimos todo o Algarve</h2>
             <p className="text-gray-600 mb-6">
-              Visitas técnicas gratuitas em qualquer concelho do distrito de Faro. Tempo de resposta tipicamente entre 24 e 72 horas.
+              Trabalhamos em qualquer concelho do distrito de Faro, com deslocação ao local quando o caso o justifica. Tempo de resposta tipicamente entre 24 e 72 horas.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {CITIES.map(city => (
@@ -264,7 +264,7 @@ export default function AlgarvePage() {
           <section aria-label="Pedir análise gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita ao imóvel</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
-              Resposta em 24 a 72 horas. Visita técnica gratuita em todo o Algarve, sem compromisso.
+              Resposta em 24 a 72 horas. Avaliação inicial gratuita, normalmente à distância, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"

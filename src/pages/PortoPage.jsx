@@ -49,14 +49,14 @@ const PROBLEMS = [
 const FAQS = [
   {
     question: 'Trabalham em todo o Norte de Portugal?',
-    answer: 'Sim. Servimos Porto, Vila Nova de Gaia, Matosinhos, Braga, Guimarães, Famalicão, Aveiro, Coimbra e zonas envolventes. Visitas técnicas gratuitas, agendadas por blocos semanais.',
+    answer: 'Sim. Servimos Porto, Vila Nova de Gaia, Matosinhos, Braga, Guimarães, Famalicão, Aveiro, Coimbra e zonas envolventes. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica, por blocos semanais.',
   },
   {
     question: 'O clima húmido do Norte exige soluções diferentes?',
     answer: 'Sim. Recomendamos sempre tratar primeiro a humidade ascendente com Drymat antes de aplicar melhoramento térmico ou aquecimento. Em zonas atlânticas, a combinação Drymat + ClimateCoating é particularmente eficaz.',
   },
   {
-    question: 'Quanto tempo demora a primeira visita?',
+    question: 'Quanto tempo demora a primeira resposta?',
     answer: 'Tipicamente entre 5 e 10 dias úteis, dependendo da agenda de zona. Para situações urgentes, comerciais ou condomínios, conseguimos prioridade.',
   },
   {
@@ -87,7 +87,7 @@ export default function PortoPage() {
     <>
       <SEOHead
         title="Melhoramento Térmico e Humidade no Porto | Tratamento Sem Obras"
-        description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico no Porto, Gaia, Braga, Guimarães, Coimbra e Aveiro. Análise gratuita ao imóvel."
+        description="Soluções de aquecimento, eliminação de humidade ascendente e melhoramento térmico no Porto, Gaia, Braga, Guimarães, Coimbra e Aveiro. Avaliação inicial gratuita."
         canonical="/porto"
         image="/Drymat/drymat.jpg"
         schemas={[
@@ -191,7 +191,7 @@ export default function PortoPage() {
           <section aria-label="Cidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Servimos todo o Norte de Portugal</h2>
             <p className="text-gray-600 mb-6">
-              Visitas técnicas gratuitas em todo o Porto, Vila Nova de Gaia, Matosinhos, Maia, Braga, Guimarães, Famalicão, Aveiro e Coimbra. Marcações por blocos semanais.
+              Trabalhamos em todo o Porto, Vila Nova de Gaia, Matosinhos, Maia, Braga, Guimarães, Famalicão, Aveiro e Coimbra, com deslocação ao local quando o caso o justifica. Marcações por blocos semanais.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {CITIES.map(city => (
@@ -218,7 +218,7 @@ export default function PortoPage() {
           <section aria-label="Pedir análise gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita ao imóvel no Porto e Norte</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
-              Visita técnica gratuita em Porto, Gaia, Braga, Guimarães, Aveiro e Coimbra. Sem compromisso.
+              Avaliação inicial gratuita, normalmente à distância, sem compromisso. Visita ao local quando o caso o justifica.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
