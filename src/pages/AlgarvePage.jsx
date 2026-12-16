@@ -261,8 +261,8 @@ export default function AlgarvePage() {
           </section>
 
           {/* CTA */}
-          <section aria-label="Pedir análise gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
-            <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita ao imóvel</h2>
+          <section aria-label="Pedir avaliação inicial gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
+            <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir avaliação inicial gratuita</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
               Resposta em 24 a 72 horas. Avaliação inicial gratuita, normalmente à distância, sem compromisso.
             </p>

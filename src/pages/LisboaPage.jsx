@@ -234,8 +234,8 @@ export default function LisboaPage() {
             </div>
           </section>
 
-          <section aria-label="Pedir análise gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
-            <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir análise gratuita ao imóvel em Lisboa</h2>
+          <section aria-label="Pedir avaliação inicial gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
+            <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir avaliação inicial gratuita em Lisboa</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
               Resposta entre 48 e 96 horas. Avaliação inicial gratuita, normalmente à distância, sem compromisso.
             </p>
