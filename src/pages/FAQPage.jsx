@@ -99,7 +99,7 @@ const FAQS = [
   {
     cat: 'moisture',
     q: 'Como sei se tenho problemas de humidade ascendente?',
-    a: 'Os sintomas mais comuns são: manchas escuras na base das paredes, cheiro a mofo, eflorescências (depósitos de sal branco), tinta a descascar, paredes frias e húmidas ao toque, e problemas respiratórios dos ocupantes. Oferecemos análise e avaliação gratuita no local.',
+    a: 'Os sintomas mais comuns são: manchas escuras na base das paredes, cheiro a mofo, eflorescências (depósitos de sal branco), tinta a descascar, paredes frias e húmidas ao toque, e problemas respiratórios dos ocupantes. A avaliação inicial é gratuita e faz-se normalmente à distância, com fotos das manchas e as medidas do local.',
   },
   {
     cat: 'moisture',
@@ -207,8 +207,8 @@ const FAQS = [
   },
   {
     cat: 'purchase',
-    q: 'Oferecem avaliações gratuitas no local?',
-    a: 'Sim. Para soluções de humidade (Drymat, ClimateCoating) e projetos de aquecimento, realizamos avaliações e diagnósticos gratuitos no local, para recomendar a solução mais eficaz e adequada ao seu espaço.',
+    q: 'Oferecem avaliações gratuitas?',
+    a: 'Sim. A avaliação inicial é gratuita e faz-se normalmente à distância: com fotos, vídeos, a planta ou as medidas do local, avaliamos o problema e indicamos a solução. Para soluções de humidade (Drymat, ClimateCoating) e projetos de aquecimento, deslocamo-nos ao local quando o caso o justifica, combinado consigo antes.',
   },
   {
     cat: 'purchase',
@@ -500,7 +500,7 @@ export default function FAQPage() {
             {[
               { label: 'Ver Todos os Produtos', desc: 'Conheça as nossas soluções', path: '/products' },
               { label: 'Soluções por Necessidade', desc: 'Encontre a resposta certa', path: '/solutions' },
-              { label: 'Contacte-nos', desc: 'Avaliação gratuita no local', path: '/contact' },
+              { label: 'Contacte-nos', desc: 'Avaliação inicial gratuita', path: '/contact' },
             ].map(link => (
               <Link key={link.path} to={link.path}
                 className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 hover:border-orange-300 hover:shadow-sm transition-all group"
