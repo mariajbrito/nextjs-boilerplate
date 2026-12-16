@@ -212,6 +212,11 @@ const FAQS = [
   },
   {
     cat: 'purchase',
+    q: 'Fazem deslocações a qualquer ponto do país?',
+    a: 'Trabalhamos em todo o país. O primeiro passo é uma avaliação inicial gratuita, feita normalmente à distância: com fotos, vídeos, a planta ou as medidas do local, avaliamos o problema e dizemos o que é preciso em cada caso. Quando o caso o justifica, combinamos uma deslocação ao local. Nem todos os casos precisam dela.',
+  },
+  {
+    cat: 'purchase',
     q: 'Os aquecedores por infravermelhos precisam de manutenção?',
     a: 'Não. São equipamentos de baixa manutenção, não possuem peças móveis, filtros nem consumíveis. Basta manter a superfície emissora limpa com um pano seco para garantir o desempenho ideal ao longo de muitos anos.',
   },
