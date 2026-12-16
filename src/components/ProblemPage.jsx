@@ -49,8 +49,8 @@ export default function ProblemPage({
   serviceName,
   serviceType,
   cities = ['Algarve', 'Lisboa', 'Porto', 'Setúbal', 'Coimbra', 'Braga', 'Madeira', 'Açores'],
-  ctaTitle = 'Pedir análise gratuita',
-  ctaText = 'Visita técnica gratuita ao seu imóvel, sem compromisso. Resposta entre 24 e 72 horas.',
+  ctaTitle = 'Pedir avaliação inicial gratuita',
+  ctaText = 'Avaliação inicial gratuita, normalmente à distância, sem compromisso. Visita ao local quando o caso o justifica. Resposta entre 24 e 72 horas.',
 }) {
   const contactos = useContactos();
 
@@ -243,7 +243,7 @@ export default function ProblemPage({
               <section>
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Onde prestamos serviço</h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Cobertura nacional, com sede no Algarve. Visitas técnicas gratuitas em todo o continente e ilhas. Tempo de resposta tipicamente entre 24 e 72 horas.
+                  Cobertura nacional, com sede no Algarve. Trabalhamos em todo o continente e ilhas, e deslocamo-nos ao local quando o caso o justifica. Tempo de resposta tipicamente entre 24 e 72 horas.
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 text-sm">
                   {cities.map((c) => (

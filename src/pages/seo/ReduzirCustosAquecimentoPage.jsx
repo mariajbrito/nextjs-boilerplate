@@ -55,7 +55,7 @@ export default function ReduzirCustosAquecimentoPage() {
         'Aumento do valor do imóvel e da sua classe energética',
       ]}
       process={[
-        { title: 'Diagnóstico energético', text: 'Visita técnica ao imóvel com análise das perdas térmicas, da humidade nas paredes e dos equipamentos actuais. Quantificamos onde está a perder energia.' },
+        { title: 'Diagnóstico energético', text: 'Análise das perdas térmicas, da humidade nas paredes e dos equipamentos actuais, com as fotos, as faturas e as medidas que nos enviar. Quantificamos onde está a perder energia e, quando o caso o justifica, vemos o imóvel no local.' },
         { title: 'Plano de intervenção priorizado', text: 'Recomendamos primeiro o que mais impacto tem na conta. Em casas com humidade, tratar a humidade vem antes do melhoramento térmico. Em casas frias mas secas, o melhoramento térmico vem antes do equipamento.' },
         { title: 'Instalação faseada', text: 'A intervenção pode ser feita em uma só fase ou faseada ao longo de meses, conforme orçamento. Cada etapa gera poupança imediata na fatura seguinte.' },
         { title: 'Acompanhamento e medições', text: 'Após instalação, ajudamos a configurar termóstatos, programar horários e medir a poupança real ao longo das primeiras estações.' },
@@ -68,7 +68,7 @@ export default function ReduzirCustosAquecimentoPage() {
         { question: 'Existem apoios para eficiência energética?', answer: 'Sim, regularmente existem programas como o Fundo Ambiental, vales de eficiência, IFRRU ou apoios da Comissão Europeia (NextGenerationEU). Mantemos atenção aos programas activos no momento da intervenção e informamos os clientes.' },
         { question: 'É possível fazer tudo de uma vez ou só faseado?', answer: 'Recomendamos faseado quando o orçamento o exige, porque cada etapa gera poupança imediata. A sequência ideal é: tratar humidade, depois melhorar o comportamento térmico (ClimateCoating), depois substituir equipamento de aquecimento, e por fim integrar painéis solares.' },
         { question: 'Compatível com bombas de calor?', answer: 'Sim. As soluções complementam-se. A bomba de calor é eficiente em casas com pouca perda de calor. O ClimateCoating melhora o conforto térmico, o Drymat elimina humidade e o aquecimento por infravermelhos pode reforçar divisões mais frias.' },
-        { question: 'Atendem todo o país?', answer: 'Sim. Sediados no Algarve, com cobertura nacional. Visitas técnicas gratuitas em Lisboa, Porto, Coimbra, Setúbal, Braga, Açores e Madeira. Resposta entre 24 e 72 horas.' },
+        { question: 'Atendem todo o país?', answer: 'Sim. Sediados no Algarve, com cobertura nacional: Lisboa, Porto, Coimbra, Setúbal, Braga, Açores e Madeira. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica. Resposta entre 24 e 72 horas.' },
       ]}
       relatedProducts={[
         { label: 'ClimateCoating', path: '/products/climatecoating' },

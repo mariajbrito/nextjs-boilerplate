@@ -7,7 +7,7 @@ export default function HumidadeParedesPage() {
       slug="humidade-nas-paredes"
       pageTitle="Humidade nas Paredes: Causas, Sinais e Solução Sem Obras"
       metaTitle="Humidade nas Paredes: Tratamento Sem Obras em Todo o País"
-      metaDescription="Tem humidade nas paredes? Tratamos paredes com humidade sem obras e sem picar, com 80 a 100% de redução em 2 a 6 meses. Análise gratuita no Porto, Lisboa, Algarve e ilhas."
+      metaDescription="Tem humidade nas paredes? Tratamos sem obras e sem picar, com 80 a 100% de redução em 2 a 6 meses. Avaliação inicial gratuita no Porto, Lisboa, Algarve e ilhas."
       heroImage="/semhumidade.png"
       heroImageAlt="Parede de casa portuguesa com humidade ascendente eliminada"
       introParagraph="Manchas escuras, tinta a descascar, salitre, cheiro a bolor. Se a sua casa tem estes sinais, o problema é humidade nas paredes. A boa notícia: hoje é possível tratar sem demolir."
@@ -55,7 +55,7 @@ export default function HumidadeParedesPage() {
         'Eficiência energética melhorada após a parede secar',
       ]}
       process={[
-        { title: 'Diagnóstico gratuito', text: 'Visita técnica ao imóvel com medição de humidade nas paredes. Identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso.' },
+        { title: 'Avaliação inicial gratuita', text: 'Com fotos das manchas, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
         { title: 'Instalação do Drymat', text: 'O equipamento é fixado a uma parede interior e ligado à corrente. Não há fios espalhados pelas divisões nem perfurações estruturais. Demora poucas horas.' },
         { title: 'Secagem progressiva', text: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade. A água deixa de subir e a parede vai secando. Acompanhamos com medições periódicas.' },
         { title: 'Aplicação de ClimateCoating', text: 'Com a parede seca, aplicamos o revestimento cerâmico como uma tinta interior. Regula a humidade do ar e reforça o conforto térmico.' },
@@ -69,7 +69,7 @@ export default function HumidadeParedesPage() {
         { question: 'O sistema consome muita eletricidade?', answer: 'O Drymat consome menos do que uma lâmpada LED, cerca de 0,5 a 1 watt. O custo mensal de eletricidade é praticamente imperceptível na fatura.' },
         { question: 'Funciona em apartamentos?', answer: 'Sim. O Drymat foi instalado em vários apartamentos em Lisboa, Porto, Faro e Tavira. Trata as paredes do apartamento independentemente dos pisos superiores ou inferiores.' },
         { question: 'O salitre desaparece sem ser raspado?', answer: 'O salitre é um sintoma da humidade. Após o tratamento, o salitre deixa de aparecer e o que existia desaparece naturalmente em poucos meses com a secagem da parede. Não exige raspagem agressiva nem produtos químicos.' },
-        { question: 'Atendem em todo o Portugal?', answer: 'Sim. Estamos sediados no Algarve mas fazemos visitas e instalações em todo o Portugal continental, Açores e Madeira. Resposta inicial entre 24 e 72 horas após contacto.' },
+        { question: 'Atendem em todo o Portugal?', answer: 'Sim. Estamos sediados no Algarve e trabalhamos em todo o Portugal continental, Açores e Madeira. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica. Resposta inicial entre 24 e 72 horas após contacto.' },
       ]}
       relatedProducts={[
         { label: 'Drymat Anti-Humidade', path: '/products/drymat' },

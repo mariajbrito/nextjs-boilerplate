@@ -55,7 +55,7 @@ export default function CasaQuenteVeraoPage() {
         'Compatível com fachadas históricas e edifícios em reabilitação',
       ]}
       process={[
-        { title: 'Diagnóstico térmico ao imóvel', text: 'Análise da orientação solar, das superfícies expostas, do comportamento térmico e dos pontos de entrada de calor. Identificamos as zonas críticas a tratar.' },
+        { title: 'Diagnóstico térmico inicial', text: 'Análise da orientação solar, das superfícies expostas, do comportamento térmico e dos pontos de entrada de calor. Identificamos as zonas críticas a tratar.' },
         { title: 'Aplicação de ClimateCoating ThermoProtect', text: 'Aplicação do revestimento cerâmico nas fachadas e coberturas como uma tinta. A superfície reflete a radiação solar e a casa deixa de aquecer pelo exterior.' },
         { title: 'Instalação de bioclimatizadores', text: 'Instalação de bioclimatizadores nas divisões principais. O ar passa por filtros humidificados, é arrefecido por evaporação e distribuído pela divisão.' },
         { title: 'Otimização da ventilação', text: 'Aconselhamento sobre ventilação cruzada, melhor utilização de estores e momentos do dia para abrir e fechar a casa.' },

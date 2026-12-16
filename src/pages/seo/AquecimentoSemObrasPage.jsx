@@ -55,7 +55,7 @@ export default function AquecimentoSemObrasPage() {
         '100% compatível com painéis fotovoltaicos, para ainda mais poupança',
       ]}
       process={[
-        { title: 'Análise técnica gratuita', text: 'Visitamos o imóvel, medimos as divisões e identificamos perdas térmicas. Recomendamos a solução adequada para cada espaço.' },
+        { title: 'Avaliação inicial gratuita', text: 'Com as medidas das divisões, a planta e as fotos que nos enviar, identificamos as perdas térmicas e recomendamos a solução para cada espaço. Vamos ao imóvel quando o caso o justifica.' },
         { title: 'Escolha da solução', text: 'Painéis infravermelhos para divisões pontuais, Duotherm para aquecimento prolongado, piso radiante para casas de banho e cozinhas, ou combinação das três soluções.' },
         { title: 'Instalação rápida', text: 'A montagem demora tipicamente entre algumas horas e um dia, dependendo da escala. Sem obras de demolição, sem poeira, sem semanas de obras.' },
         { title: 'Configuração e ajustes', text: 'Programação de termóstatos, ajuste de potências por divisão e instruções de utilização. Apoio técnico contínuo após instalação.' },

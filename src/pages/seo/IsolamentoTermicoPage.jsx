@@ -55,7 +55,7 @@ export default function IsolamentoTermicoPage() {
         'Autolimpante e impermeável, sem necessidade de repintura frequente',
       ]}
       process={[
-        { title: 'Diagnóstico térmico', text: 'Visita técnica com avaliação de pontes térmicas, humidade e estado da fachada. Identificamos as zonas prioritárias de aplicação.' },
+        { title: 'Diagnóstico térmico', text: 'Avaliação das pontes térmicas, da humidade e do estado da fachada, a partir das fotos e das medidas que nos enviar. Identificamos as zonas prioritárias e, quando o caso o justifica, vemos a fachada no local.' },
         { title: 'Preparação da superfície', text: 'Limpeza, tratamento de fissuras e aplicação de primário onde necessário. A superfície fica pronta para receber o ClimateCoating.' },
         { title: 'Aplicação do ClimateCoating', text: 'Aplicação em duas a três demãos com rolo ou pincel. Em moradias tipo, demora entre 2 e 5 dias. Sem demolições, sem retirar mobília.' },
         { title: 'Acabamento e validação', text: 'Demão final, validação visual e térmica. Apoio técnico contínuo durante a garantia.' },
