@@ -213,7 +213,7 @@ export default function ContactPage() {
     <>
       <SEOHead
         title="Pedir Análise Gratuita ao Imóvel | Contactos"
-        description="Análise gratuita ao seu projeto de aquecimento, humidade ou arrefecimento. Fale connosco por WhatsApp, telefone ou email. Atendimento em todo o Portugal."
+        description="Avaliação inicial gratuita ao seu projeto de aquecimento, humidade ou arrefecimento. Fale connosco por WhatsApp, telefone ou email. Em todo o Portugal."
         canonical="/contact"
         schemas={[generateLocalBusinessSchema(), generateContactSchema()]}
       />

@@ -30,7 +30,7 @@ export default function SolamagicPage() {
     <>
       <SEOHead
         title="Aquecedor Infravermelhos para Esplanadas | Solamagic"
-        description="Aquecedores Solamagic para esplanadas, terraços e restaurantes. Calor imediato à prova de chuva, 92% de eficiência, made in Germany. Análise gratuita."
+        description="Solamagic para esplanadas, terraços e restaurantes. Calor imediato à prova de chuva, 92% de eficiência, made in Germany. Avaliação inicial gratuita."
         canonical="/products/solamagic"
         image="/Solamagic/aquecedorexterior.png"
         schemas={[

@@ -45,7 +45,7 @@ const FAQS_SIMULADOR = [
   },
   {
     question: 'Os valores do simulador são um orçamento?',
-    answer: 'Não. São uma estimativa baseada em faixas de preço de mercado e serve para comparar cenários, não para contratar. O valor fechado depende do estado da superfície, da acessibilidade e da área real medida no local, que confirmamos em visita.',
+    answer: 'Não. São uma estimativa baseada em faixas de preço de mercado e serve para comparar cenários, não para contratar. O valor fechado depende do estado da superfície, da acessibilidade e da área real medida no local, que confirmamos quando o caso o justifica.',
   },
 ];
 

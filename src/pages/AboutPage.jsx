@@ -93,7 +93,7 @@ export default function AboutPage() {
                     'Tecnologia alemã testada e certificada',
                     'Apoio pós-venda próximo e transparente',
                     'Entrega direta do fabricante',
-                    'Análise gratuita sem compromisso',
+                    'Avaliação inicial gratuita, sem compromisso',
                   ].map((v, i) => (
                     <div key={i} className="flex items-center gap-3 text-sm text-gray-700">
                       <CheckCircle2 className="w-4 h-4 text-orange-500 flex-shrink-0" />{v}

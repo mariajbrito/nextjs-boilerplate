@@ -252,7 +252,7 @@ export const generateContactSchema = () => {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     'name': `Contacto ${COMPANY.name}`,
-    'description': 'Contacte-nos para orçamentos, aconselhamento técnico e avaliações gratuitas.',
+    'description': 'Contacte-nos para orçamentos, aconselhamento técnico e avaliação inicial gratuita.',
     'url': `${COMPANY.baseUrl}/contact`,
   };
 };
