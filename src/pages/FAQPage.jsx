@@ -131,7 +131,7 @@ const FAQS = [
   {
     cat: 'interior',
     q: 'Os radiadores Duotherm são difíceis de instalar?',
-    a: 'Não. Não requerem instalação invasiva, basta fixar na parede e ligar à corrente. Incluem termostato para controlo preciso de temperatura. Não necessitam de manutenção (apenas ligar/desligar) e têm garantia de fábrica de 10 anos.',
+    a: 'Não. Não requerem instalação invasiva, basta fixar na parede e ligar à corrente. Incluem termostato para controlo preciso de temperatura. Não necessitam de manutenção (apenas ligar/desligar).',
   },
   {
     cat: 'interior',

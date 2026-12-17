@@ -43,7 +43,7 @@ const BENEFITS = [
   {
     icon: Wrench,
     title: 'Manutenção mínima',
-    text: 'Anodização espessa e resistente à corrosão, com garantia premium de substituição completa do aparelho.',
+    text: 'Anodização espessa e resistente à corrosão, com garantia de 3 anos.',
   },
 ];
 

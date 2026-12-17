@@ -393,8 +393,8 @@ const ReduceHeatingCostsPage = () => {
                 <div className="p-5 bg-orange-50 border border-orange-200 rounded-xl">
                   <p className="text-sm text-gray-700">
                     {isPt
-                      ? 'Operamos em todo o território português continental e ilhas, com equipe técnica especializada, garantia de serviço e suporte local em cada região.'
-                      : 'We operate throughout mainland Portugal and islands, with specialized technical team, service warranty and local support in each region.'}
+                      ? 'Operamos em todo o território português continental e ilhas, com equipe técnica especializada e suporte técnico local em cada região.'
+                      : 'We operate throughout mainland Portugal and islands, with a specialized technical team and local technical support in each region.'}
                   </p>
                   <Link to="/algarve" className="text-orange-600 font-semibold mt-3 inline-flex items-center gap-2 hover:text-orange-700 transition-colors">
                     {isPt ? 'Ver soluções no Algarve' : 'View Algarve solutions'} <ArrowRight className="w-4 h-4" />

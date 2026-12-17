@@ -263,13 +263,13 @@ const OutdoorComfortPage = () => {
                     { t: 'Plano técnico personalizado', d: 'Calculamos a potência total necessária, número e disposição dos aquecedores, e estimamos consumo por mês.' },
                     { t: 'Estudo de retorno do investimento', d: 'Apresentamos uma estimativa de ROI baseada na ocupação atual da esplanada e no aumento esperado pela extensão da época.' },
                     { t: 'Instalação rápida', d: 'Em 1 a 3 dias, sem obras. Os aquecedores ficam fixados em parede, pilar ou suporte, com ligação elétrica padrão.' },
-                    { t: 'Apoio pós-venda', d: 'Garantia, manutenção e substituição de lâmpadas. Estamos cá quando precisar.' },
+                    { t: 'Apoio pós-venda', d: 'Garantia do fabricante, manutenção e substituição de lâmpadas. Estamos cá quando precisar.' },
                   ] : [
                     { t: 'Free initial assessment', d: 'With photos and the patio measurements we look at wind exposure, mounting points and electrical access, and discuss customer type and usage hours. We measure on site where the case warrants it.' },
                     { t: 'Tailored technical plan', d: 'We calculate total power required, number and layout of heaters, and estimate monthly consumption.' },
                     { t: 'ROI study', d: 'We present an ROI estimate based on current patio occupancy and expected gain from extending the season.' },
                     { t: 'Fast installation', d: 'In 1 to 3 days, no construction. Heaters mount on wall, pillar or stand, standard electrical connection.' },
-                    { t: 'After-sales support', d: 'Warranty, maintenance and lamp replacement. We are here when you need us.' },
+                    { t: 'After-sales support', d: 'Manufacturer warranty, maintenance and lamp replacement. We are here when you need us.' },
                   ]).map((s, i) => (
                     <li key={i} className="flex gap-4 p-4 bg-white border border-gray-200 rounded-xl">
                       <div className="w-8 h-8 bg-orange-600 text-white rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">{i + 1}</div>

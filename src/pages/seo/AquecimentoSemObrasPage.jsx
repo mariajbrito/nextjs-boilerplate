@@ -67,7 +67,7 @@ export default function AquecimentoSemObrasPage() {
         { question: 'É possível instalar piso radiante em casa já habitada?', answer: 'Sim. O piso radiante eléctrico fino, que utilizamos, tem apenas 1 a 3 mm de espessura e instala-se sobre o pavimento existente, em poucas horas. Não precisa de tirar móveis durante semanas nem fazer demolições.' },
         { question: 'O aquecimento sem obras funciona bem em apartamentos antigos?', answer: 'Sim. Estas soluções foram pensadas exactamente para apartamentos antigos, casas arrendadas e edifícios sem isolamento. Como dispensam tubagens, podem ser instaladas em qualquer divisão.' },
         { question: 'É compatível com painéis fotovoltaicos?', answer: 'Totalmente. Todas as nossas soluções de aquecimento sem obras funcionam a eletricidade, pelo que se alimentam directamente de painéis solares. Combinando os dois, o custo operacional do aquecimento aproxima-se de zero.' },
-        { question: 'Tem garantia?', answer: 'Sim. Os equipamentos têm garantia entre 2 e 10 anos, dependendo do modelo. Os painéis ComfortSun Deluxe e Duotherm têm vida útil estimada superior a 25 anos.' },
+        { question: 'Tem garantia?', answer: 'Sim. Cada equipamento tem a garantia do fabricante: 3 anos nos painéis infravermelhos e 10 anos nos Duotherm.' },
         { question: 'É preciso autorização do senhorio para instalar?', answer: 'Em apartamentos arrendados, normalmente não. Painéis infravermelhos e biolareiras são removíveis e não causam alterações estruturais. Para piso radiante recomendamos verificar com o senhorio, embora a instalação seja reversível.' },
       ]}
       relatedProducts={[

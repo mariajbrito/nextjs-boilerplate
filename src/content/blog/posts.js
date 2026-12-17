@@ -109,7 +109,7 @@ export const POSTS = [
       {
         question: 'Quanta manutenção vou ter pela frente?',
         answer:
-          'Nos aquecedores elétricos de infravermelhos não há peças móveis nem manutenção regular. Não há botijas para trocar nem queimador para inspecionar. Os SRP eWave têm anodização espessa e resistente à corrosão, com garantia de substituição completa do aparelho.',
+          'Nos aquecedores elétricos de infravermelhos não há peças móveis nem manutenção regular. Não há botijas para trocar nem queimador para inspecionar. Os SRP eWave têm anodização espessa e resistente à corrosão, com garantia de 3 anos.',
       },
     ],
   },

@@ -296,8 +296,8 @@ const SustainableBusinessPage = () => {
                       num: 4,
                       title: isPt ? 'Instalação e Certificação' : 'Installation & Certification',
                       desc: isPt
-                        ? 'Implementação profissional com garantias. Emissão de certificados de eficiência energética e documentação ESG.'
-                        : 'Professional implementation with warranties. Issue of energy efficiency certificates and ESG documentation.',
+                        ? 'Implementação profissional, com a garantia do fabricante nos equipamentos. Emissão de certificados de eficiência energética e documentação ESG.'
+                        : 'Professional implementation, with the manufacturer warranty on the equipment. Issue of energy efficiency certificates and ESG documentation.',
                     },
                     {
                       num: 5,

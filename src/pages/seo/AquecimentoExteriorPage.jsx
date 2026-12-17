@@ -76,7 +76,7 @@ export default function AquecimentoExteriorPage() {
         { question: 'É possível instalar em varandas residenciais?', answer: 'Sim. Temos modelos compactos para varandas e terraços residenciais, com instalação discreta na parede ou no tecto. ComfortSun Deluxe e Polivalente são as opções típicas.' },
         { question: 'A instalação é fixa ou móvel?', answer: 'Maioritariamente fixa, em parede ou tecto, mas também existem modelos com tripé ou pendurados, para utilizações temporárias ou eventos. Recomendamos a fixa para hotelaria.' },
         { question: 'Aquecedores Solamagic emitem luz?', answer: 'Sim, uma luz quente discreta com tonalidade âmbar (modelos Eco) ou branca (modelos Pure). Pode ser ajustada com filtros opcionais. Muitos clientes valorizam a luz como elemento ambiental adicional.' },
-        { question: 'Que garantia oferecem?', answer: 'Solamagic tem garantia de 2 anos no equipamento, com lâmpadas de longa duração (até 8000 horas). ComfortSun varia entre 2 e 5 anos conforme modelo. Apoio técnico em todo o Portugal.' },
+        { question: 'Que garantia oferecem?', answer: 'Os aparelhos Solamagic e ComfortSun têm 3 anos de garantia do fabricante. As lâmpadas são de longa duração (até 8000 horas). Apoio técnico em todo o Portugal.' },
       ]}
       relatedProducts={[
         { label: 'Solamagic Premium', path: '/products/solamagic' },
