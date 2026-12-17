@@ -21,7 +21,7 @@ export default function DrymatPage() {
     <>
       <SEOHead
         title="Eliminar Humidade Ascendente nas Paredes Sem Obras | Drymat"
-        description="Drymat seca paredes com humidade ascendente sem obras. Tecnologia alemã, redução de 80 a 100% em 2 a 6 meses, garantia 10 anos. Avaliação inicial gratuita."
+        description="Drymat seca paredes com humidade ascendente sem obras. Tecnologia alemã, redução de 80 a 100% da humidade, sem químicos. Avaliação inicial gratuita."
         canonical="/products/drymat"
         image="/Drymat/Eliminarhumidadeparedes.png"
         schemas={[
