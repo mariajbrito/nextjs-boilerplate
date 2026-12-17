@@ -80,6 +80,11 @@ export default function HumidadeParedesPage() {
         { label: 'Melhoramento térmico', path: '/isolamento-termico' },
         { label: 'Reduzir custos de aquecimento', path: '/reduzir-custos-aquecimento' },
       ]}
+      paginaIrma={{
+        frase: 'Para perceber que tipo de humidade tem, veja',
+        to: '/solutions/eliminate-moisture',
+        label: 'Como Distinguir os Tipos de Humidade nas Paredes',
+      }}
       serviceName="Tratamento de humidade nas paredes sem obras"
       serviceType="Tratamento de humidade ascendente, condensação e infiltrações"
     />

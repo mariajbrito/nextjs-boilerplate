@@ -17,15 +17,21 @@ const EliminateWallMoisturePage = () => {
 
   const isPt = language === 'pt';
   const title = isPt ? 'Eliminar Humidade nas Paredes' : 'Eliminate Wall Moisture';
+  /* O h1 anuncia o que esta pagina faz e a irma nao: distinguir as causas umas
+     das outras. O title curto continua a ser o nome da pagina no breadcrumb,
+     no BreadcrumbList e no alt do hero. */
+  const h1 = isPt
+    ? 'Como Distinguir os Tipos de Humidade nas Paredes'
+    : 'How to Tell Apart the Types of Wall Moisture';
   // Esta pagina fica com o cluster informativo (humidade ascendente, capilaridade,
   // condensacao, salitre). O termo de cabeca 'humidade nas paredes' pertence a
   // /humidade-nas-paredes, para as duas nao competirem pelo mesmo resultado.
   const metaTitle = isPt
-    ? 'Humidade Ascendente e Capilaridade: Causas e Tratamento'
-    : 'Rising Damp and Capillary Moisture: Causes and Treatment';
+    ? 'Tipos de Humidade: Ascendente, Capilaridade e Condensação'
+    : 'Types of Moisture: Rising Damp, Capillary and Condensation';
   const desc = isPt
-    ? 'Humidade ascendente, infiltração por capilaridade, condensação e salitre: como distinguir cada causa e que tratamento aplicar. Drymat reduz 80 a 100% em 2 a 6 meses, sem obras.'
-    : 'Solution for ascending moisture, saltpeter and condensation without renovation. Drymat reduces wall moisture by 80 to 100% in 2 to 6 months, with ClimateCoating support.';
+    ? 'Humidade ascendente, capilaridade, condensação ou infiltração? Saiba como distinguir cada causa e que tratamento se aplica. Avaliação inicial gratuita.'
+    : 'Rising damp, capillary moisture, condensation or infiltration? Learn how to tell each cause apart and which treatment applies. Free initial assessment.';
 
   const faqs = isPt ? [
     { question: 'O que é a humidade ascendente?', answer: 'É a água que sobe pelas paredes a partir do solo, por capilaridade. É o tipo de humidade mais difícil de tratar e o mais frequente em edifícios antigos ou em zonas húmidas como o litoral.' },
@@ -106,7 +112,7 @@ const EliminateWallMoisturePage = () => {
             />
             </div>
             <div className="flex-1 flex flex-col items-center justify-center text-center px-4 pb-8">
-            <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight drop-shadow-lg">{title}</h1>
+            <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight drop-shadow-lg">{h1}</h1>
           </div>
           </div>
         </div>
@@ -363,8 +369,8 @@ const EliminateWallMoisturePage = () => {
       {isPt ? (
         <PaginaIrma
           to="/humidade-nas-paredes"
-          label="Ver tratamento de humidade nas paredes"
-          texto="Esta página explica as causas da humidade e como se distinguem. Se o que procura é resolver o problema numa casa concreta, com avaliação do caso e orçamento, a página de tratamento de humidade nas paredes cobre o serviço, as zonas onde trabalhamos e os prazos de resultado."
+          label="Humidade nas Paredes: Causas, Sinais e Solução Sem Obras"
+          texto="Esta página explica como se distinguem os tipos de humidade e que tratamento se aplica a cada um. Para tratar a humidade numa casa concreta, veja:"
         />
       ) : null}
     </>
