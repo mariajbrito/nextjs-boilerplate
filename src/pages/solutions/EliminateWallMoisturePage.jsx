@@ -257,13 +257,13 @@ const EliminateWallMoisturePage = () => {
                 </h2>
                 <ol className="space-y-3">
                   {(isPt ? [
-                    { t: 'Avaliação inicial gratuita', d: 'Com fotos, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
+                    { t: 'Avaliação inicial gratuita', d: 'Antes de propor o Drymat, avaliamos se o seu caso é de humidade ascendente, que é o problema que o sistema resolve. Com fotos, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
                     { t: 'Instalação do Drymat', d: 'Em poucas horas, sem obras. O equipamento é fixado a uma parede e ligado à corrente. Não há fios pelas divisões nem demolições.' },
                     { t: 'Secagem progressiva', d: 'O Drymat inverte a capilaridade e a água deixa de subir. Os primeiros efeitos notam-se ao fim de alguns meses. Acompanhamos a evolução com medições.' },
                     { t: 'Aplicação de ClimateCoating (opcional)', d: 'Quando a parede já está seca, aplica-se ClimateCoating como tinta interior para regular a humidade do ar e reforçar o conforto térmico.' },
                     { t: 'Acompanhamento técnico', d: 'Acompanhamos a secagem com medições periódicas e ficamos disponíveis para rever o caso.' },
                   ] : [
-                    { t: 'Free initial assessment', d: 'With photos, the floor plan and the measurements we identify the type of problem and deliver a tailored plan and quote, no commitment. On-site moisture measurement happens where the case warrants it.' },
+                    { t: 'Free initial assessment', d: 'Before proposing Drymat, we assess whether your case is rising damp, which is the problem the system solves. With photos, the floor plan and the measurements we identify the type of problem and deliver a tailored plan and quote, no commitment. On-site moisture measurement happens where the case warrants it.' },
                     { t: 'Drymat installation', d: 'A few hours, no construction. The device is mounted on a wall and connected to power. No wires across rooms, no demolition.' },
                     { t: 'Progressive drying', d: 'Drymat reverses capillary action and water stops rising. The first effects show after a few months. We monitor progress with measurements.' },
                     { t: 'ClimateCoating application (optional)', d: 'Once the wall is dry, ClimateCoating is applied as interior paint to regulate humidity and improve thermal comfort.' },

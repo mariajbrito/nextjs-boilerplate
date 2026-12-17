@@ -54,7 +54,7 @@ export default function HumidadeParedesPage() {
         'Eficiência energética melhorada após a parede secar',
       ]}
       process={[
-        { title: 'Avaliação inicial gratuita', text: 'Com fotos das manchas, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
+        { title: 'Avaliação inicial gratuita', text: 'Antes de propor o Drymat, avaliamos se o seu caso é de humidade ascendente, que é o problema que o sistema resolve. Com fotos das manchas, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
         { title: 'Instalação do Drymat', text: 'O equipamento é fixado a uma parede interior e ligado à corrente. Não há fios espalhados pelas divisões nem perfurações estruturais. Demora poucas horas.' },
         { title: 'Secagem progressiva', text: 'O Drymat inverte a capilaridade, a água deixa de subir e a parede vai secando. Os primeiros efeitos notam-se ao fim de alguns meses. Acompanhamos com medições periódicas.' },
         { title: 'Aplicação de ClimateCoating', text: 'Com a parede seca, aplicamos o revestimento cerâmico como uma tinta interior. Regula a humidade do ar e reforça o conforto térmico.' },
