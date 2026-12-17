@@ -40,7 +40,6 @@ const EliminateWallMoisturePage = () => {
     { question: 'O Drymat funciona em edifícios antigos e casas em reabilitação?', answer: 'Sim, é especialmente eficaz em edifícios históricos e em reabilitação, porque não exige demolição nem injeções químicas que poderiam danificar a estrutura.' },
     { question: 'É necessário fazer obras para instalar o Drymat?', answer: 'Não. O sistema Drymat é instalado numa parede em poucas horas, sem demolição. O ClimateCoating, quando aplicado posteriormente, funciona como uma tinta normal.' },
     { question: 'Como elimino o salitre e o cheiro a mofo nas paredes?', answer: 'A causa do salitre e do cheiro a mofo é a humidade. Com a parede a secar, o salitre deixa de se formar e o cheiro vai desaparecendo. O salitre que já está na parede tem de ser raspado e a parede pintada depois de seca.' },
-    { question: 'Qual é a garantia do tratamento?', answer: 'O sistema Drymat tem garantia de 10 anos. O ClimateCoating tem garantia superior a 15 anos.' },
     { question: 'Atendem no Algarve, Lisboa e Porto?', answer: 'Sim. Estamos sediados no Algarve, com cobertura nacional, e instalamos em todo o Portugal continental e ilhas. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica.' },
   ] : [
     { question: 'What is ascending moisture?', answer: 'It is water rising through walls from the ground, by capillary action. It is the most difficult type of moisture to treat and the most common in older buildings or coastal areas.' },
@@ -49,7 +48,6 @@ const EliminateWallMoisturePage = () => {
     { question: 'Does Drymat work in old buildings under rehabilitation?', answer: 'Yes, it is especially effective in historic and rehabilitation buildings, with no demolition or chemical injections that could damage the structure.' },
     { question: 'Is construction work needed?', answer: 'No. The Drymat system is installed in a few hours without demolition. ClimateCoating is then applied like a normal paint.' },
     { question: 'How do I eliminate saltpeter and mold smell?', answer: 'Saltpeter and mold smell are caused by moisture. As the wall dries, saltpeter stops forming and the smell fades. Saltpeter already on the wall has to be scraped off and the wall repainted once it is dry.' },
-    { question: 'What is the warranty?', answer: 'The Drymat system has a 10-year warranty. ClimateCoating has a warranty of over 15 years.' },
     { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide, including mainland Portugal, the Azores and Madeira. The initial assessment is free and usually done remotely, and we travel to the site where the case warrants it.' },
   ];
 
@@ -59,9 +57,9 @@ const EliminateWallMoisturePage = () => {
 
   const results = [
     { icon: TrendingDown, value: '80-100%', label: isPt ? 'Redução humidade' : 'Moisture reduction' },
-    { icon: Shield,       value: '10 anos', label: isPt ? 'Garantia DRYMAT' : 'DRYMAT warranty' },
-    { icon: Droplet,      value: '2-6 meses', label: isPt ? 'Resultados visíveis' : 'Visible results' },
-    { icon: CheckCircle2, value: '0 obras', label: isPt ? 'Sem demolição' : 'No demolition' },
+    { icon: CheckCircle2, value: isPt ? 'Sem obras' : 'No works', label: isPt ? 'Sem demolição' : 'No demolition' },
+    { icon: Droplet,      value: isPt ? 'Alguns meses' : 'A few months', label: isPt ? 'Primeiros efeitos' : 'First effects' },
+    { icon: Shield,       value: isPt ? 'Nacional' : 'Nationwide', label: isPt ? 'Cobertura' : 'Coverage' },
   ];
 
   return (
@@ -263,13 +261,13 @@ const EliminateWallMoisturePage = () => {
                     { t: 'Instalação do Drymat', d: 'Em poucas horas, sem obras. O equipamento é fixado a uma parede e ligado à corrente. Não há fios pelas divisões nem demolições.' },
                     { t: 'Secagem progressiva', d: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade e a água deixa de subir. Acompanhamos a evolução com medições.' },
                     { t: 'Aplicação de ClimateCoating (opcional)', d: 'Quando a parede já está seca, aplica-se ClimateCoating como tinta interior para regular a humidade do ar e reforçar o conforto térmico.' },
-                    { t: 'Acompanhamento e garantia', d: 'Apoio técnico durante 10 anos no Drymat e 15 anos no ClimateCoating. Se a humidade voltar, voltamos.' },
+                    { t: 'Acompanhamento técnico', d: 'Acompanhamos a secagem com medições periódicas e ficamos disponíveis para rever o caso.' },
                   ] : [
                     { t: 'Free initial assessment', d: 'With photos, the floor plan and the measurements we identify the type of problem and deliver a tailored plan and quote, no commitment. On-site moisture measurement happens where the case warrants it.' },
                     { t: 'Drymat installation', d: 'A few hours, no construction. The device is mounted on a wall and connected to power. No wires across rooms, no demolition.' },
                     { t: 'Progressive drying', d: 'Over 2 to 6 months, Drymat reverses capillary action. We monitor progress with measurements.' },
                     { t: 'ClimateCoating application (optional)', d: 'Once the wall is dry, ClimateCoating is applied as interior paint to regulate humidity and improve thermal comfort.' },
-                    { t: 'Follow-up and warranty', d: '10-year Drymat warranty and 15-year ClimateCoating warranty. If moisture returns, we return.' },
+                    { t: 'Technical follow-up', d: 'We monitor the drying with periodic measurements and stay available to review the case.' },
                   ]).map((s, i) => (
                     <li key={i} className="flex gap-4 p-4 bg-white border border-gray-200 rounded-xl">
                       <div className="w-8 h-8 bg-orange-600 text-white rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">{i + 1}</div>
@@ -344,7 +342,7 @@ const EliminateWallMoisturePage = () => {
                 <div className="mt-4 pt-4 border-t border-orange-500 space-y-2 text-sm text-orange-100">
                   <div>✓ {isPt ? 'Resposta em 24h' : 'Response in 24h'}</div>
                   <div>✓ {isPt ? 'Orçamento sem obras' : 'Quote without construction'}</div>
-                  <div>✓ {isPt ? 'Garantia de 10 anos' : '10-year warranty'}</div>
+                  <div>✓ {isPt ? 'Acompanhamento técnico' : 'Technical follow-up'}</div>
                 </div>
               </div>
 

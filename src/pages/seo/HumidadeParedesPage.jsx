@@ -51,7 +51,6 @@ export default function HumidadeParedesPage() {
         'Instalação em poucas horas, sem obras pesadas',
         'Sem injecções químicas e sem demolição',
         'Compatível com edifícios históricos e em reabilitação',
-        'Garantia de 10 anos no sistema Drymat',
         'Eficiência energética melhorada após a parede secar',
       ]}
       process={[
@@ -59,7 +58,7 @@ export default function HumidadeParedesPage() {
         { title: 'Instalação do Drymat', text: 'O equipamento é fixado a uma parede interior e ligado à corrente. Não há fios espalhados pelas divisões nem perfurações estruturais. Demora poucas horas.' },
         { title: 'Secagem progressiva', text: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade. A água deixa de subir e a parede vai secando. Acompanhamos com medições periódicas.' },
         { title: 'Aplicação de ClimateCoating', text: 'Com a parede seca, aplicamos o revestimento cerâmico como uma tinta interior. Regula a humidade do ar e reforça o conforto térmico.' },
-        { title: 'Acompanhamento e garantia', text: 'Drymat com garantia de 10 anos e ClimateCoating com garantia superior a 15 anos. Se o problema voltar, voltamos.' },
+        { title: 'Acompanhamento técnico', text: 'Acompanhamos a secagem com medições periódicas e ficamos disponíveis para rever o caso sempre que for preciso.' },
       ]}
       faqs={[
         { question: 'Como sei se tenho humidade ascendente ou apenas condensação?', answer: 'A humidade ascendente aparece sempre na zona inferior das paredes, até cerca de 1,5 metros de altura, com manchas horizontais, salitre branco e tinta a descascar. A condensação aparece em cantos, tetos, atrás de móveis e perto de janelas, normalmente em zonas pouco ventiladas, e melhora temporariamente com ventilação.' },

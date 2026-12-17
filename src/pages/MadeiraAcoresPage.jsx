@@ -61,7 +61,7 @@ const FAQS = [
   },
   {
     question: 'Os equipamentos são adequados a casas junto ao mar?',
-    answer: 'Sim. Os aquecedores Solamagic e ComfortSun têm versões para ambientes corrosivos (estrutura em alumínio e aço inox). O ClimateCoating é resistente à maresia e ao salitre, com garantia superior a 15 anos.',
+    answer: 'Sim. Os aquecedores Solamagic e ComfortSun têm versões para ambientes corrosivos (estrutura em alumínio e aço inox). O ClimateCoating é resistente à maresia e ao salitre.',
   },
 ];
 

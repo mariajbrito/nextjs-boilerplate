@@ -51,14 +51,13 @@ export default function IsolamentoTermicoPage() {
         'Compatível com fachadas históricas e edifícios em reabilitação',
         'Reduz perdas térmicas no inverno e ganhos solares no verão',
         'Regula humidade do ar interior, anti-condensação',
-        'Garantia superior a 15 anos, com durabilidade comprovada acima de 20 anos',
         'Autolimpante e impermeável, sem necessidade de repintura frequente',
       ]}
       process={[
         { title: 'Diagnóstico térmico', text: 'Avaliação das pontes térmicas, da humidade e do estado da fachada, a partir das fotos e das medidas que nos enviar. Identificamos as zonas prioritárias e, quando o caso o justifica, vemos a fachada no local.' },
         { title: 'Preparação da superfície', text: 'Limpeza, tratamento de fissuras e aplicação de primário onde necessário. A superfície fica pronta para receber o ClimateCoating.' },
         { title: 'Aplicação do ClimateCoating', text: 'Aplicação em duas a três demãos com rolo ou pincel. Em moradias tipo, demora entre 2 e 5 dias. Sem demolições, sem retirar mobília.' },
-        { title: 'Acabamento e validação', text: 'Demão final, validação visual e térmica. Apoio técnico contínuo durante a garantia.' },
+        { title: 'Acabamento e validação', text: 'Demão final, validação visual e térmica. Apoio técnico depois da aplicação.' },
       ]}
       faqs={[
         { question: 'O ClimateCoating substitui um cápoto?', answer: 'Não. Um cápoto acrescenta uma camada espessa de material isolante, e é isso que lhe dá resistência térmica; o ClimateCoating não tem essa camada. É um revestimento de melhoramento térmico, aplicado como tinta, que contribui para o conforto térmico e para a melhoria do ambiente interior. São coisas diferentes e resolvem problemas diferentes.' },

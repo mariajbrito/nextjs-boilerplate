@@ -87,8 +87,8 @@ export default function MaisUmBlogueEEsteFaziaMesmoFalta() {
         <section className="exemplo">
           <h3>Eliminação de salitre e humidade ascendente</h3>
           <p>
-            Salitre derivado de humidade ascendente? Temos uma solução com sucesso garantido,
-            sem sequer precisar de obras! Disponível no mercado há mais de 20 anos.
+            Salitre derivado de humidade ascendente? Temos uma solução que dispensa
+            obras! Disponível no mercado há mais de 20 anos.
           </p>
           <VerMais to="/products/drymat">Ver o Drymat anti-humidade</VerMais>
         </section>

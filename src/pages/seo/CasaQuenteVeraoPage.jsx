@@ -51,7 +51,6 @@ export default function CasaQuenteVeraoPage() {
         'Consumo eléctrico até 80% inferior ao do AC tradicional',
         'Sem gases refrigerantes (HFC) e sem impacto na camada de ozono',
         'Ar fresco e humidificado, não seco como o de aparelhos de AC',
-        'ClimateCoating com garantia superior a 15 anos',
         'Compatível com fachadas históricas e edifícios em reabilitação',
       ]}
       process={[
