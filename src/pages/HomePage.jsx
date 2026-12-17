@@ -265,10 +265,26 @@ function CountUp({ target, suffix = '' }) {
   const [count, setCount] = useState(target);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
+  /* Uma caixa que ja estava a vista no primeiro render nao anima: por mais
+     curta que seja a janela, mostrar 25 e saltar para 0 a frente da pessoa e
+     pior do que nao contar. So contam as que entram por scroll, e essas vao a
+     zero enquanto ainda estao fora do ecra, onde ninguem ve a mudanca.
+
+     E useEffect e nao useLayoutEffect de proposito: o useLayoutEffect avisa na
+     consola durante a pre-renderizacao no servidor, e aqui a medicao nao
+     precisa de acontecer antes da pintura, porque so mexe no que esta fora de
+     vista. */
+  const animar = useRef(false);
   useEffect(() => {
-    if (!inView) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const el = ref.current;
+    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) return;
+    animar.current = true;
     setCount(0);
+  }, []);
+  useEffect(() => {
+    if (!inView || !animar.current) return;
     let n = 0;
     const step = target / 90;
     const t = setInterval(() => {
