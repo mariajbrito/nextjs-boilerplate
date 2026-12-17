@@ -75,7 +75,7 @@ export default function AboutPage() {
                 {[
                   { n: '2018', label: 'Ano de fundação' },
                   { n: '25+', label: 'Anos de experiência do fundador' },
-                  { n: '3', label: 'Clientes de referência' },
+                  { n: '3', label: 'Clientes de referência, entre mais de 10 nacionais' },
                   { n: '7', label: 'Marcas representadas' },
                 ].map(s => (
                   <div key={s.n} className="bg-white border border-gray-200 rounded-2xl p-5 text-center">
