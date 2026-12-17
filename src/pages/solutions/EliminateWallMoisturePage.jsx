@@ -39,7 +39,7 @@ const EliminateWallMoisturePage = () => {
     { question: 'Quanto tempo demora a eliminar a humidade nas paredes?', answer: 'Em 2 a 6 meses observa-se uma redução de 80 a 100% da humidade nas paredes. O Drymat atua continuamente e a parede vai secando progressivamente.' },
     { question: 'O Drymat funciona em edifícios antigos e casas em reabilitação?', answer: 'Sim, é especialmente eficaz em edifícios históricos e em reabilitação, porque não exige demolição nem injeções químicas que poderiam danificar a estrutura.' },
     { question: 'É necessário fazer obras para instalar o Drymat?', answer: 'Não. O sistema Drymat é instalado numa parede em poucas horas, sem demolição. O ClimateCoating, quando aplicado posteriormente, funciona como uma tinta normal.' },
-    { question: 'Como elimino o salitre e o cheiro a mofo nas paredes?', answer: 'A causa do salitre e do cheiro a mofo é a humidade. Eliminada a humidade ascendente com Drymat, o salitre deixa de aparecer e o cheiro desaparece em poucos meses.' },
+    { question: 'Como elimino o salitre e o cheiro a mofo nas paredes?', answer: 'A causa do salitre e do cheiro a mofo é a humidade. Com a parede a secar, o salitre deixa de se formar e o cheiro vai desaparecendo. O salitre que já está na parede tem de ser raspado e a parede pintada depois de seca.' },
     { question: 'Qual é a garantia do tratamento?', answer: 'O sistema Drymat tem garantia de 10 anos. O ClimateCoating tem garantia superior a 15 anos.' },
     { question: 'Atendem no Algarve, Lisboa e Porto?', answer: 'Sim. Estamos sediados no Algarve, com cobertura nacional, e instalamos em todo o Portugal continental e ilhas. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica.' },
   ] : [
@@ -48,7 +48,7 @@ const EliminateWallMoisturePage = () => {
     { question: 'How long does it take to eliminate wall moisture?', answer: 'In 2 to 6 months you will see an 80 to 100% reduction. Drymat acts continuously and the wall dries progressively.' },
     { question: 'Does Drymat work in old buildings under rehabilitation?', answer: 'Yes, it is especially effective in historic and rehabilitation buildings, with no demolition or chemical injections that could damage the structure.' },
     { question: 'Is construction work needed?', answer: 'No. The Drymat system is installed in a few hours without demolition. ClimateCoating is then applied like a normal paint.' },
-    { question: 'How do I eliminate saltpeter and mold smell?', answer: 'Saltpeter and mold smell are caused by moisture. Once moisture is eliminated, both disappear within a few months.' },
+    { question: 'How do I eliminate saltpeter and mold smell?', answer: 'Saltpeter and mold smell are caused by moisture. As the wall dries, saltpeter stops forming and the smell fades. Saltpeter already on the wall has to be scraped off and the wall repainted once it is dry.' },
     { question: 'What is the warranty?', answer: 'The Drymat system has a 10-year warranty. ClimateCoating has a warranty of over 15 years.' },
     { question: 'Do you serve all of Portugal?', answer: 'Yes. We are based in the Algarve and operate nationwide, including mainland Portugal, the Azores and Madeira. The initial assessment is free and usually done remotely, and we travel to the site where the case warrants it.' },
   ];

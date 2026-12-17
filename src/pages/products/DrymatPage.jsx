@@ -14,7 +14,7 @@ export default function DrymatPage() {
   const how = [
     { step: '1', title: 'Instalação', text: 'O aparelho é colocado estrategicamente numa das paredes com humidade ascendente. Sem obras, sem demolições.' },
     { step: '2', title: 'Ação', text: 'O equipamento altera a polaridade da água existente dentro das paredes. Como resultado dessa mudança, a humidade que subia começa a descer e volta para a terra. Após alguns meses, as paredes ficam secas.' },
-    { step: '3', title: 'Resultado', text: 'Após alguns meses as paredes ficam progressivamente secas. Redução de 80 a 100% da humidade ascendente. Em Portugal existem mais de 500 casos de sucesso!' },
+    { step: '3', title: 'Resultado', text: 'Após alguns meses as paredes ficam progressivamente secas. Redução de 80 a 100% da humidade ascendente. Com a parede seca, o salitre deixa de se formar; o que já existe raspa-se e a parede pinta-se.' },
   ];
 
   return (
