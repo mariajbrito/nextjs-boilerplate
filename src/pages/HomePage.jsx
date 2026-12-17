@@ -360,7 +360,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     question: 'Como elimino humidade ascendente nas paredes sem obras?',
-    answer: 'O sistema austríaco Drymat elimina humidade ascendente através de frequência eletromagnética, sem demolições, sem químicos e sem injecções. A instalação demora poucas horas e a parede seca progressivamente. Os primeiros efeitos notam-se ao fim de alguns meses e a secagem completa depende do caso.',
+    answer: 'O sistema alemão Drymat elimina humidade ascendente através de frequência eletromagnética, sem demolições, sem químicos e sem injecções. A instalação demora poucas horas e a parede seca progressivamente. Os primeiros efeitos notam-se ao fim de alguns meses e a secagem completa depende do caso.',
   },
   {
     question: 'É possível melhorar o conforto térmico de uma casa sem fazer obras na fachada?',

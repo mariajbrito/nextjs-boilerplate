@@ -191,8 +191,8 @@ const EliminateWallMoisturePage = () => {
                       <h3 className="font-bold text-gray-900 mb-1">DRYMAT</h3>
                       <p className="text-sm text-gray-600">
                         {isPt
-                          ? 'Sistema austríaco de frequência eletromagnética que inverte o movimento capilar da água nas paredes. Sem obras, sem demolições.'
-                          : 'Austrian electromagnetic frequency system that reverses capillary water movement in walls. No construction, no demolition.'}
+                          ? 'Sistema alemão de frequência eletromagnética que inverte o movimento capilar da água nas paredes. Sem obras, sem demolições.'
+                          : 'German electromagnetic frequency system that reverses capillary water movement in walls. No construction, no demolition.'}
                       </p>
                     </div>
                   </div>

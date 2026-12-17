@@ -45,7 +45,7 @@ export default function HumidadeParedesPage() {
         'Desvalorização do imóvel à venda ou para arrendamento',
         'Em casos avançados, comprometimento estrutural e necessidade de obras profundas',
       ]}
-      solution="A solução começa por identificar corretamente o tipo de humidade. Para humidade ascendente trabalhamos com o sistema austríaco Drymat, que inverte o movimento capilar da água através de frequência eletromagnética. Não exige demolições, injecções químicas ou perfurações na parede. Para condensação e regulação do ar interior aplicamos o revestimento cerâmico ClimateCoating, que melhora o conforto térmico e mantém a humidade do ar próxima dos 55%. Para infiltrações exteriores aplicamos o ClimateCoating ThermoProtect na fachada, criando uma membrana impermeável e respirável."
+      solution="A solução começa por identificar corretamente o tipo de humidade. Para humidade ascendente trabalhamos com o sistema alemão Drymat, que inverte o movimento capilar da água através de frequência eletromagnética. Não exige demolições, injecções químicas ou perfurações na parede. Para condensação e regulação do ar interior aplicamos o revestimento cerâmico ClimateCoating, que melhora o conforto térmico e mantém a humidade do ar próxima dos 55%. Para infiltrações exteriores aplicamos o ClimateCoating ThermoProtect na fachada, criando uma membrana impermeável e respirável."
       benefits={[
         '80 a 100% de redução da humidade nas paredes',
         'Instalação em poucas horas, sem obras pesadas',
