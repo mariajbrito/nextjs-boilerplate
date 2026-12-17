@@ -89,6 +89,11 @@ export default function AquecimentoExteriorPage() {
         { label: 'Soluções para empresas', path: '/solutions/sustainable-business' },
         { label: 'Aquecimento sem obras', path: '/aquecimento-sem-obras' },
       ]}
+      paginaIrma={{
+        frase: 'Para o caso de negócio em restauração e hotelaria, veja',
+        to: '/solutions/outdoor-comfort',
+        label: 'Esplanadas e Terraços no Inverno: Soluções para Restauração e Hotelaria',
+      }}
       serviceName="Aquecimento exterior para esplanadas e terraços"
       serviceType="Aquecimento por infravermelhos para exteriores"
     />

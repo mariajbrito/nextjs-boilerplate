@@ -17,6 +17,13 @@ const OutdoorComfortPage = () => {
   const isPt = language === 'pt';
 
   const title = isPt ? 'Conforto em Esplanadas e Terraços' : 'Outdoor Patio & Terrace Comfort';
+  /* O h1 nomeia a estacao e quem decide: esta pagina e o caso de negocio da
+     restauracao e da hotelaria, e /aquecimento-exterior e o equipamento. O
+     title curto continua a ser o nome da pagina no breadcrumb, no
+     BreadcrumbList e no alt do hero. */
+  const h1 = isPt
+    ? 'Esplanadas e Terraços no Inverno: Soluções para Restauração e Hotelaria'
+    : 'Patios and Terraces in Winter: Solutions for Restaurants and Hotels';
   const metaTitle = isPt
     ? 'Como Aquecer Esplanadas e Terraços no Inverno'
     : 'How to Heat Patios and Terraces in Winter';
@@ -113,7 +120,7 @@ const OutdoorComfortPage = () => {
             />
             </div>
             <div className="flex-1 flex flex-col items-center justify-center text-center px-4 pb-8">
-            <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight drop-shadow-lg">{title}</h1>
+            <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight drop-shadow-lg">{h1}</h1>
           </div>
           </div>
         </div>
@@ -360,7 +367,7 @@ const OutdoorComfortPage = () => {
       {isPt ? (
         <PaginaIrma
           to="/aquecimento-exterior"
-          label="Ver aquecedores de esplanada"
+          label="Aquecedores de Esplanada, Terraço e Varanda"
           texto="Aqui explicamos como se aquece uma esplanada e porque os infravermelhos funcionam com vento. Se já sabe que é essa a solução e quer ver equipamentos, potências e preços, a página de aquecedores de esplanada e terraço é o passo seguinte."
         />
       ) : null}
