@@ -46,6 +46,16 @@ export default function ProblemPage({
   faqs = [],
   relatedProducts = [],
   relatedSolutions = [],
+  /* Frase de ligacao para a pagina irma em /solutions/*, que trata a mesma
+     materia do lado das empresas e dos edificios. A barra lateral ja la
+     aponta, mas uma ligacao dentro de uma frase diz ao leitor, e ao Google,
+     porque sao duas paginas e nao duas copias.
+
+     A frase vem de fora porque o motivo para saltar para a irma nao e o mesmo
+     nas quatro duplas: numa e o caso de negocio, noutra e perceber que tipo
+     de humidade a pessoa tem. Opcional: as paginas sem irma nao a passam e o
+     HTML delas nao muda um byte. */
+  paginaIrma,
   serviceName,
   serviceType,
   cities = ['Algarve', 'Lisboa', 'Porto', 'Setúbal', 'Coimbra', 'Braga', 'Madeira', 'Açores'],
@@ -288,6 +298,18 @@ export default function ProblemPage({
                     ))}
                   </div>
                 </section>
+              )}
+
+              {/* Ligacao para a irma, antes do primeiro passo: quem chegou aqui
+                  pelo problema errado sai antes de pedir contacto. */}
+              {paginaIrma && (
+                <p className="text-gray-700 leading-relaxed">
+                  {paginaIrma.frase}{' '}
+                  <Link to={paginaIrma.to} className="text-orange-600 font-bold hover:underline">
+                    {paginaIrma.label}
+                  </Link>
+                  .
+                </p>
               )}
 
               {/* Primeiro passo, mesmo antes do pedido de contacto */}

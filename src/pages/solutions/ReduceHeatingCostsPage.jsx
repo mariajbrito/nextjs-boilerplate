@@ -17,6 +17,12 @@ const ReduceHeatingCostsPage = () => {
   const isPt = language === 'pt';
 
   const title = isPt ? 'Reduzir Custos de Aquecimento' : 'Reduce Heating Costs';
+  /* O h1 diz a quem a pagina serve, que e o que a separa de
+     /reduzir-custos-aquecimento. O title curto continua a ser o nome da pagina
+     no breadcrumb, no BreadcrumbList e no alt do hero. */
+  const h1 = isPt
+    ? 'Eficiência Energética para Empresas e Edifícios'
+    : 'Energy Efficiency for Businesses and Buildings';
   // Cluster desta pagina: eficiencia energetica e retorno do investimento, para
   // empresas e prescritores. O termo de consumidor fica em /reduzir-custos-aquecimento.
   const metaTitle = isPt
@@ -115,7 +121,7 @@ const ReduceHeatingCostsPage = () => {
             />
             </div>
             <div className="flex-1 flex flex-col items-center justify-center text-center px-4 pb-8">
-            <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight drop-shadow-lg">{title}</h1>
+            <h1 className="text-4xl md:text-6xl font-bold text-white tracking-tight drop-shadow-lg">{h1}</h1>
           </div>
           </div>
         </div>
@@ -475,8 +481,8 @@ const ReduceHeatingCostsPage = () => {
       {isPt ? (
         <PaginaIrma
           to="/reduzir-custos-aquecimento"
-          label="Ver aquecimento económico para casa"
-          texto="Esta página olha para a eficiência energética na perspetiva do retorno do investimento, útil para empresas e para quem gere edifícios. Para reduzir a fatura de aquecimento numa habitação, a página de aquecimento económico é mais direta."
+          label="Reduzir Custos de Aquecimento em Casa"
+          texto="Esta página olha para a eficiência energética na perspetiva do retorno do investimento, útil para empresas e para quem gere edifícios. Para a sua casa, veja:"
         />
       ) : null}
     </>

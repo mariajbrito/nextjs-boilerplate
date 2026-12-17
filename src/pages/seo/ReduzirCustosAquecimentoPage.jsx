@@ -5,8 +5,8 @@ export default function ReduzirCustosAquecimentoPage() {
   return (
     <ProblemPage
       slug="reduzir-custos-aquecimento"
-      pageTitle="Reduzir Custos de Aquecimento: Aquecimento Económico Para a Sua Casa"
-      metaTitle="Aquecimento Económico: Reduzir a Fatura Até 60% em Casa"
+      pageTitle="Reduzir Custos de Aquecimento em Casa"
+      metaTitle="Aquecimento Económico em Casa: Reduzir a Fatura Sem Obras"
       metaDescription="Como ter aquecimento económico em casa: infravermelhos de baixo consumo, melhoramento térmico ClimateCoating e integração com painéis solares. Até 60% menos na fatura."
       heroImage="/reduzircustos.png"
       heroImageAlt="Familia confortável com aquecimento eficiente e baixo consumo"
@@ -82,6 +82,11 @@ export default function ReduzirCustosAquecimentoPage() {
         { label: 'Humidade nas paredes', path: '/humidade-nas-paredes' },
         { label: 'Reduzir custos de aquecimento', path: '/solutions/reduce-heating-costs' },
       ]}
+      paginaIrma={{
+        frase: 'Para empresas e edifícios, veja',
+        to: '/solutions/reduce-heating-costs',
+        label: 'Eficiência Energética em Edifícios: Retorno do Investimento',
+      }}
       serviceName="Aquecimento eficiente e eficiência energética"
       serviceType="Eficiência energética residencial e empresarial"
     />
