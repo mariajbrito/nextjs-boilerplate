@@ -95,7 +95,7 @@ export default function DrymatPage() {
               <div className="grid sm:grid-cols-3 gap-4 text-center">
                 {[
                   { n: '80-100%', label: 'Redução da humidade' },
-                  { n: '2-6', label: 'Meses para resultado' },
+                  { n: 'Alguns meses', label: 'Primeiros efeitos' },
                   { n: '0', label: 'Obras necessárias' },
                 ].map(s => (
                   <div key={s.n} className="bg-cyan-50 border border-cyan-100 rounded-2xl p-5">

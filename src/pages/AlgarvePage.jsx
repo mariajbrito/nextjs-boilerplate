@@ -23,7 +23,7 @@ const PROBLEMS = [
   {
     icon: Droplets,
     title: 'Humidade nas paredes em casas à beira-mar',
-    text: 'Salinidade, salitre e humidade ascendente são problemas comuns no Algarve. O sistema Drymat seca paredes sem obras, com 80 a 100% de redução em 2 a 6 meses.',
+    text: 'Salinidade, salitre e humidade ascendente são problemas comuns no Algarve. O sistema Drymat seca paredes sem obras, com 80 a 100% de redução da humidade.',
     link: '/humidade-nas-paredes',
   },
   {

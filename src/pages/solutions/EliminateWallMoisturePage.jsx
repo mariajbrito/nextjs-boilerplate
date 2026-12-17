@@ -36,7 +36,7 @@ const EliminateWallMoisturePage = () => {
   const faqs = isPt ? [
     { question: 'O que é a humidade ascendente?', answer: 'É a água que sobe pelas paredes a partir do solo, por capilaridade. É o tipo de humidade mais difícil de tratar e o mais frequente em edifícios antigos ou em zonas húmidas como o litoral.' },
     { question: 'Como sei que tenho humidade ascendente e não condensação?', answer: 'A humidade ascendente aparece sempre na zona inferior das paredes (até cerca de 1,5 metros), com manchas, salitre, tinta a descascar e cheiro a bolor. Já a condensação aparece nos cantos e tetos, perto de janelas, e tipicamente desaparece com ventilação adequada.' },
-    { question: 'Quanto tempo demora a eliminar a humidade nas paredes?', answer: 'Em 2 a 6 meses observa-se uma redução de 80 a 100% da humidade nas paredes. O Drymat atua continuamente e a parede vai secando progressivamente.' },
+    { question: 'Quanto tempo demora a eliminar a humidade nas paredes?', answer: 'Os primeiros efeitos notam-se ao fim de alguns meses. A secagem completa depende do caso e pode ir de alguns meses até cerca de 3 anos, conforme a idade e a gravidade do problema.' },
     { question: 'O Drymat funciona em edifícios antigos e casas em reabilitação?', answer: 'Sim, é especialmente eficaz em edifícios históricos e em reabilitação, porque não exige demolição nem injeções químicas que poderiam danificar a estrutura.' },
     { question: 'É necessário fazer obras para instalar o Drymat?', answer: 'Não. O sistema Drymat é instalado numa parede em poucas horas, sem demolição. O ClimateCoating, quando aplicado posteriormente, funciona como uma tinta normal.' },
     { question: 'Como elimino o salitre e o cheiro a mofo nas paredes?', answer: 'A causa do salitre e do cheiro a mofo é a humidade. Com a parede a secar, o salitre deixa de se formar e o cheiro vai desaparecendo. O salitre que já está na parede tem de ser raspado e a parede pintada depois de seca.' },
@@ -44,7 +44,7 @@ const EliminateWallMoisturePage = () => {
   ] : [
     { question: 'What is ascending moisture?', answer: 'It is water rising through walls from the ground, by capillary action. It is the most difficult type of moisture to treat and the most common in older buildings or coastal areas.' },
     { question: 'How do I know if I have ascending moisture and not condensation?', answer: 'Ascending moisture appears in the lower part of walls (up to about 1.5 metres), with stains, saltpeter, peeling paint and mold smell. Condensation appears in corners and ceilings, near windows, and usually disappears with proper ventilation.' },
-    { question: 'How long does it take to eliminate wall moisture?', answer: 'In 2 to 6 months you will see an 80 to 100% reduction. Drymat acts continuously and the wall dries progressively.' },
+    { question: 'How long does it take to eliminate wall moisture?', answer: 'The first effects show after a few months. Complete drying depends on the case and can take from a few months up to around 3 years, according to the age and severity of the problem.' },
     { question: 'Does Drymat work in old buildings under rehabilitation?', answer: 'Yes, it is especially effective in historic and rehabilitation buildings, with no demolition or chemical injections that could damage the structure.' },
     { question: 'Is construction work needed?', answer: 'No. The Drymat system is installed in a few hours without demolition. ClimateCoating is then applied like a normal paint.' },
     { question: 'How do I eliminate saltpeter and mold smell?', answer: 'Saltpeter and mold smell are caused by moisture. As the wall dries, saltpeter stops forming and the smell fades. Saltpeter already on the wall has to be scraped off and the wall repainted once it is dry.' },
@@ -259,13 +259,13 @@ const EliminateWallMoisturePage = () => {
                   {(isPt ? [
                     { t: 'Avaliação inicial gratuita', d: 'Com fotos, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
                     { t: 'Instalação do Drymat', d: 'Em poucas horas, sem obras. O equipamento é fixado a uma parede e ligado à corrente. Não há fios pelas divisões nem demolições.' },
-                    { t: 'Secagem progressiva', d: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade e a água deixa de subir. Acompanhamos a evolução com medições.' },
+                    { t: 'Secagem progressiva', d: 'O Drymat inverte a capilaridade e a água deixa de subir. Os primeiros efeitos notam-se ao fim de alguns meses. Acompanhamos a evolução com medições.' },
                     { t: 'Aplicação de ClimateCoating (opcional)', d: 'Quando a parede já está seca, aplica-se ClimateCoating como tinta interior para regular a humidade do ar e reforçar o conforto térmico.' },
                     { t: 'Acompanhamento técnico', d: 'Acompanhamos a secagem com medições periódicas e ficamos disponíveis para rever o caso.' },
                   ] : [
                     { t: 'Free initial assessment', d: 'With photos, the floor plan and the measurements we identify the type of problem and deliver a tailored plan and quote, no commitment. On-site moisture measurement happens where the case warrants it.' },
                     { t: 'Drymat installation', d: 'A few hours, no construction. The device is mounted on a wall and connected to power. No wires across rooms, no demolition.' },
-                    { t: 'Progressive drying', d: 'Over 2 to 6 months, Drymat reverses capillary action. We monitor progress with measurements.' },
+                    { t: 'Progressive drying', d: 'Drymat reverses capillary action and water stops rising. The first effects show after a few months. We monitor progress with measurements.' },
                     { t: 'ClimateCoating application (optional)', d: 'Once the wall is dry, ClimateCoating is applied as interior paint to regulate humidity and improve thermal comfort.' },
                     { t: 'Technical follow-up', d: 'We monitor the drying with periodic measurements and stay available to review the case.' },
                   ]).map((s, i) => (

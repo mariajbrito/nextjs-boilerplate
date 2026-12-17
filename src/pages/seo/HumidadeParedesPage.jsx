@@ -47,7 +47,7 @@ export default function HumidadeParedesPage() {
       ]}
       solution="A solução começa por identificar corretamente o tipo de humidade. Para humidade ascendente trabalhamos com o sistema austríaco Drymat, que inverte o movimento capilar da água através de frequência eletromagnética. Não exige demolições, injecções químicas ou perfurações na parede. Para condensação e regulação do ar interior aplicamos o revestimento cerâmico ClimateCoating, que melhora o conforto térmico e mantém a humidade do ar próxima dos 55%. Para infiltrações exteriores aplicamos o ClimateCoating ThermoProtect na fachada, criando uma membrana impermeável e respirável."
       benefits={[
-        '80 a 100% de redução da humidade nas paredes em 2 a 6 meses',
+        '80 a 100% de redução da humidade nas paredes',
         'Instalação em poucas horas, sem obras pesadas',
         'Sem injecções químicas e sem demolição',
         'Compatível com edifícios históricos e em reabilitação',
@@ -56,14 +56,14 @@ export default function HumidadeParedesPage() {
       process={[
         { title: 'Avaliação inicial gratuita', text: 'Com fotos das manchas, a planta e as medidas, identificamos o tipo de problema e apresentamos um plano e orçamento personalizado, sem compromisso. A medição de humidade no local faz-se quando o caso o justifica.' },
         { title: 'Instalação do Drymat', text: 'O equipamento é fixado a uma parede interior e ligado à corrente. Não há fios espalhados pelas divisões nem perfurações estruturais. Demora poucas horas.' },
-        { title: 'Secagem progressiva', text: 'Durante 2 a 6 meses, o Drymat inverte a capilaridade. A água deixa de subir e a parede vai secando. Acompanhamos com medições periódicas.' },
+        { title: 'Secagem progressiva', text: 'O Drymat inverte a capilaridade, a água deixa de subir e a parede vai secando. Os primeiros efeitos notam-se ao fim de alguns meses. Acompanhamos com medições periódicas.' },
         { title: 'Aplicação de ClimateCoating', text: 'Com a parede seca, aplicamos o revestimento cerâmico como uma tinta interior. Regula a humidade do ar e reforça o conforto térmico.' },
         { title: 'Acompanhamento técnico', text: 'Acompanhamos a secagem com medições periódicas e ficamos disponíveis para rever o caso sempre que for preciso.' },
       ]}
       faqs={[
         { question: 'Como sei se tenho humidade ascendente ou apenas condensação?', answer: 'A humidade ascendente aparece sempre na zona inferior das paredes, até cerca de 1,5 metros de altura, com manchas horizontais, salitre branco e tinta a descascar. A condensação aparece em cantos, tetos, atrás de móveis e perto de janelas, normalmente em zonas pouco ventiladas, e melhora temporariamente com ventilação.' },
         { question: 'O Drymat funciona em qualquer tipo de parede?', answer: 'Sim. O sistema é compatível com paredes em pedra, tijolo, betão, taipa, adobe e alvenarias mistas. É especialmente eficaz em construções antigas onde não existe barreira anti-capilar.' },
-        { question: 'Demora quanto tempo a ver resultados visíveis?', answer: 'Os primeiros sinais de melhoria aparecem entre 2 e 4 meses após a instalação. A secagem completa ocorre tipicamente entre 4 e 6 meses, dependendo da espessura da parede, do tipo de reboco e da intensidade do problema inicial.' },
+        { question: 'Demora quanto tempo a ver resultados visíveis?', answer: 'Os primeiros efeitos notam-se ao fim de alguns meses. A secagem completa depende do caso e pode ir de alguns meses até cerca de 3 anos, conforme a idade e a gravidade do problema.' },
         { question: 'É preciso retirar os móveis ou sair de casa durante a instalação?', answer: 'Não. A instalação é não invasiva e demora apenas algumas horas. Pode continuar a viver normalmente na casa durante todo o processo de secagem.' },
         { question: 'O sistema consome muita eletricidade?', answer: 'O Drymat consome menos do que uma lâmpada LED, cerca de 0,5 a 1 watt. O custo mensal de eletricidade é praticamente imperceptível na fatura.' },
         { question: 'Funciona em apartamentos?', answer: 'Depende do piso. O Drymat trata humidade ascendente, que em regra só afeta o rés-do-chão e os pisos em contacto com o solo. Num primeiro andar ou acima, a causa costuma ser outra, infiltração ou condensação, e o tratamento é outro. Na avaliação inicial identificamos qual é o seu caso.' },

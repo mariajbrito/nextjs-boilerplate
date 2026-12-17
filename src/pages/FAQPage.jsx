@@ -94,7 +94,7 @@ const FAQS = [
   {
     cat: 'moisture',
     q: 'Quanto tempo demora o Drymat a secar as paredes?',
-    a: 'Os resultados visíveis surgem entre 2 a 6 meses, dependendo da espessura das paredes e do grau de humidade.',
+    a: 'Os primeiros efeitos notam-se ao fim de alguns meses. A secagem completa depende do caso e pode ir de alguns meses até cerca de 3 anos, conforme a idade e a gravidade do problema.',
   },
   {
     cat: 'moisture',
