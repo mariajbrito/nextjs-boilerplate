@@ -95,7 +95,9 @@ const ArrefecimentoNaturalPage = () => {
           }),
           generatePtBreadcrumb([
             { name: isPt ? 'Soluções' : 'Solutions', path: '/solutions' },
-            { name: title, path: '/solutions/natural-cooling' },
+            /* O mesmo rotulo do breadcrumb que esta no ecra, umas linhas abaixo:
+               um BreadcrumbList que diz outra coisa e um aviso no Search Console. */
+            { name: isPt ? 'Arrefecimento Natural' : 'Natural Cooling', path: '/solutions/natural-cooling' },
           ]),
         ]}
         language={language}
