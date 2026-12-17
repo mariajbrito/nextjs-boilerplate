@@ -257,11 +257,18 @@ function HeroGraphic() {
 
 /* ── Count up ──────────────────────────────────────────────────────── */
 function CountUp({ target, suffix = '' }) {
-  const [count, setCount] = useState(0);
+  /* Comeca no valor final, que e o que entra no HTML pre-renderizado: com
+     useState(0) a pagina servida dizia «0+», e era isso que ficava em cache e
+     que via quem le a pagina sem JavaScript. A contagem e um enfeite do
+     browser, por isso so corre depois de hidratar e so para quem nao pediu
+     menos movimento ao sistema. */
+  const [count, setCount] = useState(target);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
   useEffect(() => {
     if (!inView) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setCount(0);
     let n = 0;
     const step = target / 90;
     const t = setInterval(() => {
