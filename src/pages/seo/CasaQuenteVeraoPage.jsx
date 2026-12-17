@@ -79,6 +79,11 @@ export default function CasaQuenteVeraoPage() {
         { label: 'Melhoramento térmico', path: '/isolamento-termico' },
         { label: 'Reduzir custos de energia', path: '/reduzir-custos-aquecimento' },
       ]}
+      paginaIrma={{
+        frase: 'Para empresas e edifícios, veja',
+        to: '/solutions/natural-cooling',
+        label: 'Arrefecimento Evaporativo para Armazéns, Lojas e Esplanadas',
+      }}
       serviceName="Arrefecimento natural sem ar condicionado"
       serviceType="Bioclimatização e melhoramento térmico cerâmico"
     />

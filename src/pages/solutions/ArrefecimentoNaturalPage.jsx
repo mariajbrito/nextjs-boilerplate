@@ -20,6 +20,12 @@ const ArrefecimentoNaturalPage = () => {
   const isPt = language === 'pt';
 
   const title = isPt ? 'Arrefecimento Natural sem Ar Condicionado' : 'Natural Cooling Without Air Conditioning';
+  /* O h1 nomeia a tecnologia e os espacos amplos, que e o que separa esta
+     pagina de /casa-quente-no-verao. O title curto continua a ser o nome da
+     pagina no breadcrumb, no BreadcrumbList e no alt do hero. */
+  const h1 = isPt
+    ? 'Arrefecimento Evaporativo para Armazéns, Lojas e Esplanadas'
+    : 'Evaporative Cooling for Warehouses, Shops and Patios';
   // Cluster desta pagina: arrefecimento evaporativo em espacos amplos e comerciais.
   // O termo de consumidor 'casa quente no verao' pertence a /casa-quente-no-verao.
   const metaTitle = isPt
@@ -120,7 +126,7 @@ const ArrefecimentoNaturalPage = () => {
             <div className="max-w-4xl mx-auto">
               <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
                 className="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight leading-tight">
-                {title}
+                {h1}
               </motion.h1>
               <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}
                 className="text-white/80 text-lg max-w-xl">
@@ -420,8 +426,8 @@ const ArrefecimentoNaturalPage = () => {
       {isPt ? (
         <PaginaIrma
           to="/casa-quente-no-verao"
-          label="Ver soluções para casa quente no verão"
-          texto="Esta página trata do arrefecimento evaporativo em espaços amplos e comerciais, como armazéns, lojas e esplanadas cobertas. Para uma habitação que aquece demasiado no verão, a abordagem é outra e começa pela fachada."
+          label="Casa Quente no Verão: Como Refrescar Sem Ar Condicionado"
+          texto="Esta página trata do arrefecimento evaporativo em espaços amplos e comerciais, como armazéns, lojas e esplanadas cobertas. Para a sua casa, veja:"
         />
       ) : null}
     </>
