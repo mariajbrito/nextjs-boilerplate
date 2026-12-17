@@ -503,7 +503,7 @@ export default function HomePage() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 sm:gap-6">
               {[
-                { n: 25, suffix: '+', label: 'Anos de\nexperiência' },
+                { n: 25, suffix: '+', label: 'Anos de experiência\ndo fundador' },
                 { n: 10, suffix: '+', label: 'Grandes clientes\nnacionais' },
                 { n: 7, suffix: '', label: 'Marcas\neuropeias' },
               ].map((s, i) => (

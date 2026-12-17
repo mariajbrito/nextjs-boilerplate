@@ -16,7 +16,7 @@ export default function AboutPage() {
     <>
       <SEOHead
         title="Sobre a Evoluimos Comércio | Especialistas em Conforto Térmico"
-        description="Empresa fundada em 2018 por Eduardo Catarino, no Algarve. Distribuidor oficial de Solamagic, Drymat, ClimateCoating e Clage. Mais de 25 anos de experiência."
+        description="Distribuidor oficial de Solamagic, Drymat, ClimateCoating e Clage, no Algarve. Mais de 25 anos de experiência do fundador no setor do conforto térmico."
         canonical="/about"
         schemas={[generateOrganizationSchema()]}
       />
@@ -74,7 +74,7 @@ export default function AboutPage() {
               <div className="grid grid-cols-2 gap-4 mb-6">
                 {[
                   { n: '2018', label: 'Ano de fundação' },
-                  { n: '25+', label: 'Anos experiência' },
+                  { n: '25+', label: 'Anos de experiência do fundador' },
                   { n: '3', label: 'Clientes de referência' },
                   { n: '7', label: 'Marcas representadas' },
                 ].map(s => (

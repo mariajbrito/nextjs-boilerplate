@@ -89,7 +89,7 @@ const ACHIEVEMENTS = [
   {
     year: '25+',
     title: 'Anos de Empreendedorismo',
-    desc: 'Décadas de atividade no setor do conforto térmico, com representação de marcas europeias e clientes de referência nacional.',
+    desc: 'Décadas de atividade do fundador no setor do conforto térmico, com representação de marcas europeias e clientes de referência nacional.',
   },
 ];
 
