@@ -162,6 +162,7 @@ export const POSTS = [
     excerpt:
       'Porque é que mais um blogue faz falta? Porque há soluções que existem há vinte ou trinta anos, funcionam, e continuam desconhecidas da maioria das pessoas. Aqui ficam seis delas.',
     date: '2026-11-02',
+    updated: '2026-12-17',
     author: 'Eduardo Catarino',
     authorImage: '/eduardocatarino.jpg',
     image: '/aquecimentopolivalente.webp',
