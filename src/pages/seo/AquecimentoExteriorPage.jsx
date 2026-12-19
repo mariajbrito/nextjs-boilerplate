@@ -75,7 +75,7 @@ export default function AquecimentoExteriorPage() {
         { question: 'Quantos aquecedores preciso para uma esplanada?', answer: 'Depende da área, da altura de instalação e da exposição ao vento. Como regra de polegar, um aquecedor de 2 kW cobre confortavelmente uma área de 4 a 8 metros quadrados a 2,5 metros de altura. Fazemos o cálculo personalizado com as medidas da esplanada, e confirmamo-lo no local quando o caso o justifica.' },
         { question: 'É possível instalar em varandas residenciais?', answer: 'Sim. Temos modelos compactos para varandas e terraços residenciais, com instalação discreta na parede ou no tecto. ComfortSun Deluxe e Polivalente são as opções típicas.' },
         { question: 'A instalação é fixa ou móvel?', answer: 'Maioritariamente fixa, em parede ou tecto, mas também existem modelos com tripé ou pendurados, para utilizações temporárias ou eventos. Recomendamos a fixa para hotelaria.' },
-        { question: 'Aquecedores Solamagic emitem luz?', answer: 'Sim, uma luz quente discreta com tonalidade âmbar (modelos Eco) ou branca (modelos Pure). Pode ser ajustada com filtros opcionais. Muitos clientes valorizam a luz como elemento ambiental adicional.' },
+        { question: 'Aquecedores Solamagic emitem luz?', answer: 'Sim, uma luz quente discreta com tonalidade âmbar (modelos Eco) ou branca (modelos Pure). Pode ser ajustada com filtros opcionais. A luz do aquecedor serve também como elemento ambiental adicional.' },
         { question: 'Que garantia oferecem?', answer: 'Os aparelhos Solamagic e ComfortSun têm 3 anos de garantia do fabricante. As lâmpadas são de longa duração (até 8000 horas). Apoio técnico em todo o Portugal.' },
       ]}
       relatedProducts={[

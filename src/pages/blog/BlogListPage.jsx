@@ -26,7 +26,7 @@ export default function BlogListPage() {
     <>
       <SEOHead
         title="Blogue | Evoluimos Comércio"
-        description="Artigos sobre aquecimento, arrefecimento, humidade e eficiência energética. Trinta anos de experiência a ajudar a fazer melhores escolhas para a sua casa."
+        description="Artigos sobre conforto térmico, humidade e aquecimento, para ajudar a fazer melhores escolhas para a sua casa."
         canonical={canonical}
         image={destaque ? destaque.image : '/logo.png'}
         {...(destaque ? { imageWidth: destaque.imageW, imageHeight: destaque.imageH } : {})}

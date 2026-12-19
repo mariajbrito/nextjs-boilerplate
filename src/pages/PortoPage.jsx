@@ -23,7 +23,7 @@ const PROBLEMS = [
   {
     icon: Droplets,
     title: 'Humidade em casas antigas do Porto e Gaia',
-    text: 'Casas em granito do centro histórico do Porto, Ribeira e Foz sofrem com humidade ascendente e condensação. Drymat e ClimateCoating tratam sem alterar a estrutura original.',
+    text: 'Nos rés-do-chão de prédios antigos de zonas como a Ribeira, a Foz ou o centro histórico do Porto, pode haver humidade ascendente. Drymat e ClimateCoating tratam sem alterar a estrutura original.',
     link: '/humidade-nas-paredes',
   },
   {
@@ -61,7 +61,7 @@ const FAQS = [
   },
   {
     question: 'Tratam de habitações em centros históricos?',
-    answer: 'Sim. Trabalhamos frequentemente em centros históricos do Porto (UNESCO) e Guimarães. Os nossos sistemas Drymat e ClimateCoating não exigem obras invasivas, sendo adequados a edifícios classificados.',
+    answer: 'Em muitos casos sim, porque o Drymat não exige demolições e o ClimateCoating aplica-se como uma pintura. Avaliamos primeiro o seu caso. Em centros históricos ou edifícios com regras próprias, confirme com o condomínio ou com a entidade competente antes de avançar.',
   },
 ];
 
@@ -126,7 +126,7 @@ export default function PortoPage() {
                   Aquecimento, Anti-Humidade e Melhoramento Térmico <span className="text-orange-600">no Porto</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Servimos o Porto, Vila Nova de Gaia e todo o Norte de Portugal, incluindo Braga, Guimarães, Aveiro e Coimbra. Trabalhamos com habitação privada, centros históricos UNESCO, condomínios e estabelecimentos comerciais.
+                  Servimos o Porto, Vila Nova de Gaia e todo o Norte de Portugal, incluindo Braga, Guimarães, Aveiro e Coimbra. Atendemos habitação privada, condomínios e estabelecimentos comerciais.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"

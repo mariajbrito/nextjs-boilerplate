@@ -23,7 +23,7 @@ const PROBLEMS = [
   {
     icon: Droplets,
     title: 'Humidade ascendente em prédios antigos do centro',
-    text: 'Edifícios do Bairro Alto, Alfama, Mouraria, Estrela e Campo de Ourique sofrem com humidade ascendente. O Drymat seca paredes sem obras, preservando a estrutura original.',
+    text: 'Nos rés-do-chão de prédios antigos de bairros como Alfama, Bairro Alto ou Mouraria, pode haver humidade ascendente. O Drymat seca paredes sem obras, preservando a estrutura original.',
     link: '/humidade-nas-paredes',
   },
   {
@@ -126,7 +126,7 @@ export default function LisboaPage() {
                   Aquecimento, Anti-Humidade e Melhoramento Térmico <span className="text-orange-600">em Lisboa</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Servimos toda a área metropolitana de Lisboa, do litoral atlântico à península de Setúbal. Trabalhamos com habitação privada, prédios antigos do centro histórico, condomínios e estabelecimentos comerciais.
+                  Servimos toda a área metropolitana de Lisboa, do litoral atlântico à península de Setúbal. Atendemos habitação privada, prédios antigos, condomínios e estabelecimentos comerciais.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
@@ -179,7 +179,7 @@ export default function LisboaPage() {
           <section aria-label="Problemas comuns em Lisboa" className="mb-12">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-2">Problemas comuns em Lisboa</h2>
             <p className="text-gray-600 mb-8 max-w-2xl">
-              O parque habitacional de Lisboa combina edifícios pombalinos, gaioleiros, modernismo e prédios contemporâneos. Cada tipologia traz desafios térmicos próprios. Para cada um há uma solução comprovada e instalada sem obras pesadas.
+              O parque habitacional de Lisboa combina edifícios pombalinos, gaioleiros, modernismo e prédios contemporâneos. Cada tipologia traz desafios térmicos próprios. Para cada um, avaliamos a solução adequada, sem obras pesadas.
             </p>
             <div className="grid md:grid-cols-2 gap-5">
               {PROBLEMS.map((p, i) => {

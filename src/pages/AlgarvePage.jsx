@@ -41,7 +41,7 @@ const PROBLEMS = [
   {
     icon: Zap,
     title: 'Reabilitação de casas antigas',
-    text: 'Casas antigas em Tavira, Olhão, Lagos ou Faro precisam de soluções não invasivas. Drymat e ClimateCoating preservam a estrutura e melhoram conforto.',
+    text: 'Em casas antigas de zonas como Tavira, Olhão, Lagos ou Faro, pode fazer sentido uma solução que não obrigue a obras. Drymat e ClimateCoating preservam a estrutura e melhoram conforto.',
     link: '/isolamento-termico',
   },
 ];
@@ -57,11 +57,11 @@ const FAQS = [
   },
   {
     question: 'Trabalham com casas antigas em zonas históricas?',
-    answer: 'Sim. Trabalhamos frequentemente em centros históricos de Tavira, Olhão, Lagos e Faro. Os sistemas Drymat e ClimateCoating não exigem obras invasivas.',
+    answer: 'Em muitos casos sim, porque o Drymat não exige demolições e o ClimateCoating aplica-se como uma pintura. Avaliamos primeiro o seu caso. Em centros históricos ou edifícios com regras próprias, confirme com o condomínio ou com a entidade competente antes de avançar.',
   },
   {
     question: 'Há clientes de referência no Algarve?',
-    answer: 'Sim. Servimos restaurantes, hotéis e condomínios no Algarve. Apresentamos casos de referência com autorização do cliente, quando nos deslocamos ao local.',
+    answer: 'Sim, atendemos restaurantes, hotéis e condomínios no Algarve. Na avaliação inicial dizemos-lhe o que faz sentido para o seu caso.',
   },
 ];
 
@@ -132,7 +132,7 @@ export default function AlgarvePage() {
                   Aquecimento, Anti-Humidade e Arrefecimento <span className="text-orange-600">no Algarve</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Sediados em Vila Nova de Cacela, trabalhamos em todo o Algarve, do barlavento ao sotavento, com avaliação inicial gratuita e deslocação ao local quando o caso o justifica. Trabalhamos com habitação privada, restauração, hotelaria e reabilitação de edifícios.
+                  Sediados em Vila Nova de Cacela, trabalhamos em todo o Algarve, do barlavento ao sotavento, com avaliação inicial gratuita e deslocação ao local quando o caso o justifica. Atendemos habitação privada, restauração e hotelaria.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"
@@ -185,7 +185,7 @@ export default function AlgarvePage() {
           <section aria-label="Problemas comuns no Algarve" className="mb-12">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-2">Problemas comuns no Algarve</h2>
             <p className="text-gray-600 mb-8 max-w-2xl">
-              O clima do Algarve traz desafios específicos. Salinidade junto ao mar, oscilação de temperatura, pressão turística sazonal. Para cada problema, há uma solução comprovada.
+              O clima do Algarve traz desafios específicos. Salinidade junto ao mar, oscilação de temperatura, pressão turística sazonal. Para cada problema, avaliamos qual a solução adequada.
             </p>
             <div className="grid md:grid-cols-2 gap-5">
               {PROBLEMS.map((p, i) => {
