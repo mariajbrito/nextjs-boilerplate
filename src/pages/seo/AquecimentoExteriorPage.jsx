@@ -26,7 +26,7 @@ export default function AquecimentoExteriorPage() {
         'aquecedores infravermelhos de parede',
         'aquecimento para esplanadas',
       ]}
-      problem="Em Portugal, esplanadas e terraços fecham frequentemente entre Novembro e Março ou ficam vazios mesmo abertos, porque os clientes não estão dispostos a sentar-se ao frio. Para muitos restaurantes, bares e hotéis, uma esplanada sem aquecimento fica pouco utilizada nos meses mais frios. Sistemas tradicionais de aquecimento exterior (cogumelos a gás) são ineficientes, ruidosos, dependem de bilhas e não fornecem calor verdadeiramente confortável."
+      problem="Em Portugal, esplanadas e terraços fecham frequentemente entre Novembro e Março ou ficam vazios mesmo abertos, porque os clientes não estão dispostos a sentar-se ao frio. Sistemas tradicionais de aquecimento exterior (cogumelos a gás) são ineficientes, ruidosos, dependem de bilhas e não fornecem calor verdadeiramente confortável."
       causes={[
         {
           title: 'Calor que se dispersa no ar exterior',
