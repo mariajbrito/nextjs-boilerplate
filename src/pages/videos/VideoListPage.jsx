@@ -28,7 +28,7 @@ export default function VideoListPage() {
     <>
       <SEOHead
         title="Vídeos | Evoluimos Comércio"
-        description="Vídeos curtos sobre aquecimento, humidade e conforto térmico, explicados por quem trabalha com estas soluções há trinta anos."
+        description="Vídeos curtos sobre aquecimento, humidade e conforto térmico, explicados por quem trabalha no setor do conforto térmico há mais de 25 anos."
         canonical={canonical}
         image={primeiro ? videoCover(primeiro) : '/logo.png'}
         {...(primeiro && primeiro.imageW ? { imageWidth: primeiro.imageW, imageHeight: primeiro.imageH } : {})}

@@ -41,7 +41,7 @@ const PROBLEMS = [
   {
     icon: Sun,
     title: 'Esplanadas do Norte abertas todo o ano',
-    text: 'Restaurantes e bares em Matosinhos, Foz, Vila do Conde e centro do Porto aumentam faturação com aquecedores Solamagic e ComfortSun em esplanadas e varandas.',
+    text: 'Em restaurantes e bares, os aquecedores Solamagic e ComfortSun prolongam a utilização da esplanada nos meses frios.',
     link: '/aquecimento-exterior',
   },
 ];
@@ -49,7 +49,7 @@ const PROBLEMS = [
 const FAQS = [
   {
     question: 'Trabalham em todo o Norte de Portugal?',
-    answer: 'Sim. Servimos Porto, Vila Nova de Gaia, Matosinhos, Braga, Guimarães, Famalicão, Aveiro, Coimbra e zonas envolventes. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica, por blocos semanais.',
+    answer: 'Sim. Servimos Porto, Vila Nova de Gaia, Matosinhos, Braga, Guimarães, Famalicão, Aveiro, Coimbra e zonas envolventes. A avaliação inicial é gratuita e faz-se normalmente à distância, e deslocamo-nos ao local quando o caso o justifica.',
   },
   {
     question: 'O clima húmido do Norte exige soluções diferentes?',
@@ -191,7 +191,7 @@ export default function PortoPage() {
           <section aria-label="Cidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Servimos todo o Norte de Portugal</h2>
             <p className="text-gray-600 mb-6">
-              Trabalhamos em todo o Porto, Vila Nova de Gaia, Matosinhos, Maia, Braga, Guimarães, Famalicão, Aveiro e Coimbra, com deslocação ao local quando o caso o justifica. Marcações por blocos semanais.
+              Trabalhamos em todo o Porto, Vila Nova de Gaia, Matosinhos, Maia, Braga, Guimarães, Famalicão, Aveiro e Coimbra, com deslocação ao local quando o caso o justifica.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {CITIES.map(city => (

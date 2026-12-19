@@ -49,11 +49,11 @@ const PROBLEMS = [
 const FAQS = [
   {
     question: 'Trabalham em todas as ilhas dos Açores e da Madeira?',
-    answer: 'Sim. Atendemos todas as ilhas dos Açores: São Miguel, Terceira, Faial, Pico, São Jorge, Graciosa, Santa Maria, Flores e Corvo. Atendemos também a Madeira e o Porto Santo. Logística agendada por blocos de instalação.',
+    answer: 'Sim. Atendemos todas as ilhas dos Açores: São Miguel, Terceira, Faial, Pico, São Jorge, Graciosa, Santa Maria, Flores e Corvo. Atendemos também a Madeira e o Porto Santo.',
   },
   {
     question: 'Como funciona a logística de instalação nas ilhas?',
-    answer: 'A avaliação inicial é gratuita e faz-se normalmente à distância. A deslocação à ilha é combinada consigo depois dessa avaliação, quando o caso o justifica. Tipicamente entre 4 e 8 semanas após contacto.',
+    answer: 'A avaliação inicial é gratuita e faz-se normalmente à distância. A deslocação à ilha é combinada consigo depois dessa avaliação, quando o caso o justifica.',
   },
   {
     question: 'A humidade nas ilhas é tratável apesar do clima atlântico?',
@@ -216,7 +216,7 @@ export default function MadeiraAcoresPage() {
           <section aria-label="Localidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Atendemos todas as ilhas</h2>
             <p className="text-gray-600 mb-6">
-              Cobertura em todas as ilhas dos Açores e da Madeira. Logística por blocos de instalação para optimizar deslocação de técnico e materiais. Marcação típica entre 4 e 8 semanas.
+              Cobertura em todas as ilhas dos Açores e da Madeira. Avaliação inicial gratuita, normalmente à distância; deslocação combinada quando o caso o justifica.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {ISLANDS.map(city => (
@@ -243,7 +243,7 @@ export default function MadeiraAcoresPage() {
           <section aria-label="Pedir avaliação inicial gratuita" className="bg-orange-50 border border-orange-200 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Pedir avaliação inicial gratuita nos Açores ou na Madeira</h2>
             <p className="text-gray-600 mb-6 max-w-md mx-auto text-sm">
-              Resposta inicial em 48 horas. Avaliação inicial gratuita, normalmente à distância. A visita ao local é agendada por bloco de instalação na ilha, sem compromisso.
+              Resposta inicial em 48 horas. Avaliação inicial gratuita, normalmente à distância, sem compromisso.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href={contactos.whatsapp} target="_blank" rel="noopener noreferrer"

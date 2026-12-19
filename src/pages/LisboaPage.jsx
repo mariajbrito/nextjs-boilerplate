@@ -41,7 +41,7 @@ const PROBLEMS = [
   {
     icon: Sun,
     title: 'Esplanadas de Lisboa o ano inteiro',
-    text: 'Bares e restaurantes em Belém, Príncipe Real, Cais do Sodré e Marvila aumentam a faturação com aquecedores Solamagic e ComfortSun nas esplanadas.',
+    text: 'Em bares e restaurantes, os aquecedores Solamagic e ComfortSun prolongam a utilização da esplanada nos meses frios.',
     link: '/aquecimento-exterior',
   },
 ];
@@ -57,7 +57,7 @@ const FAQS = [
   },
   {
     question: 'Quanto tempo demora a primeira resposta?',
-    answer: 'Tipicamente entre 48 e 96 horas após contacto. Como temos sede no Algarve, a marcação para Lisboa é semanal e agendada por zonas.',
+    answer: 'Tipicamente entre 48 e 96 horas após contacto.',
   },
   {
     question: 'Tratam de condomínios e edifícios com várias frações?',
@@ -210,7 +210,7 @@ export default function LisboaPage() {
           <section aria-label="Cidades servidas" className="mb-12 bg-white rounded-2xl p-8 border border-gray-100">
             <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Servimos toda a área metropolitana</h2>
             <p className="text-gray-600 mb-6">
-              Trabalhamos em Lisboa, Cascais, Sintra, Oeiras, Almada e toda a margem sul até Setúbal, com deslocação ao local quando o caso o justifica. Marcações agrupadas semanalmente por zona.
+              Trabalhamos em Lisboa, Cascais, Sintra, Oeiras, Almada e toda a margem sul até Setúbal, com deslocação ao local quando o caso o justifica.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
               {CITIES.map(city => (

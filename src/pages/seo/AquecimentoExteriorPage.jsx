@@ -60,7 +60,7 @@ export default function AquecimentoExteriorPage() {
         'Sem combustão, sem CO2, sem bilhas e sem ruído',
         'Compatível com painéis fotovoltaicos, custo operacional pode aproximar-se de zero',
         'Discreto e elegante, várias opções estéticas e de cor',
-        'Aumento típico de faturação de 30 a 50% em esplanadas',
+        'Utilização da esplanada prolongada nos meses frios',
       ]}
       process={[
         { title: 'Avaliação inicial gratuita', text: 'Com as fotos e as medidas da esplanada ou do terraço, analisamos a exposição ao vento, a altura de instalação e a orientação, e planeamos a cobertura térmica. Quando o caso o justifica, medimos no local.' },

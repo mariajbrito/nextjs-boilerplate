@@ -28,8 +28,8 @@ const OutdoorComfortPage = () => {
     ? 'Como Aquecer Esplanadas e Terraços no Inverno'
     : 'How to Heat Patios and Terraces in Winter';
   const desc = isPt
-    ? 'Aumente a faturação da esplanada em 40 a 50% com aquecedores por infravermelhos. Calor imediato à prova de chuva, sem fumo nem odores. Solução para restaurantes e hotéis.'
-    : 'Boost patio revenue by 40 to 50% with infrared heating. Instant warmth, rain-resistant, no smoke or odors. Solution for restaurants and hotels.';
+    ? 'Calor imediato à prova de chuva, sem fumo nem odores, com aquecedores por infravermelhos. Solução para restaurantes e hotéis.'
+    : 'Instant warmth, rain-resistant, no smoke or odors, with infrared heating. Solution for restaurants and hotels.';
 
   const faqs = isPt ? [
     { question: 'Como aquecer uma esplanada de restaurante de forma eficiente?', answer: 'A solução mais eficiente são aquecedores por infravermelhos de onda curta. Aquecem pessoas e objetos diretamente, são imunes ao vento e ligam-se em segundos. Para uma esplanada típica de 30 a 50 m², bastam 2 a 4 aparelhos.' },

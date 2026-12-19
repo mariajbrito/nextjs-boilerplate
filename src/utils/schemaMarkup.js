@@ -340,7 +340,7 @@ export const generateVideosCollectionSchema = (videos, url) => {
     '@type': 'CollectionPage',
     'name': `Vídeos ${COMPANY.name}`,
     'description':
-      'Videos curtos sobre aquecimento, humidade e conforto termico, explicados por quem trabalha com estas solucoes ha trinta anos.',
+      'Videos curtos sobre aquecimento, humidade e conforto termico, explicados por quem trabalha no setor do conforto termico ha mais de 25 anos.',
     'url': url,
     'inLanguage': 'pt-PT',
     'publisher': {

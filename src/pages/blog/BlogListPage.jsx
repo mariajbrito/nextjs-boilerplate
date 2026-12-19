@@ -66,7 +66,7 @@ export default function BlogListPage() {
                 Conhecimento que ajuda a fazer melhores escolhas
               </p>
               <p className="text-gray-400 leading-relaxed mt-5 max-w-2xl">
-                Trinta anos a trabalhar com quem quer uma casa mais confortável ensinaram-nos
+                A experiência do fundador, com mais de 25 anos no setor do conforto térmico, ensinou-nos
                 muito sobre o que funciona e sobre o que apenas parece funcionar. É isso que
                 escrevemos aqui.
               </p>

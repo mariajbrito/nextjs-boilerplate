@@ -41,7 +41,7 @@ const PROBLEMS = [
   {
     icon: Zap,
     title: 'Reabilitação de casas antigas',
-    text: 'Em casas antigas de zonas como Tavira, Olhão, Lagos ou Faro, pode fazer sentido uma solução que não obrigue a obras. Drymat e ClimateCoating preservam a estrutura e melhoram conforto.',
+    text: 'Em casas antigas de zonas como Tavira, Olhão, Lagos ou Faro, pode fazer sentido uma solução que não obrigue a obras. Drymat e ClimateCoating melhoram conforto.',
     link: '/isolamento-termico',
   },
 ];
