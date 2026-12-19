@@ -46,7 +46,7 @@ export default function AquecimentoExteriorPage() {
         },
       ]}
       consequences={[
-        'Perda de 30 a 50% da faturação possível entre Novembro e Março',
+        'Esplanada pouco utilizada entre Novembro e Março',
         'Esplanadas vazias mesmo em dias com clima razoável',
         'Custos elevados com gás e logística de bilhas',
         'Impacto ambiental significativo, com emissão directa de CO2 sobre clientes',
