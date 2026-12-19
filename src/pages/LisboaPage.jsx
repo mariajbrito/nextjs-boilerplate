@@ -53,7 +53,7 @@ const FAQS = [
   },
   {
     question: 'É possível tratar humidade em prédios antigos de Lisboa?',
-    answer: 'Sim. Trabalhamos frequentemente em edifícios pombalinos e gaioleiros em Alfama, Bairro Alto, Mouraria e Estrela. O sistema Drymat não exige demolições, sendo adequado a estruturas históricas.',
+    answer: 'Depende do tipo de humidade. O Drymat trata a humidade ascendente, a que sobe do solo pelas paredes do rés-do-chão, e é um sistema que não exige demolições. Antes de propor o Drymat, avaliamos se o seu caso é de humidade ascendente, que é o problema que o sistema resolve. Na avaliação inicial gratuita, normalmente à distância, dizemos-lhe se faz sentido no seu edifício.',
   },
   {
     question: 'Quanto tempo demora a primeira resposta?',
