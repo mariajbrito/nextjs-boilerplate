@@ -37,6 +37,26 @@ export default function ProblemPage({
   heroImagePosition,
   introParagraph,
   searchKeywords = [],
+  /* Frase que resume a decisao, logo a abrir e destacada do resto do texto.
+     Existe para as paginas cujo assunto nao e um problema e a sua resolucao,
+     mas a escolha entre duas solucoes: ai o que o leitor precisa de levar e
+     uma frase, nao um capitulo.
+
+     Opcional: as paginas que nao a passam nao escrevem bloco nenhum e o HTML
+     delas nao muda um unico byte. */
+  fraseChave,
+  /* Seccoes de texto proprias da pagina, cada uma com o seu h2, a seguir a
+     frase-chave e antes da estrutura fixa.
+
+     A estrutura fixa (problema, causas, consequencias, solucao, beneficios)
+     serve quem chega com um problema para resolver. Uma pagina que compara
+     duas solucoes precisa dos seus proprios titulos, e escreve-los dentro da
+     seccao do problema dava titulos a dizer uma coisa e texto a dizer outra.
+
+     Cada entrada leva { title, text, bullets }. O text pode ser texto ou JSX,
+     para a pagina poder meter uma ligacao a meio de uma frase. Opcional, pelo
+     mesmo motivo da frase-chave. */
+  secoes = [],
   problem,
   causes = [],
   consequences = [],
@@ -156,6 +176,31 @@ export default function ProblemPage({
 
           <div className="grid lg:grid-cols-3 gap-10">
             <div className="lg:col-span-2 space-y-12">
+              {/* Frase-chave */}
+              {fraseChave && (
+                <p className="bg-white border-l-4 border-orange-600 rounded-r-2xl p-5 text-lg font-bold text-gray-900 leading-relaxed">
+                  {fraseChave}
+                </p>
+              )}
+
+              {/* Seccoes proprias da pagina */}
+              {secoes.map((s) => (
+                <section key={s.title}>
+                  <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.title}</h2>
+                  {s.text && <p className="text-gray-700 leading-relaxed">{s.text}</p>}
+                  {s.bullets && s.bullets.length > 0 && (
+                    <ul className="mt-4 space-y-2">
+                      {s.bullets.map((b) => (
+                        <li key={b} className="flex items-start gap-3 text-sm text-gray-700 leading-relaxed">
+                          <span className="w-1.5 h-1.5 bg-orange-500 rounded-full flex-shrink-0 mt-2" aria-hidden="true" />
+                          {b}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              ))}
+
               {/* Problema */}
               {problem && (
                 <section>

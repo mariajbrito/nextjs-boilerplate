@@ -1,6 +1,26 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import ProblemPage from '@/components/ProblemPage';
 
+/**
+ * Pagina de melhoramento termico sem obras.
+ *
+ * O corpo da pagina nao vende o ClimateCoating contra o capoto, porque as duas
+ * solucoes nao disputam o mesmo caso: o capoto acrescenta a parede a camada de
+ * material isolante que lhe da resistencia termica, e o ClimateCoating nao faz
+ * esse trabalho nem o substitui. Quem pode fazer obras e procura resistencia
+ * termica deve fazer capoto, e e isso que a pagina diz a abrir.
+ *
+ * O que a pagina tem para oferecer e a situacao em que a obra nao e possivel.
+ * Dai os titulos serem "quando faz sentido" cada uma das solucoes, e nao a
+ * estrutura de problema e solucao das outras paginas: aqui a duvida do leitor
+ * nao e o que tem, e qual das duas o serve.
+ *
+ * Tudo o que a pagina afirma sobre o produto esta nas fichas tecnicas
+ * publicadas em /fichas-tecnicas (ThermoProtect, ThermoVital, ThermoActive).
+ * Sem percentagens de poupanca, sem prazos de obra e sem comparacoes de
+ * desempenho com o capoto: nada disso esta nas fichas.
+ */
 export default function IsolamentoTermicoPage() {
   return (
     <ProblemPage
@@ -10,68 +30,79 @@ export default function IsolamentoTermicoPage() {
       metaDescription="Melhoramento térmico aplicado como tinta. ClimateCoating reduz perdas de calor no inverno, calor no verão e humidade do ar. Sem ETICS, sem cápotos, sem obras."
       heroImage="/ClimateCoating/baldestinta.webp"
       heroImageAlt="Aplicação de ClimateCoating como tinta de melhoramento térmico"
-      introParagraph="O isolamento térmico tradicional, ETICS ou cápoto, exige andaimes, semanas de obras e custos elevados. O ClimateCoating é outra coisa: um revestimento cerâmico aplicado como tinta, em qualquer parede ou fachada, que contribui para o conforto térmico sem obras."
+      introParagraph="Há duas formas diferentes de melhorar o comportamento térmico de uma casa, e não servem para o mesmo. O isolamento térmico tradicional, cápoto ou ETICS, acrescenta à parede uma camada de material isolante. O ClimateCoating é um revestimento cerâmico aplicado como tinta, que melhora o conforto térmico sem obras."
       searchKeywords={[
+        'cápoto ou ClimateCoating',
         'conforto térmico',
         'como melhorar o conforto da casa',
         'melhoramento térmico sem obras',
         'ClimateCoating',
         'tinta de melhoramento térmico',
       ]}
-      problem="As casas portuguesas perdem em média 30 a 50% da energia de aquecimento e refrigeração pela envolvente exterior, paredes, coberturas, janelas. O isolamento térmico tradicional (sistema ETICS ou cápoto) resolve o problema, mas tem custos elevados, exige andaimes, demora semanas e altera significativamente o aspecto da fachada. Para muitos proprietários, especialmente em edifícios com valor patrimonial ou em apartamentos, este caminho é inviável."
-      causes={[
+      fraseChave="Se pode fazer obras e procura resistência térmica, o cápoto é a solução indicada. O ClimateCoating é para quem não pode ou não quer fazer obras, e melhora o conforto térmico."
+      secoes={[
         {
-          title: 'Construções antigas sem isolamento',
-          text: 'Edifícios anteriores aos anos 90 raramente têm isolamento térmico nas paredes ou na cobertura. As paredes simples têm coeficiente de transmissão térmica três a cinco vezes superior ao recomendado actualmente.',
+          title: 'Quando faz sentido o cápoto',
+          text: 'O cápoto, ou sistema ETICS, acrescenta à parede uma camada espessa de material isolante. É essa camada que aumenta a resistência térmica da parede, e é por isso que o cápoto é a solução indicada quando a obra é possível e o objetivo é esse. O ClimateCoating não faz esse trabalho, e não lhe vamos dizer o contrário.',
+          bullets: [
+            'A fachada é acessível e pode ser intervencionada.',
+            'Há autorização para alterar a espessura e o aspeto exterior do edifício.',
+            'Há condições para avançar com uma obra de fachada, com o estaleiro que isso implica.',
+            'O que procura é aumentar a resistência térmica da parede.',
+          ],
         },
         {
-          title: 'Pontes térmicas em pilares e vigas',
-          text: 'Mesmo edifícios mais recentes têm pontes térmicas em pilares, vigas e contornos de janelas. Estas zonas concentram perdas de calor e são pontos críticos de condensação interior.',
+          title: 'Quando faz sentido o ClimateCoating',
+          text: 'Nem sempre a obra é possível. Num apartamento, a fachada é do condomínio e a decisão não é de um proprietário sozinho. Num edifício classificado ou num centro histórico, alterar a fachada pode não ser autorizado. Em casa arrendada, a obra não é de quem lá vive. Para estas situações o ClimateCoating é outra solução, não uma versão mais simples do cápoto: um revestimento cerâmico aplicado a rolo, trincha ou pulverizador, no interior ou na fachada, como uma pintura. Segundo as fichas técnicas, os revestimentos ClimateCoating assentam numa tecnologia de membrana refletora, regulam a humidade do ambiente, reduzem os efeitos negativos das pontes térmicas e aumentam o conforto térmico das divisões. Na fachada, o ThermoProtect mantém a parede seca, reflete a radiação solar e previne algas, musgo e fungos. Nas coberturas, o ThermoActive reflete a radiação solar e reduz o aquecimento do telhado.',
+          bullets: [
+            'Apartamento em condomínio, onde a fachada não é só sua.',
+            'Edifício classificado, ou em zona com regras para a fachada.',
+            'Casa arrendada, onde a obra não lhe pertence.',
+            'Obra inviável, ou perturbadora de mais para o uso que a casa tem.',
+          ],
         },
         {
-          title: 'Coberturas e tectos sem isolamento',
-          text: 'Telhados expostos ao sol no verão e ao frio no inverno são responsáveis por grande parte das perdas e ganhos térmicos indesejados. Pisos superiores ficam quentes no verão e frios no inverno.',
+          title: 'Cápoto ou ClimateCoating: como decidir',
+          text: 'Quatro perguntas ajudam a decidir. Se puder intervir na fachada, não tiver restrições e o que procurar for resistência térmica, o caminho é o cápoto. Se não puder intervir, ou se a obra não for compatível com a vida da casa, o ClimateCoating é a solução a avaliar.',
+          bullets: [
+            'Posso intervir na fachada do edifício?',
+            'Há restrições do condomínio, do município ou da zona?',
+            'O que procuro é resistência térmica, ou melhoria do conforto?',
+            'Quanto tempo posso ter a casa em obras?',
+          ],
         },
         {
-          title: 'Fachadas históricas que não permitem cápoto',
-          text: 'Em edifícios históricos, em centros antigos ou em condomínios com regras estéticas, o sistema ETICS é incompatível com a preservação da fachada original.',
+          title: 'O que o ClimateCoating não faz',
+          text: (
+            <>
+              Não substitui um cápoto. Não acrescenta à parede a camada de material isolante que lhe dá
+              resistência térmica, e não é uma alternativa equivalente: é outra solução, para outra
+              situação. Também não corrige humidade ascendente, a que sobe do solo pela parede, que se
+              trata de outra maneira e antes de qualquer pintura; para esse caso veja a página sobre{' '}
+              <Link to="/humidade-nas-paredes" className="text-orange-600 font-bold hover:underline">
+                humidade nas paredes
+              </Link>
+              . E não dispensa a autorização do condomínio nem da entidade que tutela o edifício, quando
+              ela é necessária.
+            </>
+          ),
         },
-      ]}
-      consequences={[
-        'Consumo elevado de aquecimento no inverno, com casas frias mesmo com equipamentos potentes',
-        'Calor extremo no verão, especialmente em últimos andares e sob coberturas expostas ao sol',
-        'Condensação nas paredes interiores frias, com risco de bolores e degradação',
-        'Conforto térmico baixo, sensação de paredes frias mesmo com ar quente',
-        'Classe energética baixa, com impacto no valor do imóvel',
-        'Aquecimento e arrefecimento permanentemente ligados, com custos acumulados',
-      ]}
-      solution="O ClimateCoating é um revestimento cerâmico de alta tecnologia, desenvolvido a partir de tecnologia aeroespacial. Composto por microesferas cerâmicas suspensas numa base de tinta, é aplicado em paredes interiores ou exteriores com rolo ou pincel, como uma pintura normal. Cria uma membrana fina (1 a 2 mm) que reflete radiação infravermelha, regula a humidade do ar e reduz pontes térmicas. Existe em três variantes principais: ThermoProtect para fachadas exteriores, ThermoPlus para interiores e InterioPlus para regulação fina do ar interior. Compatível com qualquer suporte, incluindo edifícios históricos, sem alterar a estética da fachada."
-      benefits={[
-        'Aplicação como tinta, sem andaimes complexos nem obras estruturais',
-        'Compatível com fachadas históricas e edifícios em reabilitação',
-        'Reduz perdas térmicas no inverno e ganhos solares no verão',
-        'Regula humidade do ar interior, anti-condensação',
-        'Autolimpante e impermeável, sem necessidade de repintura frequente',
       ]}
       process={[
-        { title: 'Diagnóstico térmico', text: 'Avaliação das pontes térmicas, da humidade e do estado da fachada, a partir das fotos e das medidas que nos enviar. Identificamos as zonas prioritárias e, quando o caso o justifica, vemos a fachada no local.' },
-        { title: 'Preparação da superfície', text: 'Limpeza, tratamento de fissuras e aplicação de primário onde necessário. A superfície fica pronta para receber o ClimateCoating.' },
-        { title: 'Aplicação do ClimateCoating', text: 'Aplicação em duas a três demãos com rolo ou pincel. Em moradias tipo, demora entre 2 e 5 dias. Sem demolições, sem retirar mobília.' },
-        { title: 'Acabamento e validação', text: 'Demão final, validação visual e térmica. Apoio técnico depois da aplicação.' },
+        { title: 'Avaliação do caso', text: 'Com as fotos, a planta e as medidas que nos enviar, percebemos de que parede se trata, que exposição tem e se há humidade a tratar primeiro. Quando o caso o justifica, vemos a fachada no local.' },
+        { title: 'Preparação da superfície', text: 'Limpeza, tratamento de fissuras e primário onde for necessário. A superfície tem de estar sã antes de receber o revestimento.' },
+        { title: 'Aplicação do revestimento', text: 'Aplicação a rolo, trincha ou pulverizador, por demãos, como uma pintura. Sem demolições e sem esvaziar a casa.' },
+        { title: 'Acabamento e acompanhamento', text: 'Demão final, verificação do resultado e apoio técnico depois da aplicação.' },
       ]}
       faqs={[
         { question: 'O ClimateCoating substitui um cápoto?', answer: 'Não. Um cápoto acrescenta uma camada espessa de material isolante, e é isso que lhe dá resistência térmica; o ClimateCoating não tem essa camada. É um revestimento de melhoramento térmico, aplicado como tinta, que contribui para o conforto térmico e para a melhoria do ambiente interior. São coisas diferentes e resolvem problemas diferentes.' },
-        { question: 'Que poupança energética posso esperar?', answer: 'Tipicamente entre 20 e 35% nas faturas de aquecimento e arrefecimento, dependendo do estado inicial do edifício, da exposição solar e do clima. Em edifícios com muita perda de calor as poupanças podem ser superiores.' },
-        { question: 'É possível aplicar só em algumas paredes?', answer: 'Sim. Recomendamos priorizar paredes mais frias (orientadas a norte), paredes mais quentes (orientadas a oeste no verão) e tectos sob cobertura. A aplicação faseada é prática comum em apartamentos e moradias com orçamentos repartidos.' },
-        { question: 'Funciona em paredes com humidade?', answer: 'Antes de aplicar ClimateCoating é fundamental eliminar a humidade ascendente. O nosso processo recomenda Drymat primeiro e o ClimateCoating depois. Se a parede tiver apenas condensação, o ClimateCoating sozinho resolve ao regular a humidade do ar para cerca de 55%.' },
-        { question: 'Pode ser pintado por cima?', answer: 'Sim. O ClimateCoating é compatível com pinturas decorativas posteriores, embora a textura cerâmica final seja já elegante e durável. Recomendamos manter a camada cerâmica visível.' },
-        { question: 'É autorizado em edifícios classificados?', answer: 'Em geral sim, porque não altera a estrutura nem a aparência da fachada. Em monumentos nacionais ou edifícios com tutela específica, verificamos sempre com as entidades competentes antes da aplicação.' },
-        { question: 'Pode ser combinado com painéis solares fotovoltaicos?', answer: 'Totalmente. A combinação é uma estratégia integrada de eficiência energética: ClimateCoating reduz a procura de aquecimento e arrefecimento, e os painéis solares geram a energia restante de forma renovável.' },
-        { question: 'É inflamável?', answer: 'Não. O ClimateCoating tem classificação de comportamento ao fogo A2 (não combustível), o que o torna adequado para edifícios residenciais, escolares, hospitais e ERP.' },
+        { question: 'É possível aplicar só em algumas paredes?', answer: 'Sim. Recomendamos priorizar as paredes mais frias, orientadas a norte, as paredes mais quentes no verão, orientadas a oeste, e os tetos sob cobertura. A aplicação faseada é prática comum em apartamentos e moradias.' },
+        { question: 'Posso aplicar o ClimateCoating se não posso fazer obras?', answer: 'Sim, é precisamente para essas situações. Aplica-se como uma tinta, a rolo, trincha ou pulverizador, sem demolições e sem obras de fachada. Ainda assim, em apartamento ou em edifício com regras próprias, confirme com o condomínio ou com a entidade que tutela o edifício antes de avançar.' },
+        { question: 'Como sei qual a solução mais adequada à minha casa?', answer: 'Pela avaliação inicial gratuita, normalmente à distância; visita ao local quando o caso o justifica. Com as fotos, a planta e as medidas dizemos-lhe se o caso pede cápoto, se o ClimateCoating faz sentido, ou se há humidade a tratar primeiro. Se a resposta for o cápoto, é isso que lhe dizemos. Veja «Como funciona o primeiro passo», aqui em baixo.' },
       ]}
       relatedProducts={[
         { label: 'ClimateCoating', path: '/products/climatecoating' },
-        { label: 'Drymat (preparação anterior)', path: '/products/drymat' },
+        { label: 'Drymat Anti-Humidade', path: '/products/drymat' },
       ]}
       relatedSolutions={[
         { label: 'Reduzir custos de aquecimento', path: '/reduzir-custos-aquecimento' },
