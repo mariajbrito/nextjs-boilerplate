@@ -23,7 +23,7 @@ const PROBLEMS = [
   {
     icon: Droplets,
     title: 'Humidade ascendente em prédios antigos do centro',
-    text: 'Nos rés-do-chão de prédios antigos de bairros como Alfama, Bairro Alto ou Mouraria, pode haver humidade ascendente. O Drymat seca paredes sem obras, preservando a estrutura original.',
+    text: 'Nos rés-do-chão de prédios antigos de bairros como Alfama, Bairro Alto ou Mouraria, pode haver humidade ascendente. O Drymat seca paredes sem obras.',
     link: '/humidade-nas-paredes',
   },
   {

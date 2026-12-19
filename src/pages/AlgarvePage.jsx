@@ -29,7 +29,7 @@ const PROBLEMS = [
   {
     icon: Sun,
     title: 'Aquecimento de esplanadas no inverno',
-    text: 'O Algarve mantém turismo o ano inteiro. Aquecedores Solamagic e ComfortSun aumentam a faturação da esplanada em 40 a 50%, mesmo nos meses mais frios.',
+    text: 'O Algarve mantém turismo o ano inteiro. Aquecedores Solamagic e ComfortSun prolongam a utilização da esplanada nos meses frios.',
     link: '/aquecimento-exterior',
   },
   {

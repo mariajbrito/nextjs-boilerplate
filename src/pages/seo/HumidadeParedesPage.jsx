@@ -50,7 +50,6 @@ export default function HumidadeParedesPage() {
         '80 a 100% de redução da humidade nas paredes',
         'Instalação em poucas horas, sem obras pesadas',
         'Sem injecções químicas e sem demolição',
-        'Compatível com edifícios históricos e em reabilitação',
         'Eficiência energética melhorada após a parede secar',
       ]}
       process={[

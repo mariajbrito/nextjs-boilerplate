@@ -297,8 +297,8 @@ const ReduceHeatingCostsPage = () => {
                       <h3 className="font-bold text-gray-900 mb-1">Edifícios Antigos</h3>
                       <p className="text-sm text-gray-600">
                         {isPt
-                          ? 'Edifícios históricos com pouco conforto térmico beneficiam de Duotherm + ClimateCoating. Sem danificar fachadas, melhoram eficiência 50%. ROI: 4-6 anos.'
-                          : 'Historic buildings with poor thermal comfort benefit from Duotherm + ClimateCoating. Without damaging facades, improve efficiency 50%. ROI: 4-6 years.'}
+                          ? 'Em edifícios com pouco conforto térmico, avaliamos caso a caso a combinação de Duotherm e ClimateCoating.'
+                          : 'In buildings with poor thermal comfort, we assess the combination of Duotherm and ClimateCoating case by case.'}
                       </p>
                     </div>
                   </div>

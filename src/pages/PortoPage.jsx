@@ -23,7 +23,7 @@ const PROBLEMS = [
   {
     icon: Droplets,
     title: 'Humidade em casas antigas do Porto e Gaia',
-    text: 'Nos rés-do-chão de prédios antigos de zonas como a Ribeira, a Foz ou o centro histórico do Porto, pode haver humidade ascendente. Drymat e ClimateCoating tratam sem alterar a estrutura original.',
+    text: 'Nos rés-do-chão de prédios antigos de zonas como a Ribeira, a Foz ou o centro histórico do Porto, pode haver humidade ascendente. O Drymat seca paredes sem obras.',
     link: '/humidade-nas-paredes',
   },
   {

@@ -131,7 +131,7 @@ export default function MadeiraAcoresPage() {
                   Melhoramento Térmico Natural e Anti-Humidade <span className="text-orange-600">nos Açores e Madeira</span>
                 </h1>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Atendemos todas as ilhas dos Açores e da Madeira. As nossas soluções estão adaptadas ao clima atlântico, à humidade permanente e à maresia agressiva que caracteriza o edificado insular.
+                  Atendemos todas as ilhas dos Açores e da Madeira. Avaliamos cada caso tendo em conta o clima da ilha e a exposição do edifício.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-6">
                   O revestimento aplica-se como tinta sobre a fachada ou a cobertura existentes. Não é cápoto, não exige andaimes nem blocos térmicos novos, e deixa a parede continuar a trocar vapor com o exterior.
