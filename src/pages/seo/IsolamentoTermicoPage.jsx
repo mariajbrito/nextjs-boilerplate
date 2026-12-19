@@ -27,7 +27,7 @@ export default function IsolamentoTermicoPage() {
       slug="isolamento-termico"
       pageTitle="Melhoramento Térmico Sem Obras: ClimateCoating Para Paredes e Fachadas"
       metaTitle="Melhoramento Térmico Sem Obras Para Casa | Evoluimos Comércio"
-      metaDescription="Melhoramento térmico aplicado como tinta. ClimateCoating reduz perdas de calor no inverno, calor no verão e humidade do ar. Sem ETICS, sem cápotos, sem obras."
+      metaDescription="ClimateCoating: revestimento que melhora o conforto térmico sem obras. Veja quando o cápoto é a melhor opção e quando não é possível fazer obras."
       heroImage="/ClimateCoating/baldestinta.webp"
       heroImageAlt="Aplicação de ClimateCoating como tinta de melhoramento térmico"
       introParagraph="Há duas formas diferentes de melhorar o comportamento térmico de uma casa, e não servem para o mesmo. O isolamento térmico tradicional, cápoto ou ETICS, acrescenta à parede uma camada de material isolante. O ClimateCoating é um revestimento cerâmico aplicado como tinta, que melhora o conforto térmico sem obras."
