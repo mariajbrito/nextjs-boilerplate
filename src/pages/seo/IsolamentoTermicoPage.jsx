@@ -26,6 +26,10 @@ import ProblemPage from '@/components/ProblemPage';
  *
  * Tudo o que a pagina afirma sobre o produto esta nas fichas tecnicas
  * publicadas em /fichas-tecnicas (ThermoProtect, ThermoVital, ThermoActive).
+ * Cada afirmacao e atribuida ao produto em cuja ficha consta, e nao a marca
+ * toda: a regulacao da humidade esta nas fichas do ThermoVital e do
+ * ThermoProtect, mas as pontes termicas e o conforto das divisoes so estao na
+ * do ThermoVital, que e o produto de interior.
  * Sem percentagens de poupanca, sem prazos de obra e sem comparacoes de
  * desempenho com o capoto: nada disso esta nas fichas.
  */
@@ -63,10 +67,8 @@ export default function IsolamentoTermicoPage() {
           title: 'O que o ClimateCoating traz',
           text: 'Segundo as fichas técnicas, os revestimentos ClimateCoating assentam numa tecnologia de membrana refletora. Aplicam-se a rolo, trincha ou pulverizador, no interior ou na fachada, e dispensam as obras de um cápoto.',
           bullets: [
-            'Regulam a humidade do ambiente.',
-            'Reduzem os efeitos negativos das pontes térmicas.',
-            'Aumentam o conforto térmico das divisões.',
-            'Na fachada, o ThermoProtect mantém a parede seca, reflete a radiação solar e previne algas, musgo e fungos.',
+            'Nos interiores, o ThermoVital regula a humidade do ambiente, reduz os efeitos negativos das pontes térmicas e aumenta o conforto térmico das divisões.',
+            'Na fachada, o ThermoProtect mantém a parede seca, regula a humidade, reflete a radiação solar e previne algas, musgo e fungos.',
             'Nas coberturas, o ThermoActive reflete a radiação solar e reduz o aquecimento do telhado.',
           ],
         },
