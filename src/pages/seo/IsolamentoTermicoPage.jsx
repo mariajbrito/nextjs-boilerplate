@@ -65,7 +65,7 @@ export default function IsolamentoTermicoPage() {
         },
         {
           title: 'O que o ClimateCoating traz',
-          text: 'Segundo as fichas técnicas, os revestimentos ClimateCoating assentam numa tecnologia de membrana refletora. Aplicam-se a rolo, trincha ou pulverizador, no interior ou na fachada, e dispensam as obras de um cápoto.',
+          text: 'Conforme as fichas técnicas, os revestimentos ClimateCoating assentam numa tecnologia de membrana refletora. Aplicam-se a rolo, trincha ou pulverizador, no interior ou na fachada, e dispensam as obras de um cápoto.',
           bullets: [
             'Nos interiores, o ThermoVital regula a humidade do ambiente, reduz os efeitos negativos das pontes térmicas e aumenta o conforto térmico das divisões.',
             'Na fachada, o ThermoProtect mantém a parede seca, regula a humidade, reflete a radiação solar e previne algas, musgo e fungos.',
@@ -74,7 +74,7 @@ export default function IsolamentoTermicoPage() {
         },
         {
           title: 'O que o cápoto traz',
-          text: 'O cápoto, ou sistema ETICS, acrescenta à parede uma camada espessa de material isolante, e é essa camada que aumenta a resistência térmica. É um produto de isolamento térmico: trava a passagem do calor através da parede, e é medido pela quantidade de calor que deixa passar (valor lambda). É com esse valor que conta para a certificação energética do edifício. O ClimateCoating não funciona por travar a passagem do calor; segundo as fichas técnicas, é uma membrana refletora, que reflete a radiação solar. Por isso não é considerado um produto de isolamento térmico, essa medida não se aplica e não conta para essa certificação. Se o seu objetivo é aumentar a resistência térmica da parede ou obter essa certificação, o cápoto é o caminho.',
+          text: 'O cápoto, ou sistema ETICS, acrescenta à parede uma camada espessa de material isolante, e é essa camada que aumenta a resistência térmica. É um produto de isolamento térmico: trava a passagem do calor através da parede, e é medido pela quantidade de calor que deixa passar (valor lambda). É com esse valor que conta para a certificação energética do edifício. O ClimateCoating não funciona por travar a passagem do calor; conforme as fichas técnicas, é uma membrana refletora, que reflete a radiação solar. Por isso não é considerado um produto de isolamento térmico, essa medida não se aplica e não conta para essa certificação. Se o seu objetivo é aumentar a resistência térmica da parede ou obter essa certificação, o cápoto é o caminho.',
         },
         {
           title: 'Cápoto ou ClimateCoating: como decidir',
